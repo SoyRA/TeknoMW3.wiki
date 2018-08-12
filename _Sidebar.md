@@ -1,5 +1,10 @@
 * [Inicio](https://github.com/SoyRA/TeknoMW3/wiki)
   * [Características](https://github.com/SoyRA/TeknoMW3/wiki#caracter%C3%ADsticas)
   * [Guía de instalación de TeknoMW3](https://github.com/SoyRA/TeknoMW3/wiki#gu%C3%ADa-de-instalaci%C3%B3n-de-teknomw3)
-- [Cliente](#)
-- Etc etc
+* [Cliente](https://github.com/SoyRA/TeknoMW3/wiki/Cliente)
+  * [Requisitos](https://github.com/SoyRA/TeknoMW3/wiki/Cliente#requisitos)
+  * [Aviso](https://github.com/SoyRA/TeknoMW3/wiki/Cliente#aviso)
+    * [Proceso de Instalación](https://github.com/SoyRA/TeknoMW3/wiki/Cliente#proceso-de-instalaci%C3%B3n)
+  * [Colores](https://github.com/SoyRA/TeknoMW3/wiki/Cliente#colores)
+* [Servidor](#)
+  * [Coming Soon ™](#)
