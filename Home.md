@@ -11,6 +11,6 @@ TeknoMW3 introduce un montón de características a los usuarios y permite una a
 - Fácil de instalar
 
 ## Guía de instalación de TeknoMW3
-Puedes ver la guía para instalar TeknoMW3 en el Cliente [aquí](XXX).
+Puedes ver la guía para instalar TeknoMW3 en el Cliente [aquí](https://github.com/SoyRA/TeknoMW3/wiki/Cliente).
 
-Puedes ver la guía para instalar TeknoMW3 en el Servidor [aquí](XXX).
+Puedes ver la guía para instalar TeknoMW3 en el Servidor [aquí](https://github.com/SoyRA/TeknoMW3/wiki/Servidor).
