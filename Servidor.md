@@ -27,10 +27,30 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la
 ## Configuración del Servidor Dedicado
 * Editar el **server.cfg** que se encuentra en la carpeta **admin** a gusto (puedes usar mi [Servidor.cfg](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/admin/Servidor.cfg) que esta todo en Español y agrega un par de comandos que TeknoMW3 soporta)
 * Editar el **default.dspl** que se encuentra en la carpeta **admin** a gusto (puedes usar mi [default.dspl](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/admin/default.dspl) que esta todo en Español)
+* Editar el **archivo.dsr** que se encuentra en la carpeta **admin** a gusto (puedes usar el propio juego para configurar esto de forma más fácil, dado que aquí se toca las clases predeterminadas, opciones del modo de juego, etc. - Lee [Configurar un DSR desde el juego](https://github.com/SoyRA/TeknoMW3/wiki/Servidor/#configurar-un-dsr-desde-el-juego)
 * Crea un **archivo.bat** (puedes ponerle el nombre que quieras) y déjalo donde tienes el **TeknoMW3_Server_Launcher.exe** (puedes usar mi [TeknoMW3-Servidor.bat](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/TeknoMW3-Servidor.bat))
+* Ejecuta el **archivo.bat** que has creado (y editado a tu gusto) para ejecutar el Servidor Dedicado
+
+## Configurar un DSR desde el juego
 * Coming Soon ™
   * Coming Soon ™
     * Coming Soon ™
+
+## Opciones de Lanzamiento
+Hay varios parámetros que puede utilizar con el servidor. Los parámetros son los que se indican a continuación:
+
+| Parámetro                 | Descripción                                                 | Predeterminado |
+| ---                       | ---                                                         | ---            |
+| +set sv_config            | Nombre de la configuración que se utilizará                 | server.cfg     |
+| +set net_queryPort        | Puerto de consulta del servidor                             | 27015          |
+| +set net_authPort         | Puerto de autenticación del servidor (usado por B3 también) | 8766           |
+| +set net_masterServerPort | Puerto del Servidor Maestro                                 | 27017          |
+| +set net_port             | Puerto de juego de servidor                                 | 27016          |
+| -enable_b3                | Activa B3                                                   | Desactivado    |
+| -secure_b3                | Añade seguridad al B3                                       | Desactivado    |
+| -enable_rcon              | Activa el Server Rcon (requerido para el B3)                | Desactivado    |
+| -no_integrity             | Saltea la verificación SHA256 de los Mapas                  | Desactivado    |
+| -enable_slow_motion       | Activa la cámara lenta en la cámara de muerte final         | Desactivado    |
 
 ## Colores
 Puedes poner tu nombre, clantag, nombre del servidor, etc en uno de los 12 colores posibles que hay.
