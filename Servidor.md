@@ -22,12 +22,12 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la
 3. Descarga [TeknoMW3](https://teknogods.com/wp-content/TeknoMW3_2.8.0.4.7z) (v2.8.0.4 por ahora) y pega todo su contenido donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
 4. Descarga el nuevo [TeknoMW3_Client_Launcher.exe](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4) y pegalo donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
 5. Ejecuta TeknoMW3_Client_Launcher.exe y configura todo a tu gusto.
-6. Cierra todo porque tu quieres un servidor dedicado e,é (en el paso 4, este .exe verifica y descarga los archivos de TeknoMW3 para Cliente y Servidor, por eso te lo hago ejecutar) y ponte a leer la parte de [Configuración del Servidor Dedicado](https://github.com/SoyRA/TeknoMW3/wiki/#configuraci%C3%B3n-del-servidor-dedicado)
+6. Cierra todo porque tu quieres un servidor dedicado e,é (en el paso 4, este .exe verifica y descarga los archivos de TeknoMW3 para Cliente y Servidor, por eso te lo hago ejecutar) y ponte a leer la parte de [Configuración del Servidor Dedicado](https://github.com/SoyRA/TeknoMW3/wiki/#configuraci%C3%B3n-del-servidor-dedicado))
 
 ## Configuración del Servidor Dedicado
 * Editar el **server.cfg** que se encuentra en la carpeta **admin** a gusto (puedes usar mi [Servidor.cfg](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/admin/Servidor.cfg) que esta todo en Español y agrega un par de comandos que TeknoMW3 soporta)
 * Editar el **default.dspl** que se encuentra en la carpeta **admin** a gusto (puedes usar mi [default.dspl](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/admin/default.dspl) que esta todo en Español)
-* Editar el **archivo.dsr** que se encuentra en la carpeta **admin** a gusto (puedes usar el propio juego para configurar esto de forma más fácil, dado que aquí se toca las clases predeterminadas, opciones del modo de juego, etc. - Lee [Configurar un DSR desde el juego](https://github.com/SoyRA/TeknoMW3/wiki/Servidor/#configurar-un-dsr-desde-el-juego)
+* Editar el **archivo.dsr** que se encuentra en la carpeta **admin** a gusto (puedes usar el propio juego para configurar esto de forma más fácil, dado que aquí se toca las clases predeterminadas, opciones del modo de juego, etc. - Lee [Configurar un DSR desde el juego](https://github.com/SoyRA/TeknoMW3/wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado)
 * Crea un **archivo.bat** (puedes ponerle el nombre que quieras) y déjalo donde tienes el **TeknoMW3_Server_Launcher.exe** (puedes usar mi [TeknoMW3-Servidor.bat](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/TeknoMW3-Servidor.bat))
 * Ejecuta el **archivo.bat** que has creado (y editado a tu gusto) para ejecutar el Servidor Dedicado
 
