@@ -25,6 +25,9 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la
 6. Cierra todo porque tu quieres un servidor dedicado e,é (en el paso 4, este .exe verifica y descarga los archivos de TeknoMW3 para Cliente y Servidor, por eso te lo hago ejecutar) y ponte a leer la parte de [Configuración del Servidor Dedicado](https://github.com/SoyRA/TeknoMW3/wiki/#configuraci%C3%B3n-del-servidor-dedicado)
 
 ## Configuración del Servidor Dedicado
+* Editar el **server.cfg** que se encuentra en la carpeta **admin** a gusto (puedes usar mi [Servidor.cfg](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/admin/Servidor.cfg) que esta todo en Español y agrega un par de comandos que TeknoMW3 soporta)
+* Editar el **default.dspl** que se encuentra en la carpeta **admin** a gusto (puedes usar mi [default.dspl](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/admin/default.dspl) que esta todo en Español)
+* Crea un **archivo.bat** (puedes ponerle el nombre que quieras) y déjalo donde tienes el **TeknoMW3_Server_Launcher.exe** (puedes usar mi [TeknoMW3-Servidor.bat](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/TeknoMW3-Servidor.bat))
 * Coming Soon ™
   * Coming Soon ™
     * Coming Soon ™
