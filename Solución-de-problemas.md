@@ -1,6 +1,34 @@
 # >> Client-Side
 Estos son los problemas que se presentan únicamente del lado del Cliente (el servidor no tiene nada que ver).
 
+## TeknoMW3_Client_Launcher.exe ha dejado de funcionar tras pulsar Play
+
+Hay varias posibles soluciones a este problema:
+- **Solución 1**
+
+Ve a donde tienes el juego instalado y crea una carpeta llamada **dw** y otra llamada **players2**. Luego de esto, vuelve a intentarlo.
+
+- **Solución 2**
+
+Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu TeknoMW3_Client_Launcher.exe). También puedes probar con el [Nuevo Launcher](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4).
+
+- **Solución 3** (solución critica)
+
+Renombrar **steam_api.dll** a **steam_api.dll.bak**, renombrar **TeknoMW3C.dll** a **steam_api.dll** e iniciar (a partir de ahora) el juego desde el **iw5mp.exe** (para volver todo a como era antes, deberás seguir los mismos pasos, pero a la inversa).
+
+PD: Todo cambio que quieras hacer (nombre, titulo, FPS, FOV, etc) deberás editar manualmente tu **teknogods.ini**
+
+## Mis valores de FPS y FOV no se guardan
+
+Hay varias posibles soluciones a este problema:
+- **Solución 1**
+
+Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu TeknoMW3_Client_Launcher.exe). También puedes probar con el [Nuevo Launcher](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4).
+
+- **Solución 2**
+
+Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, luego guarda y cierra el archivo
+
 ## Cuando inicio el juego, me aparece un error diciendo que falta algún archivo .DLL en mi equipo / Couldn't load localization.txt / Couldn't load image xxx
 - Debes reparar tu juego con Steam (lee [esto](https://forum.teknogods.com/viewtopic.php?f=59&t=13492) si no sabes como hacerlo), luego debes volver a aplicar el Parche 1.4.382 y el TeknOoMW3.
 
@@ -47,6 +75,7 @@ Estos son los problemas que se presentan únicamente del lado del Cliente (el se
 
 ## Intento crear una clase, y todas las armas salen en negro / gris
 - Tu archivo **localized_ui_mp.ff** (que se encuentra en **\zone\spanish** (o el idioma en que tengas el juego)) no es de la versión 1.4.382, así que deberás conseguirlo en dicha versión (y en tu idioma) para solucionar el problema.
+- Si tienes el juego en Inglés, puedes usar este: [\zone\english\localized_ui_mp.ff](https://mega.nz/#!a8tnkTbS!juEEC9YGrt-y1kWG00xCnmpUSsb4E2Fv431TBttD0nk)
 
 ## El Matchmaking no funciona
 - TeknoMW3 no tiene implementado el sistema de Matchmaking, así que buscar partida como haces en Steam / Consola no funcionará.
