@@ -24,6 +24,3 @@
 * [Optimizar TeknoMW3](https://github.com/SoyRA/TeknoMW3/wiki/Optimizar-TeknoMW3)
   * [Cliente](https://github.com/SoyRA/TeknoMW3/wiki/Optimizar-TeknoMW3#cliente)
   * [Servidor](https://github.com/SoyRA/TeknoMW3/wiki/Optimizar-TeknoMW3#servidor)
-* [Coming Soon ™](#)
-  * [Coming Soon ™](#)
-    * [Coming Soon ™](#)
