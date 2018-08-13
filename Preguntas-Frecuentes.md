@@ -1,3 +1,6 @@
+En esta sección de la Wiki, estarán algunas de las "Preguntas Frecuentes" que suelen hacer los usuarios.
+Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes pedirlo en [Discord](https://discord.gg/7Wxn85M).
+
 ## ¿Cuando saldrá la nueva versión de TeknoMW3?
 - Nunca, TeknoMW3 ha sido cancelado (hey...por ahora). :P
 
