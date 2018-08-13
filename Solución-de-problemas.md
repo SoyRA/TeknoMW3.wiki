@@ -77,7 +77,7 @@ Estos son los problemas que se presentan únicamente del lado del Servidor (el c
 - La otra es usar el [TeknoMW3S.dll](https://cdn.discordapp.com/attachments/440258366267326465/478017451108335637/TeknoMW3S.dll) que soluciona este fallo (solo para TeknoMW3 v2.8.0.4)
 
 ## Al intentar conectar a mi servidor, recibo este mensaje: Unable to connect to host
-- Asegúrate de que tu servidor sea visible en la lista de servidores ([Mi servidor no aparece en la lista de servidores](https://github.com/SoyRA/TeknoMW3/wiki/Soluci%C3%B3n-de-problemas/_edit#mi-servidor-no-aparece-en-la-lista-de-servidores)), solucionando eso es la forma más conocida de solucionar este error
+- Asegúrate de que tu servidor sea visible en la lista de servidores ([Mi servidor no aparece en la lista de servidores](https://github.com/SoyRA/TeknoMW3/wiki/Soluci%C3%B3n-de-problemas/#mi-servidor-no-aparece-en-la-lista-de-servidores)), solucionando eso es la forma más conocida de solucionar este error
 - Si el problema sigue, cambie el **net_port** (deberá abrir dicho puerto en su Router, permitir en el Firewall, etc)
 - Si aún así, sigue el problema...intenta desactivar todos los scripts, quizás alguno esta causando el fallo
 - Y si aún sigue todo, te recomiendo ir al [Discord](https://discord.gg/7Wxn85M) y pedir soporte...y explicando que ya has intentado todos los pasos
