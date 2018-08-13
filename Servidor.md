@@ -32,9 +32,7 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la
 * Ejecuta el **archivo.bat** que has creado (y editado a tu gusto) para ejecutar el Servidor Dedicado
 
 ## Configurar un DSR desde el juego
-* Coming Soon ™
-  * Coming Soon ™
-    * Coming Soon ™
+- Puedes mirar el siguiente GIF: [https://gfycat.com/ObviousRareDrake](https://gfycat.com/ObviousRareDrake)
 
 ## Opciones de Lanzamiento
 Hay varios parámetros que puede utilizar con el servidor. Los parámetros son los que se indican a continuación:
