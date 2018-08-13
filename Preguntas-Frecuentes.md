@@ -1,0 +1,67 @@
+## ¿Cuando saldrá la nueva versión de TeknoMW3?
+- Nunca, TeknoMW3 ha sido cancelado (hey...por ahora). :P
+
+## ¿Donde puedo descargar la última versión de TeknoMW3?
+- No hay un link exacto, por ahora debes revisar el canal **#announcements** en el [Discord de TeknoMW3](https://discord.gg/7Wxn85M).
+
+## ¿Donde puedo descargar el Parche 1.4.382?
+- Recuerda que TeknoMW3 no apoya la piratería, esto significa que no te podremos dar los archivos del juego base, DLCs, Parche 1.4.382, etc.
+- Pero siempre puedes usar Google (u otro motor de búsqueda) y buscar por tu cuenta.
+
+## ¿Por qué no puedes alojar ni compartir los archivos del Parche 1.4.382, el juego base, etc?
+- Porque podría constituir una violación de los derechos de autor y permitir que Activision nos persiga por actos delictivos (y lo más probable es que nos clausure).
+- Esto es exactamente lo que ocurrió con el proyecto FourDeltaOne (4D1), que ponía abiertamente los archivos del juego a disposición de todo el mundo.
+
+## ¿Cómo puedo reparar/verificar mis archivos de juego con Steam?
+- Lee este tema: [How to verify game files with Steam](https://forum.teknogods.com/viewtopic.php?f=59&t=13492)
+
+## ¿TeknoMW3 tendrá soporte para las Operaciones Especiales, Modo Caos, etc?
+- No, TeknoMW3 ha sido cancelado (hey...por ahora). :P
+
+## ¿Cómo puedo crear mi servidor dedicado?
+- La forma simple y sin detalle: [Guía para instalar TeknoMW3 en el Servidor](https://github.com/SoyRA/TeknoMW3/wiki/Servidor)
+- La forma simple y con detalle: [Creating a TeknoMW3 Dedicated Server](https://forum.teknogods.com/viewtopic.php?f=59&p=111197) (pero no esta muy actualizado que digamos)
+
+## ¿Por qué mi servidor dedicado no aparece en TeknoMW3?
+- Tienes los puertos cerrados
+- Tienes algún Firewall bloqueando la conexión
+- Tienes algo mal configurado
+- Tienes mal los archivos del juego base/TeknoMW3
+- Sinceramente, pueden ser varios factores. :P
+
+## Mis privilegios de administrador desaparecen ¿Tengo que añadir a alguien como admin todos los días o qué?
+- Algunos scripts te identifican por tu IP/HWID, lo que podría cambiar después de reiniciar tu Router o PC. No hay mucho que puedas hacer al respecto, lo siento (deberás contactar al creador del script y que él te ayude)
+
+## Mi servidor deja de funcionar ¿Por qué?
+- Compruebe que tiene los archivos correctos del juego base, de la versión 1.4.382 y del TeknoMW3.
+- Si todavía está fallando, entonces un script puede ser la causa (así que tendrá que revisar uno por uno).
+
+## No encuentro partida / No veo la lista de servidores
+- TeknoMW3 no tiene implementado el sistema de Matchmaking, así que buscar partida como haces en Steam / Consola no funcionará.
+- TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [How to enable the server list](https://forum.teknogods.com/viewtopic.php?f=59&t=10384)
+
+## No aparece ningún servidor en la lista de servidores!
+- Puede ser que el Servidor Maestro de TeknoMW3 se haya caído, así que deberás esperar (se informará en [Discord](https://discord.gg/7Wxn85M) cuando este vuelva y todo)
+- Asegúrate de estar en la pestaña "Internet" de la lista de servidores.
+- Asegúrate de reiniciar los Filtros en la lista de servidores.
+- Limpia tus DNS (el gran "ipconfig /flushdns" en Windows, busca como hacerlo (por Internet) si no sabes).
+
+## He sido baneado del servidor de X ¿Cual es su sitio web?
+- No realizamos un seguimiento de los sitios web o actividades de los servidores. Si quieres obtener un unban tendrás que encontrar su sitio a partir de lo que publicaron en el servidor o utilizar Google. Muchos de los clanes usan "enjin", así que también puedes intentarlo allí.
+
+## ¿Me uno y mi amigo es expulsado del servidor?
+- Puede que tengan la misma ID.
+- Que uno de los dos vaya a su carpeta principal de TeknoMW3, busque un archivo llamado "teknogods.ini", ábralo con el Bloc de notas y cambie la línea de ID= con una letra/número diferente (o dos) para arreglarlo; guarde el archivo y luego ciérrelo.
+
+## ¿Cómo puedo aumentar mi FPS?
+- Comprate una PC Gamer de 50.000 USD
+- Es broma, puedes leer esto: [Optimizar TeknoMW3](XXX)...y no, no esperes que de 30 FPS pases a 333 FPS . _  .
+
+## ¿Cómo puedo crear un Infinity Script?
+- Por ahora, puedes usar los dos enlaces de abajo como guía...espero que te sirvan. :P
+- [Getting started with writing InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=76&t=11470)
+- [Compiling InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=59&t=13184)
+
+
+## Mis armas están en gris / negro ¿Qué puedo hacer?
+- Tu archivo **localized_ui_mp.ff** (que se encuentra en \zone\spanish (o el idioma en que tengas el juego)) no es de la versión 1.4.382, así que deberás conseguirlo en dicha versión (y en tu idioma) para solucionar el problema.
