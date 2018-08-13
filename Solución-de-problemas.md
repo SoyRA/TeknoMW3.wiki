@@ -1,0 +1,82 @@
+# >> Client-Side
+Estos son los problemas que se presentan únicamente del lado del Cliente (el servidor no tiene nada que ver).
+
+## Cuando inicio el juego, me aparece un error diciendo que falta algún archivo .DLL en mi equipo / Couldn't load localization.txt / Couldn't load image xxx
+- Debes reparar tu juego con Steam (lee [esto](https://forum.teknogods.com/viewtopic.php?f=59&t=13492) si no sabes como hacerlo), luego debes volver a aplicar el Parche 1.4.382 y el TeknOoMW3.
+
+## Cuando inicio el juego, aparece un mensaje de error "La aplicación no ha podido iniciarse correctamente" y/o el Launcher está tildado mostrando este mensaje "Patching Con_Maxfps"
+- Es probable que hayas olvidado de instalar el Parche 1.4.382, así que deberás de hacer la solución del error anterior.
+
+## Cuando entro a un servidor, soy expulsado instantáneamente por "Invalid connection." / "Try removing your hacks." / "Try using official TeknoMW3 files."
+- Verifica los archivos de tu juego con Steam (lee [esto](https://forum.teknogods.com/viewtopic.php?f=59&t=13492) si no sabes como hacerlo)
+- Vuelve a aplicar el Parche 1.4.382 (preferiblemente, intenta buscar otro link mejor)
+- Vuelve a instalar el TeknoMW3 (asegúrate de estar usando los archivos oficiales y actualizados)
+- Elimina tu **teknogods.ini** antes de iniciar el juego
+
+## Apenas abro el Launcher, este se crashea
+- Suponiendo que tienes la última versión de TeknoMW3, ¿tienes algún *d3d9.dll* en la carpeta de tu juego? puede ser que estés intentando usar ReShade, SweetFX u otros y sean los causantes.
+
+## Cuando quiero abrir el juego usando el Launcher, obtengo el error "Could not write to process memory. Error was: 487"
+- No estamos 100% seguros que causa este problema, pero puedes intentar esto:
+- Renombrar **steam_api.dll** a **steam_api.dll.bak**
+- Renombrar **TeknoMW3C.dll** a **steam_api.dll**
+- Iniciar (a partir de ahora) el **iw5mp.exe** (para volver todo a como era antes, deberás seguir los mismos pasos pero a la inversa)
+
+## Wrong teknogods.ini file!
+- Abre tu **teknogods.ini** y guarda tu **ID=XXXXXXXX**
+- Elimina tu **teknogods.ini** y vuelve a iniciar el Launcher (y configurar todo) para que este regenere el archivo; luego cierralo
+- Abre tu **teknogods.ini** y pon la **ID=XXXXXXXX** que has guardado, luego guarda y cierra el archivo; y vuelvo a intentar
+- Si el problema sigue, intenta hacer todo de nuevo pero sin poner tu antigua **ID=XXXXXXXX** (todas tus estadísticas se reiniciarán)
+
+##  El juego inicia, pero yo sólo consigo una pantalla negra
+- Suponiendo que tienes bien tus archivos del juego base, del Parche 1.4.382 y de TeknoMW3: Intenta actualizar los controladores de tu placa de vídeo
+
+## No puedo ver el botón del servidores!
+- Opciones -> Servidor Dedicado -> Habilitar Explorador de Servidor Dedicado
+- Lee esto para más detalle: [How to enable the server list](https://teknogods.com/phpbb/viewtopic.php?f=59&t=10384)
+
+## Puedo ver el botón de los servidores, pero no veo ningún servidor"
+- Puede ser que el Servidor Maestro de TeknoMW3 se haya caído, así que deberás esperar (se informará en [Discord](https://discord.gg/7Wxn85M) cuando este vuelva y todo)
+- Asegúrate de estar en la pestaña "Internet" de la lista de servidores.
+- Asegúrate de reiniciar los Filtros en la lista de servidores.
+- Limpia tus DNS (el gran "ipconfig /flushdns" en Windows, busca como hacerlo (por Internet) si no sabes).
+
+## Mi juego se crashea!
+- Por favor, asegúrese de que su clantag y título no contengan espacios (ni caracteres especiales, solo alfanuméricos). **[NO DEBERÍA PASAR MÁS, ES UN ERROR VIEJO]**
+- Si el problema se produce cuando intenta conectarse a un servidor, es posible que los datos de su jugador hayan sido dañados por un servidor malintencionado. Renombra la carpeta **players2** e inténtalo de nuevo; si el problema se ha solucionado, esto significa que los datos de tu antiguo jugador han sido dañados y desafortunadamente has perdido todos los desbloqueos/XP, etc.
+
+## Intento crear una clase, y todas las armas salen en negro / gris
+- Tu archivo **localized_ui_mp.ff** (que se encuentra en **\zone\spanish** (o el idioma en que tengas el juego)) no es de la versión 1.4.382, así que deberás conseguirlo en dicha versión (y en tu idioma) para solucionar el problema.
+
+## El Matchmaking no funciona
+- TeknoMW3 no tiene implementado el sistema de Matchmaking, así que buscar partida como haces en Steam / Consola no funcionará.
+- TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [How to enable the server list](https://forum.teknogods.com/viewtopic.php?f=59&t=10384)
+
+## Soy expulsado del servidor por "Impure client detected. Invalid IWD files referenced! iw_xx.iwd"
+- Esto se debe a una versión incorrecta del archivo mencionado en el mensaje de error; se encuentra en su carpeta **main**. Repara tus archivos de juego con Steam y reinstala TeknoMW3. Asegúrate de que el parche 1.4.382 que estás usando no contiene ese archivo.
+
+## No puedo jugar al Modo Campaña (SP) / Operaciones Especiales (SO)
+- TeknoMW3 no tiene soporte para ninguno de los dos...al menos, por ahora. :P 
+
+***
+
+# >> Server-Side
+Estos son los problemas que se presentan únicamente del lado del Servidor (el cliente no tiene nada que ver).
+
+## Coming Soon ™
+- Coming Soon ™
+
+***
+
+# >> Ambos Lados
+Estos son los problemas que se presenten por problemas tanto del lado del Cliente como del Servidor.
+
+## Aún sigo esperando por la nueva versión de TeknoMW3! -.-"
+- Pues sigue esperando como todos.
+- Recuerda que este proyecto esta siendo desarrollado por muy pocos, sumado a que usan su tiempo libre (que puede ser poco) y que hay que probar que todo funcione...y si algo falla, buscar que falla, corregirlo, blablabla...creo que no hace falta explicar. e,é
+
+## Cuando inicio el juego, recibo un error diciendo que "MSVCRT.dll" o "MSVCP120.dll" falta en mi equipo
+- Debes descargar e instalar el [Visual C++ 2013 Redistributable Packages (x86)](https://download.microsoft.com/download/2/E/6/2E61CFA4-993B-4DD4-91DA-3737CD5CD6E3/vcredist_x86.exe)
+
+## No puedo encontrar el Parche 1.4.382
+- Lee esto: [Downloading the 1.4.382 patch](https://forum.teknogods.com/viewtopic.php?f=59&t=37864)
