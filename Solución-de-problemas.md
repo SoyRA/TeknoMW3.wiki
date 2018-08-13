@@ -63,8 +63,38 @@ Estos son los problemas que se presentan únicamente del lado del Cliente (el se
 # >> Server-Side
 Estos son los problemas que se presentan únicamente del lado del Servidor (el cliente no tiene nada que ver).
 
-## Coming Soon ™
-- Coming Soon ™
+## Mi servidor no aparece en la lista de servidores
+- Lo más probable es que su servidor esté detrás de un NAT. Esto significa que los paquetes enviados a su IP son entregados a su enrutador doméstico y luego descartados porque nada está escuchando en el puerto al que se dirige el paquete. Para solucionar este problema, deberá reenviar los puertos del enrutador (deberás buscar de como abrir los puertos, básicamente)
+- Otra causa podría ser un Firewall mal configurado.Puede intentar deshabilitar el Firewall de Windows para ver si ésta es la razón. Por favor, recuerde que deshabilitarlo permanentemente es una mala idea. Debería agregar una excepción apropiada para **TeknoMW3_Server_Launcher.exe** e **iw5mp_server.exe**
+- Por último, asegúrese de que está utilizando la versión más reciente de TeknoMW3. Tenga en cuenta que si no se puede ver ningún servidor en la lista de servidores, lo más probable es que sea un problema con el servidor maestro, no con su servidor dedicado o configuración de red
+
+## Mi servidor se crashea al momento de expulsar a un jugador
+- Es un bug, deberás agregar el siguiente comando a tu **server.cfg**
+- **seta sv_clanWebsite ""**
+
+## Cuando inicio mi servidor, dice "Discovering external IP address..." y luego se muestra la dirección 127.0.0.1
+- Asegúrate de usar la última versión de TeknoMW3
+- La otra es usar el [TeknoMW3S.dll](https://cdn.discordapp.com/attachments/440258366267326465/478017451108335637/TeknoMW3S.dll) que soluciona este fallo (solo para TeknoMW3 v2.8.0.4)
+
+## Al intentar conectar a mi servidor, recibo este mensaje: Unable to connect to host
+- Asegúrate de que tu servidor sea visible en la lista de servidores ([Mi servidor no aparece en la lista de servidores](https://github.com/SoyRA/TeknoMW3/wiki/Soluci%C3%B3n-de-problemas/_edit#mi-servidor-no-aparece-en-la-lista-de-servidores)), solucionando eso es la forma más conocida de solucionar este error
+- Si el problema sigue, cambie el **net_port** (deberá abrir dicho puerto en su Router, permitir en el Firewall, etc)
+- Si aún así, sigue el problema...intenta desactivar todos los scripts, quizás alguno esta causando el fallo
+- Y si aún sigue todo, te recomiendo ir al [Discord](https://discord.gg/7Wxn85M) y pedir soporte...y explicando que ya has intentado todos los pasos
+
+## Cuando alguien muere en mi servidor, el mismo se apaga y todos los jugadores son expulsados con este mensaje: Error getting persistent data. See console.
+- Esto se debe a que tu **patch_mp.ff** (que se encuentra en **\zone\spanish**; o el idioma en que tengas el juego) no es de la versión 1.4.382; así que deberás conseguir dicho archivo (o buscar un link mejor)
+
+## Algunos jugadores son expulsado cuando alguien más se une al juego con este mensaje: Server Disconnected
+- Esto sucede cuando comparten el mismo **ID**
+- Uno de ellos deberá ir a su carpeta principal de TeknoMW3, buscar un archivo llamado "teknogods.ini", abrirlo con el Bloc de notas y cambiar la línea de ID= con una letra/número diferente (o dos) para arreglarlo
+
+## Cuando pongo los mapas mp_moab (Gulch) / mp_boardwalk (Boardwalk), me aparece este error: animation xx not defined in anim tree yy
+- Ambos mapas no son soportados por TeknoMW3 (por ahora)
+
+## Cuando inicio mi servidor, me aparece: failed to create ban database 'bans.db'
+- Es un error causado por la versión actual de TeknoMW3
+- Debes crear una carpeta vacía con el nombre **TeknoBanManager** donde tienes tu servidor dedicado
 
 ***
 
