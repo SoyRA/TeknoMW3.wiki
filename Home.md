@@ -14,3 +14,20 @@ TeknoMW3 introduce un montón de características a los usuarios y permite una a
 Puedes ver la guía para instalar TeknoMW3 en el Cliente [aquí](https://github.com/SoyRA/TeknoMW3/wiki/Cliente).
 
 Puedes ver la guía para instalar TeknoMW3 en el Servidor [aquí](https://github.com/SoyRA/TeknoMW3/wiki/Servidor).
+
+## Pedir ayuda
+Puedes pedir ayuda en el [Discord](https://discord.gg/7Wxn85M) de TeknoMW3 (debes hacerlo en Inglés, salvo en el canal #espanol que puedes hacerlo en Español).
+
+Siempre que pidas ayuda, trata de ser lo más explicativo / detallista posible. No es lo mismo entrar y decir "Dejo de funcionar"; que decir "Apenas abro el TeknoMW3_Client_Launcher.exe se queda en negro la ventana y me dice que ha dejado de funcionar".
+* Decir el error que tienes
+* Explicar los pasos que has hecho hasta llegar al error que tienes
+* Compartir una captura de pantalla del error que tienes (o un vídeo)
+
+## Reportar un fallo (bug)
+Puedes reportar un fallo en el [Discord](https://discord.gg/7Wxn85M) de TeknoMW3 (debes hacerlo en Inglés, salvo en el canal #espanol que puedes hacerlo en Español).
+
+* Tipo: Multijugador / Servidor Dedicado
+* Descripción: La descripción del fallo va aquí.
+* Pasos necesarios para reproducirse: La información sobre cómo reproducir el fallo va aquí. Por favor, hágalo lo más detallado posible.
+* Crashdump: Link de tu crashdump (en caso de tener uno).
+* Foto/Vídeo: Añade una captura de pantalla (o un vídeo) del fallo.
