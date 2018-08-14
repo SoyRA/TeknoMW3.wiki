@@ -31,250 +31,200 @@
 /////////////////////////////////////
 // Estos comandos son para mejorar el rendimiento...no tendrán en cuenta si ganas o pierdes "ventaja visual", todo sea para tener más FPS.
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta ai_corpseCount "16"
+// Número de cadáveres
+// Valores: 0 - ???
+// Valor recomendado: 0
+seta ai_corpseCount "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta cg_blood "1"
+// Mostrar sangre
+// Valores: 0 - 1
+// Valor recomendado: 0
+seta cg_blood "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta cg_brass "1"
+// Mostrar las balas que salen del arma
+// Valores: 0 - 1
+// Valor recomendado: 0
+seta cg_brass "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta cg_viewZSmoothingMax "16"
+// Activar / Desactivar reacciones dinámicas
+// Valores: 0 - 1
+// Valor recomendado: 0
+seta dynEnt_active "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta cg_viewZSmoothingMin "1"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta cg_viewZSmoothingTime "0.1"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta dynEnt_active "1"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Los impactos de bala dejan marcas
+// Valores: 0 - 1
+// Valor recomendado: 0
 seta fx_marks "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta fx_marks_ents "1"
+// Los impactos de bala dejan marcas en las entidades
+// Valores: 0 - 1
+// Valor recomendado: 0
+seta fx_marks_ents "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta fx_marks_smodels "1"
+// Los impactos de bala dejan marcas en los modelos estaticos
+// Valores: 0 - 1
+// Valor recomendado: 0
+seta fx_marks_smodels "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Máxima calidad Anti-Aliasing
+// Valores: 0 - 31
+// Valor recomendado: 0
 seta r_aaMaxQuality "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Recuento de muestras Anti-Aliasing
+// Valores: 1 - 16
+// Valor recomendado: 1
 seta r_aaSamples "1"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_altModelLightingUpdate "1"
+// Utilizar una técnica alternativa de actualización de la iluminación del modelo
+// Valores: 0 - 1
+// Valor recomendado: Depende de cada uno...
+seta r_altModelLightingUpdate "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Establecer automáticamente la prioridad del proceso cuando el juego se minimiza
+// Valores: 0 - 1
+// Valor recomendado: 0
 seta r_autopriority "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_depthPrepass "None"
+// Activar el paso previo de profundidad (normalmente mejora el rendimiento)
+// Valores: 0 / None - 1 / World - 2 / All
+// Valor recomendado: Depende de cada uno...
+seta r_depthPrepass "All"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_distortion "1"
+// Activa la distorsión
+// Valores: 0 - 1
+// Valor recomendado: 0
+seta r_distortion "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Profundidad de Campo
+// Valores: 0 - 1
+// Valor recomendado: 0
 seta r_dof_enable "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_drawSun "1"
+// Efectos solares
+// Valores: 0 - 1
+// Valor recomendado: 0
+seta r_drawSun "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_drawWater "1"
+// Animación del agua
+// Valores: 0 - 1
+// Valor recomendado: 0
+seta r_drawWater "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_fastSkin "0"
+// Modelado rápido
+// Valores: 0 - 1
+// Valor recomendado: 1
+seta r_fastSkin "1"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_glow_allowed "1"
+// Resplandor
+// Valores: 0 - 1
+// Valor recomendado: 0
+seta r_glow_allowed "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Calidad de imagen
+// Valores: 0 - 4 (Nativo / Bajo / Normal / Extra / Alto)
+// Valor recomendado: 1
 seta r_imageQuality "1"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_inGameVideo "1"
+// Cinemáticas
+// Valores: 0 - 1
+// Valor recomendado: 0
+seta r_inGameVideo "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Suaviza el nivel de distancia de detalle para modelos rígidos (negativo aumenta el detalle)
+// Valores: -1000 - 0
+// Valor recomendado: 0
 seta r_lodBiasRigid "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Suaviza el nivel de distancia de detalle para modelos con piel (negativo aumenta el detalle)
+// Valores: -1000 - 0
+// Valor recomendado: 0
 seta r_lodBiasSkinned "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_lodScaleRigid "1"
+// Escalar el nivel de distancia de detalle para modelos rígidos (más grande reduce el detalle)
+// Valores: 1 - 4
+// Valor recomendado: 4
+seta r_lodScaleRigid "4"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_lodScaleSkinned "1"
+// Escalar el nivel de distancia de detalle para modelos con piel (más grande reduce el detalle)
+// Valores: 1 - 4
+// Valor recomendado: 4
+seta r_lodScaleSkinned "4"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_picmip "2"
+// Nivel Picmip del mapa de colores
+// Valores: 0 - 3
+// Valor recomendado: 3
+seta r_picmip "3"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Nivel Picmip de los mapas normales
+// Valores: 0 - 3
+// Valor recomendado: 3
 seta r_picmip_bump "3"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Configura automáticamente los valores de Picmic
+// Valores: 0 - 1
+// Valor recomendado: 1
 seta r_picmip_manual "1"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Nivel Picmip del mapa especular
+// Valores: 0 - 3
+// Valor recomendado: 3
 seta r_picmip_spec "3"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_picmip_water "0"
+// Nivel Picmip del mapa acuático
+// Valores: 0 - 1
+// Valor recomendado: 1
+seta r_picmip_water "1"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_polygonOffsetBias "-1"
+// Fuerza D3D a dibujar geometría simulada con todos los sombreadores durante la carga de nivel (puede arreglar pausas largas al inicio de nivel)
+// Valores: 0 - 1
+// Valor recomendado: Depende de cada uno...
+seta r_preloadShaders "1"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_polygonOffsetScale "-1"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_portalBevels "0.7"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_preloadShaders "0"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Renderizado preferido
+// Valores: 0 (Shader Model 3.0) - 1 (Default)
+// Valor recomendado: Depende de cada uno...
 seta r_rendererPreference "Default"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Permite a los sombreadores usar iluminación especular phong
+// Valores: 0 - 1
+// Valor recomendado: 0
 seta r_specular "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Oclusión ambiental
+// Valores: 0_Off - 1_Low - 2_High
+// Valor recomendado: 0_Off
 seta r_ssao "0_Off"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_texFilterAnisoMax "4"
+// Anisotropía máxima a utilizar para el filtrado del renderizado
+// Valores: 1 - 16
+// Valor recomendado: 1
+seta r_texFilterAnisoMax "1"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Anisotropía mínima a utilizar para el filtrado del renderizado
+// Valores: 1 - 16
+// Valor recomendado: 1
 seta r_texFilterAnisoMin "1"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_texFilterMipMode "Unchanged"
+// Obliga a todos los mipmaps a usar una mezcla particular entre niveles
+// Valores: 0 / Unchanged - 1 / Force Trilinear - 2 / Force Bilinear - 3 / Force Mipmaps Off
+// Valor recomendado: Depende de cada uno...
+seta r_texFilterMipMode "Force Mipmaps Off"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta r_vsync "0"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Enable z feathering (fixes particles clipping into geometry)
+// Valores: 0 - 1
+// Valor recomendado: Depende de cada uno...
 seta r_zFeather "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta ragdoll_enable "1"
+// Animaciones del personaje al morir
+// Valores: 0 - 1
+// Valor recomendado: 0
+seta ragdoll_enable "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta ragdoll_max_simulating "16"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta sm_enable "0"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta sm_maxLights "4"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta sm_sunShadowScaleLocked "1"
+// Número máximo de animaciones del personaje al morir simultaneamente
+// Valores: 0 - 32
+// Valor recomendado: 0
+seta ragdoll_max_simulating "0"
 
 
 ////////////////////////////////////////
@@ -282,9 +232,9 @@ seta sm_sunShadowScaleLocked "1"
 ////////////////////////////////////////
 // Estos comandos son para mejorar el sonido...realmente depende de cada jugador, pero bueno. :P
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Activa el Ecualizador
+// Valores: 0 - 1
+// Valor recomendado: Depende de cada uno...
 seta snd_enableEq "1"
 
 // Este comando hace X cosa
@@ -292,25 +242,10 @@ seta snd_enableEq "1"
 // Valor recomendado
 seta snd_errorOnMissing "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Frecuencia de sonido del juego
+// Valores: 11 - 44
+// Valor recomendado: Depende de cada uno...
 seta snd_khz "44"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta snd_outputConfiguration "Stereo"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta snd_touchStreamFilesOnLoad "0"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta snd_volume "0.8"
 
 
 ///////////////////////////////////////
@@ -318,83 +253,98 @@ seta snd_volume "0.8"
 ///////////////////////////////////////
 // Estos comandos son para mejorar el Mouse...básicamente evitando que tenga aceleración y que sea lo más "1:1" posible.
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Aceleración del Ratón
+// Valores: 0 - 100
+// Valor recomendado: 0
 seta cl_mouseAccel "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Movimiento suave del Ratón
+// Valores: 0 - 1
+// Valor recomendado: 0
 seta m_filter "0"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Velocidad de avance en "unidades por segundo"
+// Valores: -1 - 1
+// Valor recomendado: 0.25
 seta m_forward "0.25"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Controla la sensibilidad vertical
+// Valores: -1 - 1
+// Valor recomendado: 0.022
 seta m_pitch "0.022"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Movimiento lateral en "unidades por segundo"
+// Valores: -1 - 1
+// Valor recomendado: 0.25
 seta m_side "0.25"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Controla la sensibilidad horizontal
+// Valores: -1 - 1
+// Valor recomendado: Depende de cada uno...4:3 = 0.0165 - 16:10 = 0.018 - 16:9 = 0.022 (datos para CS: GO, pueden NO servir en CoD...y asumiendo que m_pitch es 0.022)
 seta m_yaw "0.022"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// Sensibilidad del ratón
+// Valores: 0.01 - 100
+// Valor recomendado: Depende de cada uno...
 seta sensitivity "1"
+
+// También puedes desactivar la "Aceleración del Ratón" en Windows (http://donewmouseaccel.blogspot.com/2010/03/markc-windows-7-mouse-acceleration-fix.html), recomendado para este juego dado que no cuenta con "Raw Input" (Entrada Directa)
+// También puedes usar "www.mouse-sensitivity.com" para tener la misma sensibilidad en otros juegos (por ejemplo, quizás en CoD: MW 2 tienes una sensibilidad perfecta y la quieres pasar a CoD: MW 3)
+// Aquí un vídeo que te puede servidor para "calibrar tu sensibilidad" la primera vez: https://www.youtube.com/watch?v=u2CAPcI6SBc
 
 
 //////////////////////////////////////////
 ////        Mejora de Conexión        ////
 //////////////////////////////////////////
 // Estos comandos son para mejorar la Conexión...no se trata de que tengas 50 ms, se trata de que tengas un ping estable y que tu hitreg no sea una basura. e,é
+// PD: La información puede no ser 100% correcta y/o compatible con IW5
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta com_maxfps "91"
+// El máximo de FPS permitidos en el cliente, afecta en la física del juego
+// Se recomienda que uses uno de los siguientes valores
+// 1000/1 = 1000
+// 1000/2 = 500
+// 1000/3 = 333
+// 1000/4 = 250
+// Etc...Debes quitar la parte decimal en caso de que la tenga (1000/3 = 333.333 pero lo pones como 333)
+// Valores: 0 - 1000
+seta com_maxfps "125"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta com_maxFrameTime "100"
+// Los paquetes de CMD máximos enviados al servidor por segundo
+// El valor tiene que ser "FPS/N", y redondear con un número para arriba (Donde "FPS" representa com_maxfps y "N" un número natural)
+// Ejemplo si tienes "333 FPS" constantes:
+// 333/1 = 333     (No puedes usar este valor, y aquí no debes redondear con un número para arriba)
+// 333/2 = 166.5   (No puedes usar este valor, y aquí debes redondear con un número para arriba "166.5" pasa a ser "167")
+// 333/3 = 111     (No puedes usar este valor, y aquí debes redondear con un número para arriba "111" pasa a ser "112")
+// 333/4 = 83.25   (Puedes usar este valor, pero debes redondear con un número para arriba "83.25" pasa a ser "84")
+// Etc...
+// Aquí debes saber tu "velocidad de subida" en bytes
+// Valores: 15 - 100
+seta cl_maxpackets "63"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta cl_maxpackets "30"
+// Controla la cantidad de tiempo de la Interpolación entre "snaps"
+// "-10" - <90 ping
+// "-20" - >90 ping
+set cl_timenudge "-10"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta cl_timenudge "-10"
-
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
+// La tasa en que enviás datos (Bytes por segundo)
+// Aquí debes saber tu "velocidad de subida" en bytes
+// Valores: 1000 o más
 seta rate "25000"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-seta snaps "20"
+// La cantidad de veces que el servidor se actualiza a sí mismo, similar a los "ticks"
+// Debe ser igual a sv_network_fps ("50" por defecto) o divisible entre si
+// Valores: 1 - 30
+seta snaps "25"
 
-// Este comando hace X cosa
-// Valores
-// Valor recomendado
-set cl_packetdup "1"
-
-
+// Duplica los paquetes enviados para combatir la pérdida de paquetes
+// Usar en caso de tener pérdida de paquetes
+// "0"    1   - 20  ping
+// "1"    20  - 40  ping
+// "2"    40  - 60  ping
+// "3"    60  - 80  ping
+// "4"    80  - 100 ping
+// "5"    100 - 999 ping
+seta cl_packetdup "0"
 ```
 
 
