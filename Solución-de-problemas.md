@@ -30,7 +30,7 @@ Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher
 Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, luego guarda y cierra el archivo
 
 ## Cuando inicio el juego, me aparece un error diciendo que falta algún archivo .DLL en mi equipo / Couldn't load localization.txt / Couldn't load image xxx
-- Debes reparar tu juego con Steam (lee [esto](https://forum.teknogods.com/viewtopic.php?f=59&t=13492) si no sabes como hacerlo), luego debes volver a aplicar el Parche 1.4.382 y el TeknOoMW3.
+- Debes reparar tu juego con Steam (lee [esto](https://forum.teknogods.com/viewtopic.php?f=59&t=13492) si no sabes como hacerlo), luego debes volver a aplicar el Parche 1.4.382 y el TeknoMW3.
 
 ## Cuando inicio el juego, aparece un mensaje de error "La aplicación no ha podido iniciarse correctamente" y/o el Launcher está tildado mostrando este mensaje "Patching Con_Maxfps"
 - Es probable que hayas olvidado de instalar el Parche 1.4.382, así que deberás de hacer la solución del error anterior.
