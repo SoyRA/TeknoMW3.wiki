@@ -1,6 +1,6 @@
 # Cliente
-- Optimizar el cliente para un mejor rendimiento (tanto de FPS como de Conexión) **EN CONSTRUCCIÓN**
-- ETA: Not yet. e,é
+- Optimizar el cliente para un mejor rendimiento (tanto de FPS como de Conexión)
+- Recuerda que todos los Call of Duty se basan en el mismo Motor (**Id Tech 3** / **Quake III engine**), así que puedes buscar información sobre CoD, CoD: UO, CoD 2, CoD 4: MW, etc. y puede servirte para este CoD. :P 
 
 ## Paso #01: Entrar al juego y configurar algunas opciones.
 - **Resolution**: Ponemos la más baja posible, en este caso **640x480** (dicha resolución tiene una Relación de Aspecto de **4:3**)
@@ -353,7 +353,7 @@ seta cl_packetdup "0"
 
 # Servidor
 - Optimizar el servidor para un mejor rendimiento (especialmente mejoras de Conexión) **EN CONSTRUCCIÓN**
-- ETA: Not yet. e,é
+- Recuerda que todos los Call of Duty se basan en el mismo Motor (**Id Tech 3** / **Quake III engine**), así que puedes buscar información sobre CoD, CoD: UO, CoD 2, CoD 4: MW, etc. y puede servirte para este CoD. :P 
 
 ## Coming Soon ™
 - Coming Soon ™
