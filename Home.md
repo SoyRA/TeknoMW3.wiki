@@ -31,3 +31,11 @@ Puedes reportar un fallo en el [Discord](https://discord.gg/7Wxn85M) de TeknoMW3
 * Pasos necesarios para reproducirse: La información sobre cómo reproducir el fallo va aquí. Por favor, hágalo lo más detallado posible.
 * Crashdump: Link de tu crashdump (en caso de tener uno).
 * Foto/Vídeo: Añade una captura de pantalla (o un vídeo) del fallo.
+
+```
+- Tipo:
+- Descripción:
+- Pasos necesarios para reproducirse:
+- Crashdump:
+- Foto/Vídeo:
+```
