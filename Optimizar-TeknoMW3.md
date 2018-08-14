@@ -285,7 +285,32 @@ seta sm_sunShadowScaleLocked "1"
 // Este comando hace X cosa
 // Valores
 // Valor recomendado
-seta XXX "0"
+seta snd_enableEq "1"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta snd_errorOnMissing "0"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta snd_khz "44"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta snd_outputConfiguration "Stereo"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta snd_touchStreamFilesOnLoad "0"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta snd_volume "0.8"
 
 
 ///////////////////////////////////////
@@ -296,7 +321,37 @@ seta XXX "0"
 // Este comando hace X cosa
 // Valores
 // Valor recomendado
-seta XXX "0"
+seta cl_mouseAccel "0"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta m_filter "0"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta m_forward "0.25"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta m_pitch "0.022"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta m_side "0.25"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta m_yaw "0.022"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta sensitivity "1"
 
 
 //////////////////////////////////////////
@@ -307,7 +362,37 @@ seta XXX "0"
 // Este comando hace X cosa
 // Valores
 // Valor recomendado
-seta XXX "0"
+seta com_maxfps "91"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta com_maxFrameTime "100"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta cl_maxpackets "30"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta cl_timenudge "-10"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta rate "25000"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+seta snaps "20"
+
+// Este comando hace X cosa
+// Valores
+// Valor recomendado
+set cl_packetdup "1"
 
 
 ```
