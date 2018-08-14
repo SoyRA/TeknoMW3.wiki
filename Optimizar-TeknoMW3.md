@@ -25,7 +25,7 @@
 - Si no has descargado ninguna CFG de Internet, y la que tienes ahora se te ha generado con el propio juego...deberías de tener casi 320 lineas o menos
 - Te toca buscar cada comando que diré abajo, y editar su valor...en caso de que no exista en tu CFG, deberás agregarlo
 
-```
+```C
 /////////////////////////////////////
 ////        Mejora de FPS        ////
 /////////////////////////////////////
