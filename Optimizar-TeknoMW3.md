@@ -345,6 +345,11 @@ seta snaps "25"
 // "4"    80  - 100 ping
 // "5"    100 - 999 ping
 seta cl_packetdup "0"
+
+
+// Puedes usar el Lagometer (seta drawLagometer "1") para determinar la calidad de conexión entre tu y el servidor.
+// Si TeknoMW3 llega a implementar el Lagometer, aquí puedes tener una pequeña idea de lo que significa cada cosa: https://pastebin.com/raw/fu45TCbS
+// Si todo va bien para Cliente y Servidor, pero tienes "999 ms" según el Lagometer (lo verde); deberás bajar el valor de tu cl_maxpackets.
 ```
 
 
@@ -355,7 +360,12 @@ seta cl_packetdup "0"
 - Optimizar el servidor para un mejor rendimiento (especialmente mejoras de Conexión) **EN CONSTRUCCIÓN**
 - Recuerda que todos los Call of Duty se basan en el mismo Motor (**Id Tech 3** / **Quake III engine**), así que puedes buscar información sobre CoD, CoD: UO, CoD 2, CoD 4: MW, etc. y puede servirte para este CoD. :P 
 
-## Coming Soon ™
+## Paso #01: Eliminar archivos innecesarios
+- Coming Soon ™
+  - Coming Soon ™
+    - Coming Soon ™
+
+## Paso #02: Agregar / Editar algunos comandos en la .CFG y .BAT
 - Coming Soon ™
   - Coming Soon ™
     - Coming Soon ™
