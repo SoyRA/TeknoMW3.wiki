@@ -59,7 +59,7 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 
 ## ¿Cómo puedo aumentar mi FPS?
 - Comprate una PC Gamer de 50.000 USD
-- Es broma, puedes leer esto: [Optimizar TeknoMW3](XXX)...y no, no esperes que de 30 FPS pases a 333 FPS . _  .
+- Es broma, puedes leer esto: [Optimizar TeknoMW3](https://github.com/SoyRA/TeknoMW3/wiki/Optimizar-TeknoMW3)...y no, no esperes que de 30 FPS pases a 333 FPS . _  .
 
 ## ¿Cómo puedo crear un Infinity Script?
 - Por ahora, puedes usar los dos enlaces de abajo como guía...espero que te sirvan. :P
