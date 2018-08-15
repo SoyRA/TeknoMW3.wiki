@@ -1,6 +1,6 @@
 # Parche 1.4.382
 - TeknoMW3 no proporciona ningún tipo de archivos del CoD: MW 3 a las personas (juego base, actualizaciones, DLC, etc), dado que no apoya a la piratería.
-- Pero eso no significa que no podamos decirte todos los archivos necesarios (y su Checksum) para verificar que tienes en buen estado dichos archivos.
+- Pero eso no significa que no podamos decirte todos los archivos necesarios (y su Checksum) para verificar que tienes todo lo necesario.
 
 ## Lista de archivos correspondientes a la v1.4.382
 ```
