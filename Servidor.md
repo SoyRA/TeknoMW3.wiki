@@ -4,7 +4,7 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 
 - Conexión a Internet
 - Una copia del [Call of Duty: Modern Warfare 3](https://store.steampowered.com/app/115300/) (no es obligatorio los DLCs para tener TeknoMW3, pero si los tienes: mejor). Recuerda que puedes usar el [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.info/app/42750/) en caso de no tener el juego comprado (tanto para el Cliente como para el Servidor).
-- Los archivos de la **versión 1.4.382** del juego base (si consigues estos archivos en Español, deberás tener tu juego base en Español. Si los consigues en Inglés, en Inglés...y así).
+- Los archivos de la **[versión 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382)** del juego base (si consigues estos archivos en Español, deberás tener tu juego base en Español. Si los consigues en Inglés, en Inglés...y así).
 - Abrir los puertos necesarios en tu Cable-Módem / Router (deberás buscar como hacerlo, algo como "Linksys E900 abrir puertos"...donde Linksys E900 sería el nombre de tu Router).
 - Permitir **TeknoMW3_Server_Launcher.exe** e **iw5mp_server.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso)
 - Leer todo para no cometer errores.
