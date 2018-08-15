@@ -58,7 +58,7 @@
 
 ## 2.5.1.0 - [Link](https://teknogods.com/?p=759)
 - The 2.5.1.0 version was using a test server which is offline. The can either fix this by editing the “teknogods.ini” file and adding:
-```
+```ini
 [Network]
 MasterServer=kebl.in:27017
 ```
@@ -71,21 +71,21 @@ MasterServer=kebl.in:27017
 
 ## 2.6.0.0 - [Link](https://teknogods.com/?p=772)
 - BUGFIX: INI file now has a special option under
-```
+```ini
 [Network]
 NetWorkInterface=x
 ```
 Where x is your prefered adapter, by default its 255 which means the game will bind on all adapters. If you can't see some hamachi or LAN game, set the adapter that binds to that network. NetworkInterfaceList is information only. Check it.
 - BUGFIX: Dedicated server doesnt crash anymore when offline or on slow / lagged internet connection.
 - ADDED: INI option under
-```
+```ini
 [Network]
 OnlineMode=false/true (default true)
 ```
 It can make your server invisible to the master server.
 - BUGFIX: Servers can be properly passworded now.
 - BUGFIX: 2 player disconnect. Now external ip is cloned from internal ip or randomly generated (client). This fixes the disconnect problem. If you'd like to set a custom external ip, there is a new INI option under
-```
+```ini
 [Network]
 ExternalIP=x.x.x.x
 ```
@@ -107,7 +107,7 @@ ExternalIP=x.x.x.x
 - BUGFIX: Team Auto Balance is now properly initialized. By default its enabled. You can disable it via server.cfg: seta scr_teambalance 0
 - ADDED: ui_hud_obituaries, waypointiconheight and waypointiconwidth dvars are no longer protected (server must be running though).
 - ADDED: global ban list. Disabled by default. To enable add an uption to the ini file under
-```
+```ini
 [Network]
 GlobalBans=true
 ```
@@ -259,6 +259,11 @@ For example: if (args[“name”].ToLower().Contains(“hax”)) { Utilities.Set
 ## 2.8.0.4b - Farewell Release - [Link](#)
 - A new version that will fix a number of critical bugs in the game code (Thanks IW!) will be released ASAP.
 - For now, an RCE HotFix has been applied.
+- New INI option under:
+```ini
+[Settings]
+HPAllowed=true
+```
 
 ## New Launcher - [Link](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4)
 - Launcher can self update.
