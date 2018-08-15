@@ -258,7 +258,7 @@ For example: if (args[“name”].ToLower().Contains(“hax”)) { Utilities.Set
 
 ## 2.8.0.4b - Farewell Release - [Link](#)
 - A new version that will fix a number of critical bugs in the game code (Thanks IW!) will be released ASAP.
-- For nor, an RCE HotFix has been applied.
+- For now, an RCE HotFix has been applied.
 
 ## New Launcher - [Link](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4)
 - Launcher can self update.
