@@ -10,7 +10,7 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 
 ## ¿Donde puedo descargar el Parche 1.4.382?
 - Recuerda que TeknoMW3 no apoya la piratería, esto significa que no te podremos dar los archivos del juego base, DLCs, Parche 1.4.382, etc.
-- Pero siempre puedes usar Google (u otro motor de búsqueda) y buscar por tu cuenta.
+- Pero siempre puedes usar Google (u otro motor de búsqueda) y buscar por tu cuenta (puedes mirar este enlace para saber que archivos son y su Checksum para verificar que están en buen estado: [Update 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382)).
 
 ## ¿Por qué no puedes alojar ni compartir los archivos del Parche 1.4.382, el juego base, etc?
 - Porque podría constituir una violación de los derechos de autor y permitir que Activision nos persiga por actos delictivos (y lo más probable es que nos clausure).
@@ -37,7 +37,7 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - Algunos scripts te identifican por tu IP/HWID, lo que podría cambiar después de reiniciar tu Router o PC. No hay mucho que puedas hacer al respecto, lo siento (deberás contactar al creador del script y que él te ayude)
 
 ## Mi servidor deja de funcionar ¿Por qué?
-- Compruebe que tiene los archivos correctos del juego base, de la versión 1.4.382 y del TeknoMW3.
+- Compruebe que tiene los archivos correctos del juego base, de la versión [1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) y del TeknoMW3.
 - Si todavía está fallando, entonces un script puede ser la causa (así que tendrá que revisar uno por uno).
 
 ## No encuentro partida / No veo la lista de servidores
@@ -68,4 +68,4 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 
 
 ## Mis armas están en gris / negro ¿Qué puedo hacer?
-- Tu archivo **localized_ui_mp.ff** (que se encuentra en \zone\spanish (o el idioma en que tengas el juego)) no es de la versión 1.4.382, así que deberás conseguirlo en dicha versión (y en tu idioma) para solucionar el problema.
+- Tu archivo **localized_ui_mp.ff** (que se encuentra en \zone\spanish (o el idioma en que tengas el juego)) no es de la [versión 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382), así que deberás conseguirlo en dicha versión (y en tu idioma) para solucionar el problema.
