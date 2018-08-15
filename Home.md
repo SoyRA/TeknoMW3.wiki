@@ -39,3 +39,7 @@ Puedes reportar un fallo en el [Discord](https://discord.gg/7Wxn85M) de TeknoMW3
 - Crashdump:
 - Foto/Vídeo:
 ```
+
+## Lista de Cambios
+- Si quieres ver información de todas (o casi todas) las versiones que tuvo TeknoMW3, puedes visitar el siguiente enlace:
+- [TeknoMW3's Changelog](https://github.com/SoyRA/TeknoMW3/wiki/TeknoMW3's-Changelog)
