@@ -3,6 +3,7 @@
   * [Guía de instalación de TeknoMW3](https://github.com/SoyRA/TeknoMW3/wiki#gu%C3%ADa-de-instalaci%C3%B3n-de-teknomw3)
   * [Pedir ayuda](https://github.com/SoyRA/TeknoMW3/wiki#pedir-ayuda)
   * [Reportar un fallo](https://github.com/SoyRA/TeknoMW3/wiki#reportar-un-fallo-bug)
+  * [Lista de Cambios](https://github.com/SoyRA/TeknoMW3/wiki/TeknoMW3's-Changelog)
 * [Cliente](https://github.com/SoyRA/TeknoMW3/wiki/Cliente)
   * [Requisitos](https://github.com/SoyRA/TeknoMW3/wiki/Cliente#requisitos)
   * [Aviso](https://github.com/SoyRA/TeknoMW3/wiki/Cliente#aviso)
