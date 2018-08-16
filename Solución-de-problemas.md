@@ -87,6 +87,12 @@ Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, lu
 ## No puedo jugar al Modo Campaña (SP) / Operaciones Especiales (SO)
 - TeknoMW3 no tiene soporte para ninguno de los dos...al menos, por ahora. :P 
 
+## Obtengo un error diciendo "Sus datos están corruptos o no se descargaron correctamente"
+- Esto se debe a que se han corrompido tus archivos que almacenan tus estadísticas y demás datos de tu perfil. Lamentablemente deberás borrarlos y empezar de cero.
+- Dentro de la carpeta **dw**, elimina todo (excepto los dos **.dat** que son para mantener tu Historial y Favoritos en la lista de servidores).
+- Dentro de la carpeta **players2**, elimina todos los **.stat** (en caso de tener) y todos los **.iw5**
+- Ahora vuelve a iniciar el juego y debería de funcionar todo correctamente. Si quieres desbloquear todo, puedes leer esto: [¿Cómo puedo desbloquear todo?](XXX)
+
 ***
 
 # >> Server-Side
