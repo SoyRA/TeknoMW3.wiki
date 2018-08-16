@@ -66,6 +66,12 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - [Getting started with writing InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=76&t=11470)
 - [Compiling InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=59&t=13184)
 
-
 ## Mis armas están en gris / negro ¿Qué puedo hacer?
 - Tu archivo **localized_ui_mp.ff** (que se encuentra en \zone\spanish (o el idioma en que tengas el juego)) no es de la [versión 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382), así que deberás conseguirlo en dicha versión (y en tu idioma) para solucionar el problema.
+
+## ¿Cómo puedo desbloquear todo?
+- Debes usar el [Nuevo Launcher de TeknoMW3](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4), que incorpora la opción de Desbloquear Todo. Luego ponerlo donde tienes el juego (reemplazando el antiguo **TeknoMW3_Client_Launcher.exe**), y ejecutarlo.
+- Selecciona **Settings**, edita **Unlock all - Level** y **Unlock All - Prestige**, y finalmente dale a **Save** para guardar el Nivel y Prestigio que quieres tener dentro del juego; ahora dale a **Play**
+- Una vez dentro del juego, debes darle a **PLAY** y esperar a que termine de "conectar con los servicios en línea".
+- Minimiza el juego, y en el Launcher (que sigue abierto) deberás darle a **Unlock All**.
+- Listo, ya puedes volver al juego para editar tus clases, titulo, emblema, etc, etc.
