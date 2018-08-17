@@ -354,7 +354,7 @@ seta cl_packetdup "0"
 // Si todo va bien para Cliente y Servidor, pero tienes "999 ms" según el Lagometer (lo verde); deberás bajar el valor de tu cl_maxpackets.
 ```
 
-## Paso #03: Configurar las opciones de la GPU (*NVIDIA* / AMD / INTEL)
+## Paso #03: Configurar las opciones de la GPU (NVIDIA / AMD / INTEL)
 - En mi caso tengo **NVIDIA**, así que para AMD / INTEL deberás buscar como acceder a su **Panel de Control** y configurar cada opción (aunque esto sea para NVIDIA, te puede servir como referencia)
 - Dentro del **Panel de control de NVIDIA**, debemos ir a **Configuración 3D** - **Ajustar la configuración de la imagen con vista previa** y marcar la opción **Utilizar la configuración avanzada de imagen 3D**
 - Ahora hay que ir (dentro de Configuración 3D) a **Controlar la configuración 3D** y entrar a la pestaña **Configuración de programa**, y en esta buscar **Call of Duty: Modern Warfare 3** /  **Call of Duty: Modern Warfare 3 (iw5mp.exe)** para luego ir configurando más o menos así:
