@@ -354,6 +354,38 @@ seta cl_packetdup "0"
 // Si todo va bien para Cliente y Servidor, pero tienes "999 ms" según el Lagometer (lo verde); deberás bajar el valor de tu cl_maxpackets.
 ```
 
+## Paso #03: Configurar las opciones de la GPU (*NVIDIA* / AMD / INTEL)
+- En mi caso tengo **NVIDIA**, así que para AMD / INTEL deberás buscar como acceder a su **Panel de Control** y configurar cada opción (aunque esto sea para NVIDIA, te puede servir como referencia)
+- Dentro del **Panel de control de NVIDIA**, debemos ir a **Configuración 3D** - **Ajustar la configuración de la imagen con vista previa** y marcar la opción **Utilizar la configuración avanzada de imagen 3D**
+- Ahora hay que ir (dentro de Configuración 3D) a **Controlar la configuración 3D** y entrar a la pestaña **Configuración de programa**, y en esta buscar **Call of Duty: Modern Warfare 3** /  **Call of Duty: Modern Warfare 3 (iw5mp.exe)** para luego ir configurando más o menos así:
+
+| Función                                                         | Configuración                                                                          |
+| ---                                                             | ---                                                                                    |
+| Búfer triple                                                    | Desactivado                                                                            |
+| CUDA - GPU                                                      | Todas                                                                                  |
+| Caché del sombreador                                            | Desactivado **\*** \| Puede ser bueno, como malo...debes probarlo (hace uso del Disco) |
+| Filtrado de texturas - Calidad                                  | Alto rendimiento                                                                       |
+| Filtrado de texturas - Diferencia de LOD negativa               | Permitir                                                                               |
+| Filtrado de texturas - Optimización anisotrópica de muestras    | Activado                                                                               |
+| Filtrado de texturas - Optimización trilineal                   | Activado                                                                               |
+| Filtro anisotrópico                                             | Desactivado                                                                            |
+| Fotogramas previamente renderizados para la realidad virtual    | 1                                                                                      |
+| GPU de renderizado de OpenGL                                    | GeForce GTX 1080 Ti **\*** \| Debes poner cual sea tu GPU                              |
+| Modo de control de energía                                      | Preferir rendimiento máximo                                                            |
+| Máximo número de tramas previamente representadas               | 1                                                                                      |
+| Oclusión ambiental                                              | Desactivado                                                                            |
+| Optimización enlazada                                           | Activado **\*** \| Puede ser bueno, como malo...debes probarlo                         |
+| Sincronización vertical                                         | Desactivado                                                                            |
+| Suavizado de líneas - Configuración                             | Controlado por la aplicación                                                           |
+| Suavizado de líneas - Correción gamma                           | Desactivado                                                                            |
+| Suavizado de líneas - Modo                                      | Controlado por la aplicación                                                           |
+| Suavizado de líneas - Transparencia                             | Desactivado                                                                            |
+| Suavizado de líneas con muestreo en múltiples fotogramas (MFAA) | Desactivado                                                                            |
+| Suavizado de líneas: FXAA                                       | Desactivado                                                                            |
+
+- Si hay opciones que no encuentras, o quieres configurar de manera más "avanzada", puedes usar **NVIDIA Inspector** / **NVIDIA Profile Inspector** u otros (dado que puede que tu GPU no sea soportada)...pero seamos sinceros, si estas leyendo este paso (Paso #03: Configurar las opciones de la GPU (NVIDIA / AMD / INTEL)) es muy probable que no tengas muchos conocimientos...así que tocar con ese programa puede ser una mala idea (MUY MALA).
+- **PD #01**: No gente, tener el LOD BIAS en 1000 desde la GPU no te mejora los FPS.
+- **PD #02**: IW5 usa DirectX 9, así que puedes buscar información sobre todas las opciones de tu GPU e intentar sacar el mejor valor para ti.
 
 ***
 
