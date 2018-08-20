@@ -238,7 +238,7 @@ seta ragdoll_max_simulating "0"
 // Valor recomendado: Depende de cada uno...
 seta snd_enableEq "1"
 
-// Este comando hace X cosa
+// Causa un Com_Error si un archivo de sonido no existe
 // Valores
 // Valor recomendado
 seta snd_errorOnMissing "0"
@@ -247,6 +247,9 @@ seta snd_errorOnMissing "0"
 // Valores: 11 - 44
 // Valor recomendado: Depende de cada uno...
 seta snd_khz "44"
+
+// Debes tener en cuenta la "Velocidad de Muestra" y "Profundidad de Bits" de tu Placa de Sonido, Auriculares, Sistema Operativo (porque puedes seleccionar cual usar), etc. No usarás snd_khz "44" si tienes "8 bit, 8000 Hz".
+// Si tu Placa de Sonido tiene para configurar ajustes de sonido (más de lo que te permite tu Sistema Operativo), puedes sacar algo de ventaja con algunas de sus opciones (ojo, que todo esto puede causar Delay...pero como dije, tendrías que tener una PC que sea exageradamente mala, más aya de la imaginación.), como es el caso del Ecualizador / EQ (normalmente este se edita para intentar escuchar mejor los pasos enemigos).
 
 
 ///////////////////////////////////////
