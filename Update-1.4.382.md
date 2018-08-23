@@ -1,7 +1,7 @@
 # Parche 1.4.382
 - TeknoMW3 no proporciona ningún tipo de archivos del CoD: MW 3 a las personas (juego base, actualizaciones, DLC, etc), dado que no apoya a la piratería.
 - Pero eso no significa que no podamos decirte todos los archivos necesarios (y su Checksum) para verificar que tienes todo lo necesario.
-- Para verificar el Checksum, puedes usar [HashCheck](https://github.com/gurnec/HashCheck) (deberás descargar uno los dos Checksums, moverlo a donde tienes el Parche 1.4.382 y abrir dicho archivo para que empiece a verificar todo).
+- Para verificar el Checksum, puedes usar [HashCheck](https://github.com/gurnec/HashCheck) (deberás descargar uno los Checksums, moverlo a donde tienes el Parche 1.4.382 y abrir dicho archivo para que empiece a verificar todo).
 
 ## Lista de archivos correspondientes a la v1.4.382
 ```
@@ -78,6 +78,8 @@ vstdlib_s.dll
 
 ## Checksums
 - [MD5](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.md5)
+- [SHA-1](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.sha1)
+- [SHA-256](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.sha256)
 - [SHA3-512](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.sha3-512)
 
 ## Archivos afectados por el idioma
