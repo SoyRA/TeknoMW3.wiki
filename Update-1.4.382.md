@@ -1,7 +1,7 @@
 # Parche 1.4.382
 - TeknoMW3 no proporciona ningún tipo de archivos del CoD: MW 3 a las personas (juego base, actualizaciones, DLC, etc), dado que no apoya a la piratería.
 - Pero eso no significa que no podamos decirte todos los archivos necesarios (y su Checksum) para verificar que tienes todo lo necesario.
-- Para verificar el Checksum MD5, puedes usar [HashCheck Shell Extension](http://code.kliu.org/hashcheck/) (deberás copiar todo a un "Bloc de Notas" y guardar como Checksums.md5, moverlo a donde tienes el Parche 1.4.382 y abrir dicho archivo para que empiece a verificar todo).
+- Para verificar el Checksum MD5, puedes usar [HashCheck](https://github.com/gurnec/HashCheck) (deberás copiar todo a un "Bloc de Notas" y guardar como Checksums.md5, moverlo a donde tienes el Parche 1.4.382 y abrir dicho archivo para que empiece a verificar todo).
 
 ## Lista de archivos correspondientes a la v1.4.382
 ```
