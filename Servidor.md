@@ -11,7 +11,9 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 
 ### Aviso
 * Recuerda que TeknoMW3 no apoya la piratería. Si has conseguido el juego o sus DLCs por otro medio, no podrás recibir soporte.
-* Puede ser que debas eliminar (o cambiar el nombre) a tu carpeta **admin** y utilizar todo en la carpeta **players2**
+* Puede ser que debas eliminar (o cambiar el nombre) a tu carpeta **admin** y utilizar todo en la carpeta **players2** (o viceversa).
+* Deberás abrir el puerto que uses con el comando **net_port** (por defecto: 27016) para permitir que los jugadores puedan conectar a tu servidor.
+* Deberás abrir el puerto que uses con el comando **net_masterServerPort** (por defecto: 27017) para permitir que tu servidor aparezca en la lista de servidores.
 
 ## Proceso de Instalación
 Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la v1.4.382...puedes continuar leyendo. :P 
