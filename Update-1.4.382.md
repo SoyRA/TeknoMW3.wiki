@@ -80,7 +80,6 @@ vstdlib_s.dll
 - [MD5](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.md5)
 - [SHA-1](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.sha1)
 - [SHA-256](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.sha256)
-- [SHA3-512](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.sha3-512)
 
 ## Archivos afectados por el idioma
 - Como se dice a lo largo de la Wiki, si tienes el juego en Español (Spanish) deberás de conseguir los archivos de la 1.4.382 para el juego en Español. Así que aquí están los archivos que cambian según el idioma.
