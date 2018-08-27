@@ -125,8 +125,7 @@ Estos son los problemas que se presentan únicamente del lado del Servidor (el c
 - Uno de ellos deberá ir a su carpeta principal de TeknoMW3, buscar un archivo llamado "teknogods.ini", abrirlo con el Bloc de notas y cambiar la línea de ID= con una letra/número diferente (o dos) para arreglarlo
 
 ## Cuando pongo los mapas mp_moab (Gulch) / mp_boardwalk (Boardwalk), me aparece este error: animation xx not defined in anim tree yy
-- Ambos mapas no son soportados por TeknoMW3 (por ahora)
-- Agrego, en la 2.8.0.4 parece ser que estos mapas dan error:
+- Hay otros mapas con el mismo problema:
 ```
 // animation xx not defined in anim tree yy
 - Sanctuary ......: mp_meteora
@@ -139,6 +138,7 @@ Estos son los problemas que se presentan únicamente del lado del Servidor (el c
 // Server Shutdown
 - Decommission ...: mp_shipbreaker
 ```
+- La solución es que el Servidor reemplace su **zone\english\patch_mp.ff** por el de la última versión del juego. Puedes descargar dicho archivo [aquí](https://a.doko.moe/poxhdf.zip) (ojo! pertenece a la v1.9.461 👀 ).
 
 ## Cuando inicio mi servidor, me aparece: failed to create ban database 'bans.db'
 - Es un error causado por la versión actual de TeknoMW3
