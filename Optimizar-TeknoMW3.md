@@ -398,9 +398,144 @@ seta cl_packetdup "0"
 - Recuerda que todos los Call of Duty se basan en el mismo Motor (**Id Tech 3** / **Quake III engine**), así que puedes buscar información sobre CoD, CoD: UO, CoD 2, CoD 4: MW, etc. y puede servirte para este CoD. :P 
 
 ## Paso #01: Eliminar archivos innecesarios
-- Coming Soon ™
-  - Coming Soon ™
-    - Coming Soon ™
+Realmente no es para que haya una mejora de rendimiento y/o estabilidad, es simplemente para que tu Servidor Dedicado ocupe menos espacio.
+
+<blockquote>
+<p>⚠️ Aviso<br>
+Si no estas muy seguro de lo que haces, puedes tranquilamente eliminar solamente la carpeta <b>main</b> (y si quieres un poco más, los archivos de la carpeta <b>zone</b> que se especifican más abajo).</p>
+</blockquote>
+
+- Deberás eliminar todos los archivos / carpetas, excepto:
+```
+- iw5mp_server.exe
+- TeknoMW3_Client_Launcher.exe
+- TeknoMW3_Server_Launcher.exe
+- logo.bmp
+- splash.bmp
+- teknomw3.checksum
+- mono-2.0.dll__2109
+- mono-2.0.dll__5011
+- admin / players2 (Depende de ti, si dejar todo en "admin" y eliminar players2...o dejar todo en "players2" y eliminar admin).
+- BanDB
+- mono-2.10.9
+- mono-5.0.1.1
+- scripts
+- zone\dlc\mp_aground_ss.ff
+- zone\dlc\mp_aground_ss_load.ff
+- zone\dlc\mp_boardwalk.ff
+- zone\dlc\mp_boardwalk_load.ff
+- zone\dlc\mp_burn_ss.ff
+- zone\dlc\mp_burn_ss_load.ff
+- zone\dlc\mp_cement.ff
+- zone\dlc\mp_cement_load.ff
+- zone\dlc\mp_courtyard_ss.ff
+- zone\dlc\mp_courtyard_ss_load.ff
+- zone\dlc\mp_crosswalk_ss.ff
+- zone\dlc\mp_crosswalk_ss_load.ff
+- zone\dlc\mp_hillside_ss.ff
+- zone\dlc\mp_hillside_ss_load.ff
+- zone\dlc\mp_italy.ff
+- zone\dlc\mp_italy_load.ff
+- zone\dlc\mp_meteora.ff
+- zone\dlc\mp_meteora_load.ff
+- zone\dlc\mp_moab.ff
+- zone\dlc\mp_moab_load.ff
+- zone\dlc\mp_morningwood.ff
+- zone\dlc\mp_morningwood_load.ff
+- zone\dlc\mp_nola.ff
+- zone\dlc\mp_nola_load.ff
+- zone\dlc\mp_overwatch.ff
+- zone\dlc\mp_overwatch_load.ff
+- zone\dlc\mp_park.ff
+- zone\dlc\mp_park_load.ff
+- zone\dlc\mp_qadeem.ff
+- zone\dlc\mp_qadeem_load.ff
+- zone\dlc\mp_restrepo_ss.ff
+- zone\dlc\mp_restrepo_ss_load.ff
+- zone\dlc\mp_roughneck.ff
+- zone\dlc\mp_roughneck_load.ff
+- zone\dlc\mp_shipbreaker.ff
+- zone\dlc\mp_shipbreaker_load.ff
+- zone\dlc\mp_six_ss.ff
+- zone\dlc\mp_six_ss_load.ff
+- zone\dlc\mp_terminal_cls.ff
+- zone\dlc\mp_terminal_cls_load.ff
+- zone\english\code_post_gfx_mp.ff
+- zone\english\code_pre_gfx_mp.ff
+- zone\english\common_mp.ff
+- zone\english\localized_code_post_gfx_mp.ff
+- zone\english\localized_code_pre_gfx_mp.ff
+- zone\english\localized_common_mp.ff
+- zone\english\localized_ui_mp.ff
+- zone\english\mp_alpha.ff
+- zone\english\mp_alpha_load.ff
+- zone\english\mp_bootleg.ff
+- zone\english\mp_bootleg_load.ff
+- zone\english\mp_bravo.ff
+- zone\english\mp_bravo_load.ff
+- zone\english\mp_carbon.ff
+- zone\english\mp_carbon_load.ff
+- zone\english\mp_dome.ff
+- zone\english\mp_dome_load.ff
+- zone\english\mp_exchange.ff
+- zone\english\mp_exchange_load.ff
+- zone\english\mp_hardhat.ff
+- zone\english\mp_hardhat_load.ff
+- zone\english\mp_interchange.ff
+- zone\english\mp_interchange_load.ff
+- zone\english\mp_lambeth.ff
+- zone\english\mp_lambeth_load.ff
+- zone\english\mp_mogadishu.ff
+- zone\english\mp_mogadishu_load.ff
+- zone\english\mp_paris.ff
+- zone\english\mp_paris_load.ff
+- zone\english\mp_plaza2.ff
+- zone\english\mp_plaza2_load.ff
+- zone\english\mp_radar.ff
+- zone\english\mp_radar_load.ff
+- zone\english\mp_seatown.ff
+- zone\english\mp_seatown_load.ff
+- zone\english\mp_underground.ff
+- zone\english\mp_underground_load.ff
+- zone\english\mp_village.ff
+- zone\english\mp_village_load.ff
+- zone\english\patch_mp.ff
+- zone\english\patch_mp_aground_ss.ff
+- zone\english\patch_mp_burn_ss.ff
+- zone\english\patch_mp_cement.ff
+- zone\english\patch_mp_courtyard_ss.ff
+- zone\english\patch_mp_crosswalk_ss.ff
+- zone\english\patch_mp_dome.ff
+- zone\english\patch_mp_exchange.ff
+- zone\english\patch_mp_hillside_ss.ff
+- zone\english\patch_mp_lambeth.ff
+- zone\english\patch_mp_morningwood.ff
+- zone\english\patch_mp_paris.ff
+- zone\english\patch_mp_park.ff
+- zone\english\patch_mp_qadeem.ff
+- zone\english\patch_mp_radar.ff
+- zone\english\patch_mp_restrepo_ss.ff
+- zone\english\patch_mp_six_ss.ff
+- zone\english\patch_mp_underground.ff
+- zone\english\patch_mp_village.ff
+- zone\english\ui_mp.ff
+- localization.txt
+- binkw32.dll
+- InfinityScript.dll
+- mono-2.0.dll
+- mss32.dll
+- steam_api.dll
+- SteamAPIUpdater.dll
+- steamclient.dll
+- TeknoMW3.dll
+- TeknoMW3_SteamPlugin.dll
+- TeknoMW3C.dll
+- TeknoMW3S.dll
+- tier0_s.dll
+- UpdateDLLWrapper.dll
+- vstdlib_s.dll
+- teknogods.ini
+```
 
 ## Paso #02: Agregar / Editar algunos comandos en la .CFG y .BAT
 - Coming Soon ™
