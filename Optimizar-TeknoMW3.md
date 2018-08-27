@@ -408,11 +408,9 @@ Si no estas muy seguro de lo que haces, puedes tranquilamente eliminar solamente
 - Deberás eliminar todos los archivos / carpetas, excepto:
 ```
 - iw5mp_server.exe
-- TeknoMW3_Client_Launcher.exe
 - TeknoMW3_Server_Launcher.exe
 - logo.bmp
 - splash.bmp
-- teknomw3.checksum
 - mono-2.0.dll__2109
 - mono-2.0.dll__5011
 - admin / players2 (Depende de ti, si dejar todo en "admin" y eliminar players2...o dejar todo en "players2" y eliminar admin).
@@ -520,24 +518,196 @@ Si no estas muy seguro de lo que haces, puedes tranquilamente eliminar solamente
 - zone\english\patch_mp_village.ff
 - zone\english\ui_mp.ff
 - localization.txt
-- binkw32.dll
 - InfinityScript.dll
 - mono-2.0.dll
-- mss32.dll
-- steam_api.dll
-- SteamAPIUpdater.dll
-- steamclient.dll
-- TeknoMW3.dll
-- TeknoMW3_SteamPlugin.dll
-- TeknoMW3C.dll
 - TeknoMW3S.dll
-- tier0_s.dll
-- UpdateDLLWrapper.dll
-- vstdlib_s.dll
 - teknogods.ini
 ```
 
-## Paso #02: Agregar / Editar algunos comandos en la .CFG y .BAT
-- Coming Soon ™
-  - Coming Soon ™
-    - Coming Soon ™
+## Paso #02: Agregar / Editar algunos comandos en el .INI, .BAT y .CFG
+- Te recomiendo usar un editor de texto más "avanzado" que el **Bloc de notas** o **WordPad**, algo como [Notepad++](https://notepad-plus-plus.org/).
+- Los archivos que vas a editar, son: **teknogods.ini**, **[Servidor.cfg](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/admin/Servidor.cfg)** (en caso de no estar usando este, será el **server.cfg** que se encuentra en la carpeta **admin**) y [TeknoMW3-Servidor.bat](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/TeknoMW3-Servidor.bat) (o el acceso directo que hayas creado del **TeknoMW3_Server_Launcher.exe**)
+
+<blockquote>
+<p>⚠️ Aviso<br>
+Algunas opciones puede que ya no existan y/o funcionen, y que la información pueda no ser compatible con IW5 (o estar en lo correcto), te recomiendo probar tu servidor antes de seguir modificando.</p>
+</blockquote>
+
+### teknogods.ini
+```ini
+[Network]
+NetworkInterface=255
+NetworkInterfaceList=[0 = 192.168.1.100; 1 = 5.245.99.104; 255 (default) = ANY IP]
+#ExternalIP=64.233.186.94
+GlobalBans=false
+OnlineMode=true
+#MasterServer=kebl.in:27017
+
+# El NÚMERAL / HASHTAG / "#" indica que dicha línea es un comentario y no será leída (por lo tanto, si no eliminas dicho símbolo al inicio de "ExternalIP", no tomará la IP que le pongas).
+# NetworkInterface .......: Usará la IPv4 Interna definida en "NetworkInterfaceList".
+# NetworkInterfaceList ...: Todas las IPv4 Interna que ha detectado en tu Equipo (en MI caso: "0" corresponde a Ethernet - "1" corresponde a Hamachi - "255" tomará cualquier IP, muy probablemente la que tenga menor Métrica).
+# ExternalIP .............: Si modificando los dos comandos anteriores no resuelve que tu servidor no este tomando bien su IP Externa, puedes definirla aquí.
+# GlobalBans .............: "false" desactiva la Lista de Baneos Global - "true" activa la Lista de Baneos Global.
+# OnlineMode .............: "false" tu servidor no aparecerá en el Servidor Maestro - "true" tu servidor aparecerá en el Servidor Maestro.
+# MasterServer ...........: IP:Puerto del Servidor Maestro (no tocar, no descomentar, NADA) . _  .
+```
+
+### Servidor.cfg
+```c
+// Suponiendo que estas usando el Servidor.cfg, puedes agregar estos otros comandos.
+// PD: Y si no lo estas usando, revisa dicho archivo y copia los comandos que no tienes en tu .cfg actual.
+
+
+
+
+// Desactivar IPX
+// Deberás agregarlo a tu .BAT o tu Acceso Directo: +set net_noipx 1
+// "0" - No
+// "1" - Sí
+seta net_noipx "1"
+
+
+// Desactivar UDP
+// Deberás agregarlo a tu .BAT o tu Acceso Directo: +set net_noudp 0
+// "0" - No
+// "1" - Sí
+seta net_noudp "0"
+
+
+// Desactivar la Información de Depuración
+seta g_no_script_spam "1"
+
+
+// Permitir el Acceso Remoto del Cliente a la Consola
+// "0" - No
+// "1" - Sí
+seta sv_allowClientConsole "0"
+
+
+// Permitir el uso de Cheats en el Servidor
+// "0" - No
+// "1" - Sí
+seta sv_cheats "0"
+
+
+// Verificar los Archivos del Cliente
+// "0" - No
+// "1" - Sí
+// No usar con un Servidor RIP o con sus Archivos Modificados
+seta sv_pure "1"
+
+
+// Segundos Mínimos para poder Conectar con el servidor
+// 0 - 1800
+seta sv_reconnectlimit "3"
+
+
+// Los paquetes de CMD máximos enviados al servidor por segundo
+// El valor tiene que ser "FPS/N", y redondear con un número para arriba (Donde "FPS" representa com_maxfps y "N" un número natural)
+// Ejemplo si tienes "333 FPS" constantes:
+// 333/1 = 333     (No puedes usar este valor, y aquí no debes redondear con un número para arriba)
+// 333/2 = 166.5   (No puedes usar este valor, y aquí debes redondear con un número para arriba "166.5" pasa a ser "167")
+// 333/3 = 111     (No puedes usar este valor, y aquí debes redondear con un número para arriba "111" pasa a ser "112")
+// 333/4 = 83.25   (Puedes usar este valor, y aquí debes redondear con un número para arriba "83.25" pasa a ser "84")
+// Etc...
+// Aquí debes saber tu "velocidad de subida" en bytes
+// Por defecto ...: "30"
+// Valores .......: "15" hasta "125"
+seta cl_maxpackets "63"
+
+
+// Controla la cantidad de tiempo de la Interpolación entre "snaps"
+// "-10" - <90 ping
+// "-20" - >90 ping
+seta cl_timenudge "-10"
+
+
+// El máximo de FPS permitidos en el cliente, afecta en la física del juego
+// Se recomienda que uses uno de los siguientes valores
+// 1000/1 = 1000
+// 1000/2 = 500
+// 1000/3 = 333
+// 1000/4 = 250
+// Etc...Debes quitar la parte decimal en caso de que la tenga (1000/3 = 333.333 pero lo pones como 333)
+// Por defecto ...: "85"
+// Valores .......: "0" hasta "1000"
+seta com_maxfps "125"
+
+
+// La tasa en que enviás datos (Bytes por segundo)
+// Aquí debes saber tu "velocidad de subida" en bytes
+// Por defecto ...: "25000"
+// Valores .......: "3000" hasta "100000"
+seta rate "25000"
+
+
+// La cantidad de veces que el servidor se actualiza a sí mismo, similar a los "ticks"
+// Debe ser igual a sv_network_fps o divisible entre si
+// Por defecto ...: "20"
+// Valores .......: "1" hasta "30" 
+seta snaps "25"
+
+
+// Duplica los paquetes enviados para combatir la pérdida de paquetes 
+// Usar en caso de tener pérdida de paquetes
+// "0"    1   - 20  ping
+// "1"    20  - 40  ping
+// "2"    40  - 60  ping
+// "3"    60  - 80  ping
+// "4"    80  - 100 ping
+// "5"    100 - 999 ping
+seta cl_packetdup "0"
+
+
+// La cantidad de veces que el servidor se actualiza a sí mismo, similar a los "ticks"
+// Por defecto ...: "50"
+// Valores .......: "20" hasta "200"
+seta sv_network_fps "125"
+
+
+// La tasa máxima de envío de datos que permite el servidor (Bytes por segundo)
+// Por defecto ...: "25000"
+// Valores .......: "0" hasta "450000"
+seta sv_maxRate "25000"
+
+
+// Hacer que los Clientes guarden Datos para Ahorrar el Ancho de Banda del Servidor
+// "1" - Si
+// "0" - No
+seta sv_clientArchive "1"
+
+
+// Segundos sin Ningún Mensaje cuando un Cliente está Cargando
+// 0 - 1800
+seta sv_connectTimeout "120"
+
+
+// Segundos sin Ningún Mensaje para Volver a Conectar con el Servidor
+// 0 - 1800
+seta sv_rejoinTimeout "5"
+
+
+// Tiempo de Espera en Segundos antes de ser Expulsado del Servidor por Conexión Interrumpida
+// 0 - 1800
+seta sv_timeout "20"
+
+
+// Segundos para Sincronizar los Mensajes después de la Des-conexión
+// 0 - 1800
+seta sv_zombietime "2"
+```
+
+### TeknoMW3-Servidor.bat
+```bat
+:: Suponiendo que estas usando el TeknoMW3-Servidor.bat, puedes agregar estos otros comandos.
+:: PD: Y si no lo estas usando, revisa dicho archivo y copia los comandos que no tienes en tu .bat actual (o acceso directo)
+START /wait TeknoMW3_Server_Launcher.exe +set dedicated 2 +set sv_config Servidor.cfg +set net_ip 192.168.1.100 +set net_noipx 1 +set net_port 17850 +set net_masterServerPort 17851 +start_map_rotate -enable_slow_motion -no_integrity
+
+:: +set net_ip 192.168.1.100 .........: Reemplaza  con la IPv4 Interna que tienes definida en tu teknogods.ini (revisa la parte de teknogods.ini para saber cual es).
+:: +set net_noipx 1 ..................: Desactivar el Protocolo IPX.
+:: +set net_noudp 0 ..................: Activar el Protocolo UDP.
+:: +set net_port 17850 ...............: Puerto de juego del servidor (permite conectar). Puedes cambiar el puerto por otro (27016 por defecto).
+:: +set net_masterServerPort 17851 ...: Puerto del Servidor Maestro (permite que tu servidor aparezca en la lista de servidores). Puedes cambiar el puerto por otro (27017 por defecto).
+:: -enable_slow_motion ...............: Activa la cámara lenta en la cámara de muerte final, si notas que la misma no se muestra correctamente, te recomiendo eliminar este parámetro.
+:: -no_integrity .....................: Saltea la verificación SHA-256 de los Mapas.
+```
