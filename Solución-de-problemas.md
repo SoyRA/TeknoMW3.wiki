@@ -126,6 +126,19 @@ Estos son los problemas que se presentan únicamente del lado del Servidor (el c
 
 ## Cuando pongo los mapas mp_moab (Gulch) / mp_boardwalk (Boardwalk), me aparece este error: animation xx not defined in anim tree yy
 - Ambos mapas no son soportados por TeknoMW3 (por ahora)
+- Agrego, en la 2.8.0.4 parece ser que estos mapas dan error:
+```
+// animation xx not defined in anim tree yy
+- Sanctuary ......: mp_meteora
+- Oasis ..........: mp_qadeem
+- Getaway ........: mp_hillside_ss
+- Vortex .........: mp_six_ss
+- Boardwalk ......: mp_boardwalk
+- Gulch ..........: mp_moab
+
+// Server Shutdown
+- Decommission ...: mp_shipbreaker
+```
 
 ## Cuando inicio mi servidor, me aparece: failed to create ban database 'bans.db'
 - Es un error causado por la versión actual de TeknoMW3
