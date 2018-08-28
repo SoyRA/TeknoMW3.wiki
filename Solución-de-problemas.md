@@ -138,7 +138,7 @@ Estos son los problemas que se presentan únicamente del lado del Servidor (el c
 // Server Shutdown
 - Decommission ...: mp_shipbreaker
 ```
-- La solución es que el Servidor reemplace su **zone\english\patch_mp.ff** por el de la última versión del juego. Puedes descargar dicho archivo [aquí](https://a.doko.moe/poxhdf.zip) (ojo! pertenece a la v1.9.461 👀 ).
+- **Buscando una solución para el Cliente y Servidor...**
 
 ## Cuando inicio mi servidor, me aparece: failed to create ban database 'bans.db'
 - Es un error causado por la versión actual de TeknoMW3
