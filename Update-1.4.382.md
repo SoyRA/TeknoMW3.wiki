@@ -1,3 +1,13 @@
+<blockquote>
+<p>⚠️ Aviso<br>
+<b>- Cliente:</b> Solo necesita de los archivos <b>iw5mp.exe</b> y <b>localized_ui_mp.ff</b> de la <b>1.4.382</b><br>
+<b>- Servidor:</b> Solo necesita del archivo <b>iw5mp_server.exe</b> de la <b>1.4.382</b><br>
+<b>*</b> El resto de archivos deben ser de la última versión del juego.<br>
+<br>
+<br>
+POR AHORA esta VERIFICADO para TeknoMW3 2.8.0.4, más tarde verificaré que pasa con el 2.92 y 2.7.0.1 (versiones que son SOLO para SP / SO).</p>
+</blockquote>
+
 # Parche 1.4.382
 - TeknoMW3 no proporciona ningún tipo de archivos del CoD: MW 3 a las personas (juego base, actualizaciones, DLC, etc), dado que no apoya a la piratería.
 - Pero eso no significa que no podamos decirte todos los archivos necesarios (y su Checksum) para verificar que tienes todo lo necesario.
