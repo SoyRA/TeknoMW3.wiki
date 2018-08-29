@@ -20,7 +20,8 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - Lee este tema: [How to verify game files with Steam](https://forum.teknogods.com/viewtopic.php?f=59&t=13492)
 
 ## ¿TeknoMW3 tendrá soporte para las Operaciones Especiales, Modo Caos, etc?
-- No, TeknoMW3 ha sido cancelado (hey...por ahora). :P
+- No, TeknoMW3 ha sido cancelado (hey...por ahora). :P 
+- Puedes usar [TeknoMW3 2.92](https://github.com/SoyRA/TeknoMW3/wiki/TekonMW3-2.92) mientras tanto.
 
 ## ¿Cómo puedo crear mi servidor dedicado?
 - La forma simple y sin detalle: [Guía para instalar TeknoMW3 en el Servidor](https://github.com/SoyRA/TeknoMW3/wiki/Servidor)
