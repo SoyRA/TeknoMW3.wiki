@@ -23,8 +23,8 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y el iw5sp.exe de la
 
 1. Ve a donde tienes el juego base (\steamapps\common\Call of Duty Modern Warfare 3) y copia toda la carpeta. Para luego pegarla en otro lado ("C:\Juegos\CoD MW 3", por ejemplo).
 2. Copia el iw5sp.exe de la v1.9.446 y pégalo donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
-3. Descarga [TeknoMW3](XXX) y pega todo su contenido donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
-4. Ejecuta TeknoMW3.exe y sigue con el [Proceso de Configuración](XXX)
+3. Descarga [TeknoMW3](https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/2.92/TeknoMW3%20(v2.92).zip) y pega todo su contenido donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
+4. Ejecuta TeknoMW3.exe y sigue con el [Proceso de Configuración](https://github.com/SoyRA/TeknoMW3/wiki/TekonMW3-2.92#proceso-de-configuraci%C3%B3n)
 
 
 ## Proceso de Configuración
