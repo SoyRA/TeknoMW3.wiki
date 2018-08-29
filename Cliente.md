@@ -10,6 +10,7 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 
 ### Aviso
 * Recuerda que TeknoMW3 no apoya la piratería. Si has conseguido el juego o sus DLCs por otro medio, no podrás recibir soporte.
+* El Cliente solo necesita el **iw5mp.exe** y **localized_ui_mp.ff** de la **[versión 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382)**, el resto de archivos no es necesario
 
 ## Proceso de Instalación
 Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la v1.4.382...puedes continuar leyendo. :P 
