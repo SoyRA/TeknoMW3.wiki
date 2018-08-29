@@ -48,7 +48,7 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - Puede ser que el Servidor Maestro de TeknoMW3 se haya caído, así que deberás esperar (se informará en [Discord](https://discord.gg/7Wxn85M) cuando este vuelva y todo)
 - Asegúrate de estar en la pestaña "Internet" de la lista de servidores.
 - Asegúrate de reiniciar los Filtros en la lista de servidores.
-- Limpia tus DNS (el gran "ipconfig /flushdns" en Windows, busca como hacerlo (por Internet) si no sabes).
+- Limpia tus DNS (el gran `ipconfig /flushdns` en Windows, busca como hacerlo (por Internet) si no sabes).
 
 ## He sido baneado del servidor de X ¿Cual es su sitio web?
 - No realizamos un seguimiento de los sitios web o actividades de los servidores. Si quieres obtener un unban tendrás que encontrar su sitio a partir de lo que publicaron en el servidor o utilizar Google. Muchos de los clanes usan "enjin", así que también puedes intentarlo allí.
