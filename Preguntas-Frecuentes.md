@@ -75,3 +75,8 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - Una vez dentro del juego, debes darle a **PLAY** y esperar a que termine de "conectar con los servicios en línea".
 - Minimiza el juego, y en el Launcher (que sigue abierto) deberás darle a **Unlock All**.
 - Listo, ya puedes volver al juego para editar tus clases, titulo, emblema, etc, etc.
+
+## ¿Cómo puedo reiniciar mis estadísticas y/o eliminar mi perfil al 100%?
+- Debes eliminar la carpeta **dw** (o dentro de esta, eliminar todos los archivos **.stat**).
+- Debes eliminar la carpeta **players2** (o dentro de esta, eliminar todos los **.iw5**).
+- [OPCIONAL] Debes eliminar el archivo **teknogods.ini** (o dentro de este, cambiar el valor de tu **ID**).
