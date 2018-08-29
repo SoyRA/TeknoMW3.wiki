@@ -30,19 +30,19 @@ Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher
 Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, luego guarda y cierra el archivo
 
 ## Cuando inicio el juego, me aparece un error diciendo que falta algún archivo .DLL en mi equipo / Couldn't load localization.txt / Couldn't load image xxx
-- Debes reparar tu juego con Steam (lee [esto](https://forum.teknogods.com/viewtopic.php?f=59&t=13492) si no sabes como hacerlo), luego debes volver a aplicar el Parche 1.4.382 y el TeknoMW3.
+- Debes reparar tu juego con Steam (lee [esto](https://forum.teknogods.com/viewtopic.php?f=59&t=13492) si no sabes como hacerlo), luego debes volver a aplicar el [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) y el TeknoMW3.
 
 ## Cuando inicio el juego, aparece un mensaje de error "La aplicación no ha podido iniciarse correctamente" y/o el Launcher está tildado mostrando este mensaje "Patching Con_Maxfps"
-- Es probable que hayas olvidado de instalar el Parche 1.4.382, así que deberás de hacer la solución del error anterior.
+- Es probable que hayas olvidado de instalar el [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382), así que deberás de hacer la solución del problema anterior.
 
 ## Cuando entro a un servidor, soy expulsado instantáneamente por "Invalid connection." / "Try removing your hacks." / "Try using official TeknoMW3 files."
 - Verifica los archivos de tu juego con Steam (lee [esto](https://forum.teknogods.com/viewtopic.php?f=59&t=13492) si no sabes como hacerlo)
-- Vuelve a aplicar el Parche 1.4.382 (preferiblemente, intenta buscar otro link mejor)
+- Vuelve a aplicar el [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) (preferiblemente, intenta buscar otro link mejor)
 - Vuelve a instalar el TeknoMW3 (asegúrate de estar usando los archivos oficiales y actualizados)
 - Elimina tu **teknogods.ini** antes de iniciar el juego
 
 ## Apenas abro el Launcher, este se crashea
-- Suponiendo que tienes la última versión de TeknoMW3, ¿tienes algún *d3d9.dll* en la carpeta de tu juego? puede ser que estés intentando usar ReShade, SweetFX u otros y sean los causantes.
+- Suponiendo que tienes la última versión de TeknoMW3, ¿tienes algún **d3d9.dll** en la carpeta de tu juego? puede ser que estés intentando usar ReShade, SweetFX u otros y sean los causantes.
 
 ## Cuando quiero abrir el juego usando el Launcher, obtengo el error "Could not write to process memory. Error was: 487"
 - No estamos 100% seguros que causa este problema, pero puedes intentar esto:
@@ -57,7 +57,7 @@ Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, lu
 - Si el problema sigue, intenta hacer todo de nuevo pero sin poner tu antigua **ID=XXXXXXXX** (todas tus estadísticas se reiniciarán)
 
 ##  El juego inicia, pero yo sólo consigo una pantalla negra
-- Suponiendo que tienes bien tus archivos del juego base, del Parche 1.4.382 y de TeknoMW3: Intenta actualizar los controladores de tu placa de vídeo
+- Suponiendo que tienes bien tus archivos del juego base, del [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) y de TeknoMW3: Intenta actualizar los controladores de tu placa de vídeo
 
 ## No puedo ver el botón del servidores!
 - Opciones -> Servidor Dedicado -> Habilitar Explorador de Servidor Dedicado
@@ -67,14 +67,14 @@ Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, lu
 - Puede ser que el Servidor Maestro de TeknoMW3 se haya caído, así que deberás esperar (se informará en [Discord](https://discord.gg/7Wxn85M) cuando este vuelva y todo)
 - Asegúrate de estar en la pestaña "Internet" de la lista de servidores.
 - Asegúrate de reiniciar los Filtros en la lista de servidores.
-- Limpia tus DNS (el gran "ipconfig /flushdns" en Windows, busca como hacerlo (por Internet) si no sabes).
+- Limpia tus DNS (el gran `ipconfig /flushdns` en Windows, busca como hacerlo (por Internet) si no sabes).
 
 ## Mi juego se crashea!
 - Por favor, asegúrese de que su clantag y título no contengan espacios (ni caracteres especiales, solo alfanuméricos). **[NO DEBERÍA PASAR MÁS, ES UN ERROR VIEJO]**
 - Si el problema se produce cuando intenta conectarse a un servidor, es posible que los datos de su jugador hayan sido dañados por un servidor malintencionado. Renombra la carpeta **players2** e inténtalo de nuevo; si el problema se ha solucionado, esto significa que los datos de tu antiguo jugador han sido dañados y desafortunadamente has perdido todos los desbloqueos/XP, etc.
 
 ## Intento crear una clase, y todas las armas salen en negro / gris
-- Tu archivo **localized_ui_mp.ff** (que se encuentra en **\zone\spanish** (o el idioma en que tengas el juego)) no es de la versión 1.4.382, así que deberás conseguirlo en dicha versión (y en tu idioma) para solucionar el problema.
+- Tu archivo **localized_ui_mp.ff** (que se encuentra en **\zone\spanish** (o el idioma en que tengas el juego)) no es de la [versión 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382), así que deberás conseguirlo en dicha versión (y en tu idioma) para solucionar el problema.
 - Si tienes el juego en Inglés, puedes usar este: [\zone\english\localized_ui_mp.ff](https://mega.nz/#!a8tnkTbS!juEEC9YGrt-y1kWG00xCnmpUSsb4E2Fv431TBttD0nk)
 
 ## El Matchmaking no funciona
@@ -82,10 +82,11 @@ Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, lu
 - TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [How to enable the server list](https://forum.teknogods.com/viewtopic.php?f=59&t=10384)
 
 ## Soy expulsado del servidor por "Impure client detected. Invalid IWD files referenced! iw_xx.iwd"
-- Esto se debe a una versión incorrecta del archivo mencionado en el mensaje de error; se encuentra en su carpeta **main**. Repara tus archivos de juego con Steam y reinstala TeknoMW3. Asegúrate de que el parche 1.4.382 que estás usando no contiene ese archivo.
+- Esto se debe a una versión incorrecta del archivo mencionado en el mensaje de error; se encuentra en su carpeta **main**. Repara tus archivos de juego con Steam y reinstala TeknoMW3. Asegúrate de que el [parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) que estás usando no contiene ese archivo.
 
 ## No puedo jugar al Modo Campaña (SP) / Operaciones Especiales (SO)
 - TeknoMW3 no tiene soporte para ninguno de los dos...al menos, por ahora. :P 
+- Puedes usar [TeknoMW3 2.92](https://github.com/SoyRA/TeknoMW3/wiki/TekonMW3-2.92) mientras tanto.
 
 ## Obtengo un error diciendo "Sus datos están corruptos o no se descargaron correctamente"
 - Esto se debe a que se han corrompido tus archivos que almacenan tus estadísticas y demás datos de tu perfil. Lamentablemente deberás borrarlos y empezar de cero.
@@ -100,7 +101,7 @@ Estos son los problemas que se presentan únicamente del lado del Servidor (el c
 
 ## Mi servidor no aparece en la lista de servidores
 - Lo más probable es que su servidor esté detrás de un NAT. Esto significa que los paquetes enviados a su IP son entregados a su enrutador doméstico y luego descartados porque nada está escuchando en el puerto al que se dirige el paquete. Para solucionar este problema, deberá reenviar los puertos del enrutador (deberás buscar de como abrir los puertos, básicamente)
-- Otra causa podría ser un Firewall mal configurado.Puede intentar deshabilitar el Firewall de Windows para ver si ésta es la razón. Por favor, recuerde que deshabilitarlo permanentemente es una mala idea. Debería agregar una excepción apropiada para **TeknoMW3_Server_Launcher.exe** e **iw5mp_server.exe**
+- Otra causa podría ser un Firewall mal configurado. Puede intentar deshabilitar el Firewall de Windows para ver si ésta es la razón. Por favor, recuerde que deshabilitarlo permanentemente es una mala idea. Debería agregar una excepción apropiada para **TeknoMW3_Server_Launcher.exe** e **iw5mp_server.exe**
 - Por último, asegúrese de que está utilizando la versión más reciente de TeknoMW3. Tenga en cuenta que si no se puede ver ningún servidor en la lista de servidores, lo más probable es que sea un problema con el servidor maestro, no con su servidor dedicado o configuración de red
 
 ## Mi servidor se crashea al momento de expulsar a un jugador
@@ -113,12 +114,12 @@ Estos son los problemas que se presentan únicamente del lado del Servidor (el c
 
 ## Al intentar conectar a mi servidor, recibo este mensaje: Unable to connect to host
 - Asegúrate de que tu servidor sea visible en la lista de servidores ([Mi servidor no aparece en la lista de servidores](https://github.com/SoyRA/TeknoMW3/wiki/Soluci%C3%B3n-de-problemas/#mi-servidor-no-aparece-en-la-lista-de-servidores)), solucionando eso es la forma más conocida de solucionar este error
-- Si el problema sigue, cambie el **net_port** (deberá abrir dicho puerto en su Router, permitir en el Firewall, etc)
+- Si el problema sigue, cambie el **net_port** y **net_masterServerPort** (deberá abrir dichos puertos en su Router, permitir en el Firewall, etc)
 - Si aún así, sigue el problema...intenta desactivar todos los scripts, quizás alguno esta causando el fallo
 - Y si aún sigue todo, te recomiendo ir al [Discord](https://discord.gg/7Wxn85M) y pedir soporte...y explicando que ya has intentado todos los pasos
 
 ## Cuando alguien muere en mi servidor, el mismo se apaga y todos los jugadores son expulsados con este mensaje: Error getting persistent data. See console.
-- Esto se debe a que tu **patch_mp.ff** (que se encuentra en **\zone\spanish**; o el idioma en que tengas el juego) no es de la versión 1.4.382; así que deberás conseguir dicho archivo (o buscar un link mejor)
+- Esto se debe a que tu **patch_mp.ff** (que se encuentra en **\zone\spanish**; o el idioma en que tengas el juego) no es de la [versión 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382); así que deberás conseguir dicho archivo (o buscar un link mejor)
 
 ## Algunos jugadores son expulsado cuando alguien más se une al juego con este mensaje: Server Disconnected
 - Esto sucede cuando comparten el mismo **ID**
@@ -157,3 +158,4 @@ Estos son los problemas que se presenten por problemas tanto del lado del Client
 
 ## No puedo encontrar el Parche 1.4.382
 - Lee esto: [Downloading the 1.4.382 patch](https://forum.teknogods.com/viewtopic.php?f=59&t=37864)
+- Y si quieres verificar que estas descargando lo correcto, puedes leer esto: [Update 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382)
