@@ -1,7 +1,7 @@
 <blockquote>
-<p>⚠️ Aviso<br>
-TeknoMW3 ya no proporciona soporte a esta versión.<br>
-Cualquier problema y error...no esperes ayuda y/o solución al respecto, lo siento. :c!</p>
+<p>⚠️<b>AVISO</b><br>
+<b>-</b> TeknoMW3 ya no proporciona soporte a esta versión.<br>
+<b>-</b> No podrás usar esta versión y la <b>v2.8.0.4</b> al mismo tiempo porque ambos modifican el <b>TeknoMW3.dll</b></p>
 </blockquote>
 
 # TeknoMW3 (2.9.2.0)
@@ -9,4 +9,116 @@ Cualquier problema y error...no esperes ayuda y/o solución al respecto, lo sien
 - Si quieres jugar al **Modo Multijugador (MP)**, no podrás usar esta versión de TeknoMW3. Tampoco puedes tener esta versión y la más reciente (2.8.0.4) en simultaneo, dado que ambos modifican el **TeknoMW3.dll**.
 
 ## Requisitos
-- Esperar a que termina de crear esta página. . _  .
+Tanto el Cliente (el quien se quiere unir) como el Host (el quien creará la sala y todo el tema) necesitan cumplir los mismos requisitos para poder tener TeknoMW3 y que este funcione sin problemas.
+
+- Conexión en LAN (si no están bajo la misma red (físicamente), pueden usar programas como [Hamachi](https://www.vpn.net/), [Evolve](https://www.evolvehq.com/w), etc).
+- Una copia del [Call of Duty: Modern Warfare 3](https://store.steampowered.com/app/115300/) (no es obligatorio los DLCs). Recuerda que puedes usar el [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.info/app/42750/) en caso de no tener el juego comprado (pero necesitarás el **iw5sp.exe** para iniciarlo).
+- El archivo **iw5sp.exe** de la **versión 1.9.446**.
+- Permitir **TeknoMW3.exe** e **iw5sp.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso).
+- Leer todo para no cometer errores.
+
+
+## Proceso de Instalación
+Suponiendo que ya tienes el juego base, sus DLCs (opcional) y el iw5sp.exe de la v1.9.446...puedes continuar leyendo. :P 
+
+1. Ve a donde tienes el juego base (\steamapps\common\Call of Duty Modern Warfare 3) y copia toda la carpeta. Para luego pegarla en otro lado ("C:\Juegos\CoD MW 3", por ejemplo).
+2. Copia el iw5sp.exe de la v1.9.446 y pégalo donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
+3. Descarga [TeknoMW3](XXX) y pega todo su contenido donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
+4. Ejecuta TeknoMW3.exe y sigue con el [Proceso de Configuración](XXX)
+
+
+## Proceso de Configuración
+### Como Host
+- **IP Address and Port (MP only)**: En el primer campo, debes poner tu IPv4 Interna (192.168.1.100, por ejemplo). En el segundo campo, debes poner un Puerto que no este en uso (27016, por ejemplo).
+- **Settings**: Aquí debes poner el nombre que quieres tener dentro del juego (caracteres alfanuméricos solamente, por favor) y el Campo de Visión (FOV).
+- **Coop**: Aquí deberás hacer click en "Start as host" para que tu juego se abra. Una vez dentro, deberás darle a "TeknoGods Coop" y listo (ahora el cliente puede conectarse). Configura todo a tu gusto y dale a **START OP** cuando tu y el cliente estén listos.
+
+
+### Como Cliente
+- **IP Address and Port (MP only)**: En el primer campo, debes poner la IPv4 del Host (192.168.1.100, por ejemplo). En el segundo campo, debes poner el Puerto del Host (27016, por ejemplo).
+- **Settings**: Aquí debes poner el nombre que quieres tener dentro del juego (caracteres alfanuméricos solamente, por favor) y el Campo de Visión (FOV).
+- **Coop**: Aquí deberás hacer click en "Start as client" para que tu juego se abra. Una vez el Host te diga que tiene todo listo, deberás darle a "TeknoGods Coop" y te conectará con el Host (si todo va bien, claro).
+
+
+## Hacer que TeknoMW3 2.9.2.0 y TeknoMW3 2.8.0.4 puedan coexistir
+<blockquote>
+<p>⚠️<b>AVISO</b><br>
+<b>-</b> Puede ser que debas guardar tu <b>teknogods.ini</b>, porque ambas versiones usan el mismo archivo.</p>
+</blockquote>
+
+### Forma Manual
+- Crea una carpeta llamada **TeknoMW3-Backup** donde tienes el juego (y TeknoMW3 2.8.0.4) instalado.
+- Dentro de dicha carpeta, crea una carpeta llamada **2.8.0.4** y otra llamada **2.92**
+- Dentro de la carpeta **2.8.0.4**, debes poner el **TeknoMW3.dll** del **TeknoMW3 2.8.0.4**.
+- Dentro de la carpeta **2.92**, debes poner el **TeknoMW3.dll** del **TeknoMW3 2.92**.
+- Cada vez que quieras iniciar uno u otro, deberás de copiar su respectivo **TeknoMW3.dll** y pegarlo en la carpeta del juego.
+
+### Forma Automática
+- Tienes que hacer lo mismo de arriba (**Forma Manual**), pero el último paso lo reemplazaremos con un **Batch** :P 
+- Abre el **Bloc de Notas** u otro editor de texto.
+- Copia y edita (la parte de **:: Rutas** solamente, se supone) este código:
+```batch
+@ECHO OFF
+TITLE TeknoMW3 Launcher
+COLOR 07
+
+
+:: Rutas
+:: Edita "C:\Juegos\CoD MW 3" por la ruta donde tienes el CoD: MW 3
+SET IW5M=%IW5M%C:\Juegos\CoD MW 3
+
+
+:: Menú para decidir que hacer
+:Menu
+CLS
+ECHO.
+ECHO /////////////////////////////////////////////////////////
+ECHO ////                    TeknoMW3                     ////
+ECHO /////////////////////////////////////////////////////////
+ECHO.
+ECHO [ 1 ] Iniciar el Modo Indivisual / Operaciones Especiales
+ECHO [ 2 ] Iniciar el Modo Multijugador
+ECHO.
+ECHO.
+SET /P VER="Que desea hacer? "
+IF %VER%==1 goto SPSO
+IF %VER%==2 goto MP
+
+
+:: Opción 1
+:SPSO
+CLS
+ECHO.
+ECHO /////////////////////////////////////////////////////
+ECHO ////                    AVISO                    ////
+ECHO /////////////////////////////////////////////////////
+ECHO.
+ECHO Iniciando el Modo Indivisual / Operaciones Especiales
+ECHO Puedes cerrar esta ventana tras iniciarse el Launcher
+ECHO.
+ECHO.
+CD /D "%IW5M%"
+COPY /V /Y "%IW5M%\TeknoMW3-Backup\2.92\TeknoMW3.dll" "%IW5M%\TeknoMW3.dll"
+TeknoMW3.exe
+EXIT
+
+
+:: Opción 2
+:MP
+CLS
+ECHO.
+ECHO /////////////////////////////////////////////////////
+ECHO ////                    AVISO                    ////
+ECHO /////////////////////////////////////////////////////
+ECHO.
+ECHO Iniciando el Modo Multijugador
+ECHO Puedes cerrar esta ventana tras iniciarse el Launcher
+ECHO.
+ECHO.
+CD /D "%IW5M%"
+COPY /V /Y "%IW5M%\TeknoMW3-Backup\2.8.0.4\TeknoMW3.dll" "%IW5M%\TeknoMW3.dll"
+TeknoMW3_Client_Launcher.exe
+EXIT
+```
+- Guárdalo donde tienes donde tienes el juego (y TeknoMW3 2.8.0.4) instalado con el nombre **TeknoMW3-Client.bat** (por ejemplo).
+- Inicia el **TeknoMW3-Client.bat**, escribe el número del TeknoMW3 que quieras iniciar (**1** para **2.92** y **2** para **2.8.0.4**) y pulsa **Entrar**.
