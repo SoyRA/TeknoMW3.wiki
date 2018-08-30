@@ -1,12 +1,12 @@
 <blockquote>
 <p>⚠️<b>AVISO</b><br>
 <b>-</b> TeknoMW3 ya no proporciona soporte a esta versión.<br>
-<b>-</b> No podrás usar esta versión y la <b>v2.8.0.4</b> al mismo tiempo porque ambos modifican el <b>TeknoMW3.dll</b></p>
+<b>-</b> Si quieres usar esta versión y la <b>v2.8.0.4</b> al mismo tiempo, deberás leer más abajo que hacer.</p>
 </blockquote>
 
 # TeknoMW3 (2.9.2.0)
 - Si solamente quieres jugar al **Modo Individual (SP)**, **Operaciones Especiales (SO)** y/o en **Cooperativo** (solamente SO), puedes usar **TeknoMW3 2.92**.
-- Si quieres jugar al **Modo Multijugador (MP)**, no podrás usar esta versión de TeknoMW3. Tampoco puedes tener esta versión y la más reciente (2.8.0.4) en simultaneo, dado que ambos modifican el **TeknoMW3.dll**.
+- Si quieres jugar al **Modo Multijugador (MP)**, no podrás usar esta versión de TeknoMW3. Si quieres tener esta versión y la más reciente (2.8.0.4) en simultaneo, deberás leer esto: [Hacer que TeknoMW3 2.9.2.0 y TeknoMW3 2.8.0.4 puedan coexistir](https://github.com/SoyRA/TeknoMW3/wiki/TekonMW3-2.92#hacer-que-teknomw3-2920-y-teknomw3-2804-puedan-coexistir)
 
 ## Requisitos
 Tanto el Cliente (el quien se quiere unir) como el Host (el quien creará la sala y todo el tema) necesitan cumplir los mismos requisitos para poder tener TeknoMW3 y que este funcione sin problemas.
@@ -43,7 +43,7 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y el iw5sp.exe de la
 ## Hacer que TeknoMW3 2.9.2.0 y TeknoMW3 2.8.0.4 puedan coexistir
 <blockquote>
 <p>⚠️<b>AVISO</b><br>
-<b>-</b> Puede ser que debas guardar tu <b>teknogods.ini</b>, porque ambas versiones usan el mismo archivo.</p>
+<b>-</b> Puede ser que debas guardar tu <b>teknogods.ini</b>, <b>players2\settings_c.zip.iw5</b> y <b>players2\settings_s.zip.iw5</b>, porque ambas versiones usan el mismo archivo.</p>
 </blockquote>
 
 ### Forma Manual
