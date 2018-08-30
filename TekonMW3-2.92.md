@@ -100,6 +100,7 @@ ECHO.
 CD /D "%IW5M%"
 COPY /V /Y "%IW5M%\TeknoMW3-Backup\2.92\TeknoMW3.dll" "%IW5M%\TeknoMW3.dll"
 TeknoMW3.exe
+COPY /V /Y "%IW5M%\TeknoMW3-Backup\2.8.0.4\TeknoMW3.dll" "%IW5M%\TeknoMW3.dll"
 EXIT
 
 
@@ -122,3 +123,8 @@ EXIT
 ```
 - Guárdalo donde tienes donde tienes el juego (y TeknoMW3 2.8.0.4) instalado con el nombre **TeknoMW3-Client.bat** (por ejemplo).
 - Inicia el **TeknoMW3-Client.bat**, escribe el número del TeknoMW3 que quieras iniciar (**1** para **2.92** y **2** para **2.8.0.4**) y pulsa **Entrar**.
+<blockquote>
+<p>⚠️<b>AVISO</b><br>
+<b>-</b> El <b>Batch</b> para el <b>Modo Individual / Operaciones Especiales</b> hace que, cuando <b>TeknoMW3.exe</b> es cerrado (al 100%, no debe ni aparecer en la lista de procesos), copiará el <b>TeknoMW3.dll</b> de la 2.8.0.4</b>.<br>
+<b>*</b> Lo hago así por si solamente quieres usar este .bat únicamente para jugar SP / SO, mientras que para el MP seguirás ejecutando tu TeknoMW3_Client_Launcher.exe :P</p>
+</blockquote>
