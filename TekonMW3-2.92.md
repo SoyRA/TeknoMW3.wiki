@@ -76,7 +76,7 @@ ECHO /////////////////////////////////////////////////////////
 ECHO ////                    TeknoMW3                     ////
 ECHO /////////////////////////////////////////////////////////
 ECHO.
-ECHO [ 1 ] Iniciar el Modo Indivisual / Operaciones Especiales
+ECHO [ 1 ] Iniciar el Modo Individual / Operaciones Especiales
 ECHO [ 2 ] Iniciar el Modo Multijugador
 ECHO.
 ECHO.
@@ -93,7 +93,7 @@ ECHO /////////////////////////////////////////////////////
 ECHO ////                    AVISO                    ////
 ECHO /////////////////////////////////////////////////////
 ECHO.
-ECHO Iniciando el Modo Indivisual / Operaciones Especiales
+ECHO Iniciando el Modo Individual / Operaciones Especiales
 ECHO Puedes cerrar esta ventana tras iniciarse el Launcher
 ECHO.
 ECHO.
