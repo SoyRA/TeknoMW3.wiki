@@ -26,3 +26,4 @@
   * [Cliente](https://github.com/SoyRA/TeknoMW3/wiki/Optimizar-TeknoMW3#cliente)
   * [Servidor](https://github.com/SoyRA/TeknoMW3/wiki/Optimizar-TeknoMW3#servidor)
 * [[B3] Big Brother Bot](https://github.com/Musta1337/TeknoMW3/wiki/Big-Brother-Bot-Setup)
+* [TeknoMW3 2.92](https://github.com/SoyRA/TeknoMW3/wiki/TekonMW3-2.92)
