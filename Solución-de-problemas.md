@@ -75,7 +75,9 @@ Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, lu
 
 ## Intento crear una clase, y todas las armas salen en negro / gris
 - Tu archivo **localized_ui_mp.ff** (que se encuentra en **\zone\spanish** (o el idioma en que tengas el juego)) no es de la [versión 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382), así que deberás conseguirlo en dicha versión (y en tu idioma) para solucionar el problema.
-- Si tienes el juego en Inglés, puedes usar este: [\zone\english\localized_ui_mp.ff](https://mega.nz/#!a8tnkTbS!juEEC9YGrt-y1kWG00xCnmpUSsb4E2Fv431TBttD0nk)
+- Si tienes el juego en Inglés, puedes usar este: [\zone\english\localized_ui_mp.ff](https://mega.nz/#!VsNTlarI!roruXMr0zDpH409M6W8jXzZrB4vQempy9M66G26bkCw)
+- Si tienes el juego en Alemán, puedes usar este: [\zone\german\localized_ui_mp.ff](https://mega.nz/#!o4FlBKxI!8HvTuNbluhx5HSUICsevWV4cipiA5g2NlIDWuJh3lOs)
+- Si tienes el juego en Italiano, puedes usar este: [\zone\italian\localized_ui_mp.ff](https://mega.nz/#!x9NTHCga!oRgy6lBuncPZQTt9sydv6705i2Pdgdy8TJDsKr_LISw)
 
 ## El Matchmaking no funciona
 - TeknoMW3 no tiene implementado el sistema de Matchmaking, así que buscar partida como haces en Steam / Consola no funcionará.
