@@ -539,17 +539,17 @@ Algunas opciones puede que ya no existan y/o funcionen, y que la información pu
 [Network]
 NetworkInterface=255
 NetworkInterfaceList=[0 = 192.168.1.100; 1 = 5.245.99.104; 255 (default) = ANY IP]
-#ExternalIP=64.233.186.94
 GlobalBans=false
 OnlineMode=true
-#MasterServer=kebl.in:27017
+#ExternalIP=203.279.200.211
+#MasterServer=mw3master.teknogods.com:27017
 
 # El NÚMERAL / HASHTAG / "#" indica que dicha línea es un comentario y no será leída (por lo tanto, si no eliminas dicho símbolo al inicio de "ExternalIP", no tomará la IP que le pongas).
 # NetworkInterface .......: Usará la IPv4 Interna definida en "NetworkInterfaceList".
 # NetworkInterfaceList ...: Todas las IPv4 Interna que ha detectado en tu Equipo (en MI caso: "0" corresponde a Ethernet - "1" corresponde a Hamachi - "255" tomará cualquier IP, muy probablemente la que tenga menor Métrica).
-# ExternalIP .............: Si modificando los dos comandos anteriores no resuelve que tu servidor no este tomando bien su IP Externa, puedes definirla aquí.
 # GlobalBans .............: "false" desactiva la Lista de Baneos Global - "true" activa la Lista de Baneos Global.
 # OnlineMode .............: "false" tu servidor no aparecerá en el Servidor Maestro - "true" tu servidor aparecerá en el Servidor Maestro.
+# ExternalIP .............: Si modificando los dos comandos anteriores no resuelve que tu servidor no este tomando bien su IP Externa, puedes definirla aquí.
 # MasterServer ...........: IP:Puerto del Servidor Maestro (no tocar, no descomentar, NADA) . _  .
 ```
 
