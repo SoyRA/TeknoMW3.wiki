@@ -81,3 +81,35 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - Debes eliminar la carpeta **dw** (o dentro de esta, eliminar todos los archivos **.stat**).
 - Debes eliminar la carpeta **players2** (o dentro de esta, eliminar todos los **.iw5**).
 - [OPCIONAL] Debes eliminar el archivo **teknogods.ini** (o dentro de este, cambiar el valor de tu **ID**).
+
+## ¿Cómo puedo seleccionar mi Titulo desde el Launcher?
+- Lamentablemente no hay una "Vista Previa" del número de **Clan Title** que podemos asignar desde el Launcher. Así que mi recomendación es poner el juego en **Modo Ventana** (con o sin bordes) y usar la Tabla de abajo como referencia. :P 
+- Recuerda que el **Clan Title** va desde **0 - 511**, si cuentas desde el número 1 (como esta en la tabla), tendrás que **restarle 1** al número final para que sea el correcto.
+- Por ejemplo: La **Bandera de España** esta en la **Página 23** y es el **Número 477**, pero en el **Clan Title** del Launcher debo poner **476**. :c!
+
+| Page 1/25 | Page 1/25 | Page 1/25 |
+| :---:     | :---:     | :---:     |
+| 01        | 08        | 15        |
+| 02        | 09        | 16        |
+| 03        | 10        | 17        |
+| 04        | 11        | 18        |
+| 05        | 12        | 19        |
+| 06        | 13        | 20        |
+| 07        | 14        | 21        |
+
+- Ah, si. Puedes mirar este enlace como referencia en caso de no querer hacer "muchas" cuentas: [Playercard/Modern Warfare 3 Titles](http://callofduty.wikia.com/wiki/Playercard/Modern_Warfare_3_Titles)
+
+## ¿Cómo puedo seleccionar mi Emblema desde el Launcher?
+- Lamentablemente no hay una "Vista Previa" del número de **Clan Emblem** que podemos asignar desde el Launcher. Así que mi recomendación es poner el juego en **Modo Ventana** (con o sin bordes) y usar la Tabla de abajo como referencia. :P 
+- Recuerda que el **Clan Emblem** va desde **0 - 350**, si cuentas desde el número 1 (como esta en la tabla), tendrás que **restarle 1** al número final para que sea el correcto.
+- Por ejemplo: El **Logo de CoD 4: MW** esta en la **Página 1** y es el **Número 43**, pero en el **Clan Emblem** del Launcher debo poner **42**. :c!
+
+| Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 |
+| :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    |
+| 01       | 06       | 11       | 16       | 21       | 26       | 31       | 36       | 41       | 46       |
+| 02       | 07       | 12       | 17       | 22       | 27       | 32       | 37       | 42       | 47       |
+| 03       | 08       | 13       | 18       | 23       | 28       | 33       | 38       | 43       | 48       |
+| 04       | 09       | 14       | 19       | 24       | 29       | 34       | 39       | 44       | 49       |
+| 05       | 10       | 15       | 20       | 25       | 30       | 35       | 40       | 45       | 50       |
+
+- Ah, si. Puedes mirar este enlace como referencia en caso de no querer hacer "muchas" cuentas: [Playercard/Modern Warfare 3 Emblems](http://callofduty.wikia.com/wiki/Playercard/Modern_Warfare_3_Emblems)
