@@ -83,6 +83,7 @@ Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, lu
 - ~~Si tienes el juego en Polaco, puedes usar este: [zone\polish\localized_ui_mp.ff](XXX)~~
 - ~~Si tienes el juego en Ruso, puedes usar este: [zone\russian\localized_ui_mp.ff](XXX)~~
 - ~~Si tienes el juego en Español, puedes usar este: [zone\spanish\localized_ui_mp.ff](XXX)~~
+- Para los otros idiomas, puedes intentar esto: [¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382#c%C3%B3mo-puedo-jugar-por-teknomw3-en-cualquier-idioma)
 
 ## El Matchmaking no funciona
 - TeknoMW3 no tiene implementado el sistema de Matchmaking, así que buscar partida como haces en Steam / Consola no funcionará.
