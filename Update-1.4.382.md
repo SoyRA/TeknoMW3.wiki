@@ -1,5 +1,5 @@
 <blockquote>
-<p>⚠️ Aviso<br>
+<p><b>⚠️ Aviso</b><br>
 <b>- Cliente:</b> Solo necesita de los archivos <b>iw5mp.exe</b> y <b>localized_ui_mp.ff</b> de la <b>1.4.382</b><br>
 <b>- Servidor:</b> Solo necesita del archivo <b>iw5mp_server.exe</b> de la <b>1.4.382</b><br>
 <b>*</b> El resto de archivos deben ser de la última versión del juego.<br>
@@ -134,3 +134,36 @@ zone\english\ui.ff
 zone\english\ui_mp.ff
 localization.txt
 ```
+
+## ¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?
+- Como se dice siempre, necesitas de la [Update 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) para jugar. Pese a que solo necesitas 2 archivos (en el caso del cliente), uno de ellos cambia según el idioma (localized_ui_mp.ff)
+- Todo porque el único fallo es que "[Intento crear una clase, y todas las armas salen en negro / gris](https://github.com/SoyRA/TeknoMW3/wiki/Soluci%C3%B3n-de-problemas#intento-crear-una-clase-y-todas-las-armas-salen-en-negro--gris)". Y solo hemos encontrado dicho archivo para el juego en Inglés, Alemán e Italiano.
+
+### Pero no todo esta perdido!
+- El único fallo que se presenta al usar el **localized_ui_mp.ff** (del juego en Inglés) en otro idioma, es el error **Couldn't load image 'specialty_new'**
+- Por lo tanto, se podría "burlar" dicho error haciendo algunas pequeñas modificaciones
+
+### Paso 1
+- Renombrar tu **\zone\spanish\localized_ui_mp.ff** a **localized_ui_mp.ff.bak** (si tienes el juego en "Ruso", será "\zone\russian\localized_ui_mp.ff"...y así)
+- Descargar el [\zone\english\localized_ui_mp.ff](https://mega.nz/#!VsNTlarI!roruXMr0zDpH409M6W8jXzZrB4vQempy9M66G26bkCw), pero copiar solamente el **localized_ui_mp.ff** y pegarlo en tu **\zone\spanish**
+
+### Paso 2
+- Crear una copia de seguridad de tu **\main\localized_spanish_iw00.iwd**, dado que editarás el original (si tienes el juego en "Ruso", será "\main\localized_russian_iw00.iwd"...y así)
+- Abrir dicho archivo con [WinRAR](https://www.winrar.es/descargas) u otro
+- Entrar a la carpeta **images** y extraer el archivo **specialty_new_nonenglish.iwi** (ojo, extraer...el archivo debe seguir ahí, pero tendrás una copia en tu escritorio o donde sea)
+- Renombrar el **specialty_new_nonenglish.iwi** que has extraído, a **specialty_new.iwi**
+- Añadir dicho archivo a tu **\main\localized_spanish_iw00.iwd** (dentro de la carpeta **images**)
+
+### Paso 3
+- Listo, ya esta...ahora se supone que todo funciona a la perfección.
+
+<blockquote>
+<p><b>⚠️ Aviso</b><br>
+<b>-</b> Se ha verificado que este metodo funciona con <b>Francés</b> y <b>Español</b> ✅<br>
+<br>
+<b>-</b> No se ha podido verificar con <b>Japonés</b>, <b>Polaco</b> y <b>Ruso</b> ❗<br>
+<b>*</b> Esto no significa que no funcione, tan solo no puedo asegurar que debas editar el "\main\localized_XXXXXX_iw00.iwd"<br>
+<br>
+<b>-</b> No debes seguir esta guía si tienes <b>Inglés</b>, <b>Alemán</b> o <b>Italiano</b> ❌<br>
+<b>*</b> Dado que dispones del "localized_ui_mp.ff" correspondiente en el enlace de más arriba.</p>
+</blockquote>
