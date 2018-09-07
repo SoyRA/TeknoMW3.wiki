@@ -16,7 +16,7 @@ Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher
 
 Renombrar **steam_api.dll** a **steam_api.dll.bak**, renombrar **TeknoMW3C.dll** a **steam_api.dll** e iniciar (a partir de ahora) el juego desde el **iw5mp.exe** (para volver todo a como era antes, deberás seguir los mismos pasos, pero a la inversa).
 
-PD: Todo cambio que quieras hacer (nombre, titulo, FPS, FOV, etc) deberás editar manualmente tu **teknogods.ini**
+PD: Todo cambio que quieras hacer (nombre, titulo, FPS, FOV, etc) deberás editar manualmente tu **teknogods.ini** (puedes leer esto para más información: [¿Qué significan las opciones que tiene el teknogods.ini?](https://github.com/SoyRA/TeknoMW3/wiki/Preguntas-Frecuentes#qu%C3%A9-significan-las-opciones-que-tiene-el-teknogodsini)).
 
 ## Mis valores de FPS y FOV no se guardan
 
@@ -68,6 +68,7 @@ Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, lu
 - Asegúrate de estar en la pestaña "Internet" de la lista de servidores.
 - Asegúrate de reiniciar los Filtros en la lista de servidores.
 - Limpia tus DNS (el gran `ipconfig /flushdns` en Windows, busca como hacerlo (por Internet) si no sabes).
+- También puede ser TeknoMW3 este usando la IPv4 Interna incorrecta, puedes leer esto para tratar de resolverlo: [¿Qué significan las opciones que tiene el teknogods.ini?](https://github.com/SoyRA/TeknoMW3/wiki/Preguntas-Frecuentes#qu%C3%A9-significan-las-opciones-que-tiene-el-teknogodsini)
 
 ## Mi juego se crashea!
 - Por favor, asegúrese de que su clantag y título no contengan espacios (ni caracteres especiales, solo alfanuméricos). **[NO DEBERÍA PASAR MÁS, ES UN ERROR VIEJO]**
