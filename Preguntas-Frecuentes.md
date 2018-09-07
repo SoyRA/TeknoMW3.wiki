@@ -113,3 +113,44 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 | 05       | 10       | 15       | 20       | 25       | 30       | 35       | 40       | 45       | 50       |
 
 - Ah, si. Puedes mirar este enlace como referencia en caso de no querer hacer "muchas" cuentas: [Playercard/Modern Warfare 3 Emblems](http://callofduty.wikia.com/wiki/Playercard/Modern_Warfare_3_Emblems)
+
+## ¿Qué significan las opciones que tiene el teknogods.ini?
+- El **teknogods.ini** se genera una vez que abras el juego, aunque hay algunas opciones "ocultas".
+- Puede ser que necesites editar dichas opciones porque no te funciona el Launcher o algún otro motivo. :P 
+
+```INI
+[Settings]
+Name=
+ID=
+FOV=90
+HPAllowed=true
+Clantag=
+Title=
+ClanTile=
+ClanEmblem=
+Maxfps=91
+[Network]
+NetworkInterface=255
+NetworkInterfaceList=[0 = 192.168.1.100; 1 = 5.245.99.104; 255 (default) = ANY IP]
+GlobalBans=false
+OnlineMode=true
+#ExternalIP=203.279.200.211
+#MasterServer=mw3master.teknogods.com:27017
+
+# El NÚMERAL / HASHTAG / "#" indica que dicha línea es un comentario y no será leída (por lo tanto, si no eliminas dicho símbolo al inicio de "ExternalIP", no tomará la IP que le pongas).
+# Name ...................: El nombre que quieres tener dentro del juego (15 caracteres máximo).
+# ID .....................: Tu ID única que se genera automáticamente (8 caracteres, alfanumérico).
+# FOV ....................: El Campo de Visión que quieres tener dentro del juego (65-90).
+# HPAllowed ..............: Activar o Desactivar los Parches Opcionales.
+# Clantag ................: El Clan Tag que quieres tener dentro del juego (4 caracteres máximo).
+# Title ..................: El texto que quieras tener en tu Titulo dentro del juego (25 caracteres máximo).
+# ClanTile ...............: El Titulo que quieras tener dentro del juego (0-511).
+# ClanEmblem .............: El Emblema que quieras tener dentro del juego (0-350).
+# Maxfps .................: Limite de FPS que quieras tener dentro del juego (46-500) - Te recomiendo que pongas el resultado de 1000/X (1000/4 = 250 FPS, por ejemplo).
+# NetworkInterface .......: Usará la IPv4 Interna definida en "NetworkInterfaceList".
+# NetworkInterfaceList ...: Todas las IPv4 Interna que ha detectado en tu Equipo (en MI caso: "0" corresponde a Ethernet - "1" corresponde a Hamachi - "255" tomará cualquier IP, muy probablemente la que tenga menor Métrica).
+# GlobalBans .............: "false" desactiva la Lista de Baneos Global - "true" activa la Lista de Baneos Global.
+# OnlineMode .............: "false" tu servidor no aparecerá en el Servidor Maestro - "true" tu servidor aparecerá en el Servidor Maestro.
+# ExternalIP .............: Si modificando los dos comandos anteriores no resuelve que tu servidor no este tomando bien su IP Externa, puedes definirla aquí.
+# MasterServer ...........: IP:Puerto del Servidor Maestro (no tocar, no descomentar, NADA) . _  .
+```
