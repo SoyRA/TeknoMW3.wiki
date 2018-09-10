@@ -43,7 +43,7 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la
 Hay varios parámetros que puede utilizar con el servidor. Los parámetros son los que se indican a continuación:
 
 |         Parámetro         |                           Descripción                           | Predeterminado |
-|:-------------------------:|:---------------------------------------------------------------:|:--------------:|
+|---------------------------|-----------------------------------------------------------------|:--------------:|
 | +set sv_config            | Nombre de la configuración que se utilizará                     |   server.cfg   |
 | +set net_queryPort        | Puerto de consulta del servidor                                 |      27015     |
 | +set net_authPort         | Puerto de autenticación del servidor (usado también por B3)     |      8766      |
