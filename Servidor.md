@@ -42,19 +42,19 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la
 ## Opciones de Lanzamiento
 Hay varios parámetros que puede utilizar con el servidor. Los parámetros son los que se indican a continuación:
 
-| Parámetro                 | Descripción                                                     | Predeterminado |
-| ---                       | ---                                                             | ---            |
-| +set sv_config            | Nombre de la configuración que se utilizará                     | server.cfg     |
-| +set net_queryPort        | Puerto de consulta del servidor                                 | 27015          |
-| +set net_authPort         | Puerto de autenticación del servidor (usado por B3 también)     | 8766           |
-| +set net_masterServerPort | Puerto del Servidor Maestro                                     | 27017          |
-| +set net_port             | Puerto de juego de servidor                                     | 27016          |
-| +set dedicated            | Determinar la visibilidad del servidor (1 = LAN - 2 = Internet) | 1 (LAN)        |
-| -enable_b3                | Activa B3                                                       | Desactivado    |
-| -secure_b3                | Añade seguridad al B3                                           | Desactivado    |
-| -enable_rcon              | Activa el Server Rcon (requerido para el B3)                    | Desactivado    |
-| -no_integrity             | Saltea la verificación SHA256 de los Mapas                      | Desactivado    |
-| -enable_slow_motion       | Activa la cámara lenta en la cámara de muerte final             | Desactivado    |
+|         Parámetro         |                           Descripción                           | Predeterminado |
+|:-------------------------:|:---------------------------------------------------------------:|:--------------:|
+| +set sv_config            | Nombre de la configuración que se utilizará                     |   server.cfg   |
+| +set net_queryPort        | Puerto de consulta del servidor                                 |      27015     |
+| +set net_authPort         | Puerto de autenticación del servidor (usado también por B3)     |      8766      |
+| +set net_masterServerPort | Puerto del Servidor Maestro                                     |      27017     |
+| +set net_port             | Puerto de juego de servidor                                     |      27016     |
+| +set dedicated            | Determinar la visibilidad del servidor (1 = LAN - 2 = Internet) |        1       |
+| -enable_b3                | Activa B3                                                       |   Desactivado  |
+| -secure_b3                | Añade seguridad al B3                                           |   Desactivado  |
+| -enable_rcon              | Activa el Server Rcon (requerido para el B3)                    |   Desactivado  |
+| -no_integrity             | Saltea la verificación SHA-256 de los Mapas                     |   Desactivado  |
+| -enable_slow_motion       | Activa la cámara lenta en la cámara de muerte final             |   Desactivado  |
 
 ## Colores
 Puedes poner tu nombre, clantag, nombre del servidor, etc en uno de los 12 colores posibles que hay.
