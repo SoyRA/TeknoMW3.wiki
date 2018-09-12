@@ -77,6 +77,17 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - Minimiza el juego, y en el Launcher (que sigue abierto) deberás darle a **Unlock All**.
 - Listo, ya puedes volver al juego para editar tus clases, titulo, emblema, etc, etc.
 
+<blockquote>
+<p><b>⚠️ Aviso</b><br>
+Por ahora esta opción esta <b>bugeada</b>, y pese a que se desbloquea todo...hay dos cosas que no se hacen instantáneamente:<br>
+<b>- Nivel del Arma</b><br>
+<b>- Titulo / Emblema</b><br>
+<br>
+<b>El primero</b> se resuelve fácil, entras a <b>Prestige Shop</b> y compras <b>Regular package</b>, <b>Hardened package</b> y <b>Veteran package</b>.<br>
+<b>El segundo</b> es más tedioso, dado que, el arma con la que aparezcas al jugar, tendrá su nivel máximo automáticamente.<br>
+<b>*</b> Por ejemplo: MP7 y MP9 -> Entrar a una partida -> Seleccionar la clase de la MP7 y MP9 -> Aparecer -> Listo, ya tengo la MP7 y MP9 con su máximo nivel).</p>
+</blockquote>
+
 ## ¿Cómo puedo reiniciar mis estadísticas y/o eliminar mi perfil al 100%?
 - Debes eliminar la carpeta **dw** (o dentro de esta, eliminar todos los archivos **.stat**).
 - Debes eliminar la carpeta **players2** (o dentro de esta, eliminar todos los **.iw5**).
