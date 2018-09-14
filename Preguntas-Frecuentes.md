@@ -85,7 +85,7 @@ Por ahora esta opción esta <b>bugeada</b>, y pese a que se desbloquea todo...ha
 <br>
 <b>El primero</b> se resuelve fácil, entras a <b>Prestige Shop</b> y compras <b>Regular package</b>, <b>Hardened package</b> y <b>Veteran package</b>.<br>
 <b>El segundo</b> es más tedioso, dado que, el arma con la que aparezcas al jugar, tendrá su nivel máximo automáticamente.<br>
-<b>*</b> Por ejemplo: MP7 y MP9 -> Entrar a una partida -> Seleccionar la clase de la MP7 y MP9 -> Aparecer -> Listo, ya tengo la MP7 y MP9 con su máximo nivel).</p>
+<b>*</b> Por ejemplo: MP7 y MP9 -> Entrar a una partida -> Seleccionar la clase de la MP7 y MP9 -> Aparecer -> Listo, ya tengo la MP7 y MP9 con su máximo nivel.</p>
 </blockquote>
 
 ## ¿Cómo puedo reiniciar mis estadísticas y/o eliminar mi perfil al 100%?
