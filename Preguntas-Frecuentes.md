@@ -80,8 +80,8 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 <blockquote>
 <p><b>⚠️ Aviso</b><br>
 Por ahora esta opción esta <b>bugeada</b>, y pese a que se desbloquea todo...hay dos cosas que no se hacen instantáneamente:<br>
-<b>- Nivel del Arma</b><br>
 <b>- Titulo / Emblema</b><br>
+<b>- Nivel del Arma</b><br>
 <br>
 <b>El primero</b> se resuelve fácil, entras a <b>Prestige Shop</b> y compras <b>Regular package</b>, <b>Hardened package</b> y <b>Veteran package</b>.<br>
 <b>El segundo</b> es más tedioso, dado que, el arma con la que aparezcas al jugar, tendrá su nivel máximo automáticamente.<br>
