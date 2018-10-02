@@ -10,14 +10,15 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 
 ## ¿Donde puedo descargar el Parche 1.4.382?
 - Recuerda que TeknoMW3 no apoya la piratería, esto significa que no te podremos dar los archivos del juego base, DLCs, Parche 1.4.382, etc.
-- Pero siempre puedes usar Google (u otro motor de búsqueda) y buscar por tu cuenta (puedes mirar este enlace para saber que archivos son y su Checksum para verificar que están en buen estado: [Update 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382)).
+- Puedes leer esto: [Downloading the 1.4.382 Patch](https://forum.teknomw3.pw/showthread.php?tid=37)
+- Y si necesitas verificar que estas descargando lo correcto, puedes mirar esto: [Update 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382)
 
 ## ¿Por qué no puedes alojar ni compartir los archivos del Parche 1.4.382, el juego base, etc?
 - Porque podría constituir una violación de los derechos de autor y permitir que Activision nos persiga por actos delictivos (y lo más probable es que nos clausure).
 - Esto es exactamente lo que ocurrió con el proyecto FourDeltaOne (4D1), que ponía abiertamente los archivos del juego a disposición de todo el mundo.
 
 ## ¿Cómo puedo reparar/verificar mis archivos de juego con Steam?
-- Lee este tema: [How to verify game files with Steam](https://forum.teknogods.com/viewtopic.php?f=59&t=13492)
+- Lee este tema: [How can I repair/verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=7&pid=16#pid16)
 
 ## ¿TeknoMW3 tendrá soporte para las Operaciones Especiales, Modo Caos, etc?
 - No, TeknoMW3 ha sido cancelado (hey...por ahora). :P 
