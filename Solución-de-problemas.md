@@ -30,13 +30,13 @@ Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher
 Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, luego guarda y cierra el archivo
 
 ## Cuando inicio el juego, me aparece un error diciendo que falta algún archivo .DLL en mi equipo / Couldn't load localization.txt / Couldn't load image xxx
-- Debes reparar tu juego con Steam (lee [How can I repair/verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=7&pid=16#pid16) si no sabes como hacerlo), luego debes volver a aplicar el [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) y el TeknoMW3.
+- Debes reparar tu juego con Steam (lee [esto](https://forum.teknomw3.pw/showthread.php?tid=46) si no sabes como hacerlo), luego debes volver a aplicar el [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) y el TeknoMW3.
 
 ## Cuando inicio el juego, aparece un mensaje de error "La aplicación no ha podido iniciarse correctamente" y/o el Launcher está tildado mostrando este mensaje "Patching Con_Maxfps"
 - Es probable que hayas olvidado de instalar el [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382), así que deberás de hacer la solución del problema anterior.
 
 ## Cuando entro a un servidor, soy expulsado instantáneamente por "Invalid connection." / "Try removing your hacks." / "Try using official TeknoMW3 files."
-- Verifica los archivos de tu juego con Steam (lee [How can I repair/verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=7&pid=16#pid16) si no sabes como hacerlo)
+- Verifica los archivos de tu juego con Steam (lee [esto](https://forum.teknomw3.pw/showthread.php?tid=46) si no sabes como hacerlo)
 - Vuelve a aplicar el [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) (preferiblemente, intenta buscar otro link mejor)
 - Vuelve a instalar el TeknoMW3 (asegúrate de estar usando los archivos oficiales y actualizados)
 - Elimina tu **teknogods.ini** antes de iniciar el juego
