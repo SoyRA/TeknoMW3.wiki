@@ -59,9 +59,8 @@ Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, lu
 ##  El juego inicia, pero yo sólo consigo una pantalla negra
 - Suponiendo que tienes bien tus archivos del juego base, del [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) y de TeknoMW3: Intenta actualizar los controladores de tu placa de vídeo
 
-## No puedo ver el botón del servidores!
-- Opciones -> Servidor Dedicado -> Habilitar Explorador de Servidor Dedicado
-- Lee esto para más detalle: [How to enable the server list](https://teknogods.com/phpbb/viewtopic.php?f=59&t=10384)
+## No puedo ver el botón de servidores!
+- Lee esto: [How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45)
 
 ## Puedo ver el botón de los servidores, pero no veo ningún servidor"
 - Puede ser que el Servidor Maestro de TeknoMW3 se haya caído, así que deberás esperar (se informará en [Discord](https://discord.gg/7Wxn85M) cuando este vuelva y todo)
@@ -88,7 +87,7 @@ Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, lu
 
 ## El Matchmaking no funciona
 - TeknoMW3 no tiene implementado el sistema de Matchmaking, así que buscar partida como haces en Steam / Consola no funcionará.
-- TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [How to enable the server list](https://forum.teknogods.com/viewtopic.php?f=59&t=10384)
+- TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45)
 
 ## Soy expulsado del servidor por "Impure client detected. Invalid IWD files referenced! iw_xx.iwd"
 - Esto se debe a una versión incorrecta del archivo mencionado en el mensaje de error; se encuentra en su carpeta **main**. Repara tus archivos de juego con Steam y reinstala TeknoMW3. Asegúrate de que el [parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) que estás usando no contiene ese archivo.
