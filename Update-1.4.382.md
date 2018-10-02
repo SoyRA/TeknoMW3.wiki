@@ -3,8 +3,6 @@
 <b>- Cliente:</b> Solo necesita de los archivos <b>iw5mp.exe</b> y <b>localized_ui_mp.ff</b> de la <b>1.4.382</b><br>
 <b>- Servidor:</b> Solo necesita del archivo <b>iw5mp_server.exe</b> de la <b>1.4.382</b><br>
 <b>*</b> El resto de archivos deben ser de la última versión del juego.<br>
-<br>
-<b>- TeknoMW3 2.9.2.0:</b> Necesita el <b>iw5sp.exe</b> de la <b>1.9.446</b> (funciona todo, solo tiene SP / SO).</p>
 </blockquote>
 
 # Parche 1.4.382
