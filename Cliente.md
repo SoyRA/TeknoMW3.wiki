@@ -18,13 +18,12 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la
 
 1. Ve a donde tienes el juego base (\steamapps\common\Call of Duty Modern Warfare 3) y copia toda la carpeta. Para luego pegarla en otro lado ("C:\Juegos\CoD MW 3", por ejemplo).
 2. Copia los archivos de la v1.4.382 y pégalos donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
-3. Descarga [TeknoMW3](https://teknogods.com/wp-content/TeknoMW3_2.8.0.4.7z) (v2.8.0.4 por ahora) y pega todo su contenido donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
-4. Descarga el nuevo [TeknoMW3_Client_Launcher.exe](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4) y pegalo donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
-5. Ejecuta TeknoMW3_Client_Launcher.exe y configura todo a tu gusto.
+3. Descarga el [Nuevo TeknoMW3 Client Launcher](https://mega.nz/#!E5kVzA5a!KB408gJSyCKfFs3p0lxRRgFC_anyl1tr9WCjrJ5mVg0) y pega todo su contenido donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
+5. Ejecuta TeknoMW3_Client_Launcher.exe, espera a que termine de descargar todo y luego puedes configurar todo a tu gusto.
 6. Dale click a Play y disfruta del juego.
 
 ## Colores
-Puedes poner tu nombre, clantag, nombre del servidor, etc en uno de los 12 colores posibles que hay.
+Puedes poner tu nombre, insignia del clan, nombre del servidor, etc en uno de los 12 colores posibles que hay.
 
 * ^1 - Rojo
 * ^2 - Verde
