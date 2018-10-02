@@ -18,7 +18,7 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - Esto es exactamente lo que ocurrió con el proyecto FourDeltaOne (4D1), que ponía abiertamente los archivos del juego a disposición de todo el mundo.
 
 ## ¿Cómo puedo reparar/verificar mis archivos de juego con Steam?
-- Lee este tema: [How can I repair/verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=7&pid=16#pid16)
+- Lee este tema: [How to verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=46)
 
 ## ¿TeknoMW3 tendrá soporte para las Operaciones Especiales, Modo Caos, etc?
 - No, TeknoMW3 ha sido cancelado (hey...por ahora). :P 
