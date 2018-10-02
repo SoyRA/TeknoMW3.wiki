@@ -6,7 +6,7 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - Nunca, TeknoMW3 ha sido cancelado (hey...por ahora). :P
 
 ## ¿Donde puedo descargar la última versión de TeknoMW3?
-- No hay un link exacto, por ahora debes revisar el canal **#announcements** en el [Discord de TeknoMW3](https://discord.gg/7Wxn85M).
+- No hay un link exacto, por ahora debes revisar el canal **#announcements** en el [Discord de TeknoMW3](https://discord.gg/7Wxn85M) o visitar su [Sitio Web](https://www.teknomw3.pw/).
 
 ## ¿Donde puedo descargar el Parche 1.4.382?
 - Recuerda que TeknoMW3 no apoya la piratería, esto significa que no te podremos dar los archivos del juego base, DLCs, Parche 1.4.382, etc.
@@ -64,14 +64,17 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 
 ## ¿Cómo puedo crear un Infinity Script?
 - Por ahora, puedes usar los dos enlaces de abajo como guía...espero que te sirvan. :P
-- [Getting started with writing InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=76&t=11470)
-- [Compiling InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=59&t=13184)
+- [Getting started writing plugins with InfinityScript 1.1](https://forum.teknomw3.pw/showthread.php?tid=13)
+- [Getting started writing plugins with InfinityScript 1.5](https://forum.teknomw3.pw/showthread.php?tid=16)
+- **[VIEJO]** [Getting started with writing InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=76&t=11470)
+- **[VIEJO]** [Compiling InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=59&t=13184)
 
 ## Mis armas están en gris / negro ¿Qué puedo hacer?
 - Tu archivo **localized_ui_mp.ff** (que se encuentra en \zone\spanish (o el idioma en que tengas el juego)) no es de la [versión 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382), así que deberás conseguirlo en dicha versión (y en tu idioma) para solucionar el problema.
+- Más información en: [Solución de problemas: Intento crear una clase, y todas las armas salen en negro / gris](https://github.com/SoyRA/TeknoMW3/wiki/Soluci%C3%B3n-de-problemas#intento-crear-una-clase-y-todas-las-armas-salen-en-negro--gris)
 
 ## ¿Cómo puedo desbloquear todo?
-- Debes usar el [Nuevo Launcher de TeknoMW3](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4), que incorpora la opción de Desbloquear Todo. Luego ponerlo donde tienes el juego (reemplazando el antiguo **TeknoMW3_Client_Launcher.exe**), y ejecutarlo.
+- Debes usar el [Nuevo Launcher de TeknoMW3](https://mega.nz/#!E5kVzA5a!KB408gJSyCKfFs3p0lxRRgFC_anyl1tr9WCjrJ5mVg0), que incorpora la opción de Desbloquear Todo. Luego ponerlo donde tienes el juego (reemplazando el antiguo **TeknoMW3_Client_Launcher.exe**), y ejecutarlo.
 - Selecciona **Settings**, edita **Unlock all - Level** y **Unlock All - Prestige**, y finalmente dale a **Save** para guardar el Nivel y Prestigio que quieres tener dentro del juego; ahora dale a **Play**
 - Una vez dentro del juego, debes darle a **PLAY** y esperar a que termine de "conectar con los servicios en línea".
 - Minimiza el juego, y en el Launcher (que sigue abierto) deberás darle a **Unlock All**.
