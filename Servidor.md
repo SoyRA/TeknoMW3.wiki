@@ -23,10 +23,8 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la
 
 1. Ve a donde tienes el juego base (\steamapps\common\Call of Duty Modern Warfare 3) y copia toda la carpeta. Para luego pegarla en otro lado ("C:\Juegos\CoD MW 3", por ejemplo).
 2. Copia los archivos de la v1.4.382 y pégalos donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
-3. Descarga [TeknoMW3](https://teknogods.com/wp-content/TeknoMW3_2.8.0.4.7z) (v2.8.0.4 por ahora) y pega todo su contenido donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
-4. Descarga el nuevo [TeknoMW3_Client_Launcher.exe](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4) y pegalo donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
-5. Ejecuta TeknoMW3_Client_Launcher.exe y configura todo a tu gusto.
-6. Cierra todo porque tu quieres un servidor dedicado e,é (en el paso 4, este .exe verifica y descarga los archivos de TeknoMW3 para Cliente y Servidor, por eso te lo hago ejecutar) y ponte a leer la parte de [Configuración del Servidor Dedicado](https://github.com/SoyRA/TeknoMW3/wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado))
+3. Descarga [TeknoMW3](https://mega.nz/#!8t1HCDaZ!uioNTTFnTZKhAhj8OW7QBZnc3BU9vxfpGiZhfzQXKOs) (v2.8.0.4 por ahora) y pega todo su contenido donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
+4. Ponte a leer la parte de [Configuración del Servidor Dedicado](https://github.com/SoyRA/TeknoMW3/wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado)
 
 ## Configuración del Servidor Dedicado
 * Editar el **server.cfg** que se encuentra en la carpeta **admin** a gusto (puedes usar mi [Servidor.cfg](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/admin/Servidor.cfg) que esta todo en Español y agrega un par de comandos que TeknoMW3 soporta)
