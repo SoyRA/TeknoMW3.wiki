@@ -294,7 +294,8 @@ seta sensitivity "1"
 
 // También puedes desactivar la "Aceleración del Ratón" en Windows (http://donewmouseaccel.blogspot.com/2010/03/markc-windows-7-mouse-acceleration-fix.html), recomendado para este juego dado que no cuenta con "Raw Input" (Entrada Directa)
 // También puedes usar "www.mouse-sensitivity.com" para tener la misma sensibilidad en otros juegos (por ejemplo, quizás en CoD: MW 2 tienes una sensibilidad perfecta y la quieres pasar a CoD: MW 3)
-// Aquí un vídeo que te puede servidor para "calibrar tu sensibilidad" la primera vez: https://www.youtube.com/watch?v=u2CAPcI6SBc
+// Aquí un vídeo que te puede servir para "calibrar tu sensibilidad" la primera vez: https://www.youtube.com/watch?v=u2CAPcI6SBc
+// PD: Tener más DPI y menos Sensibilidad en el juego, es mejor...SOLO si notas esto: https://www.youtube.com/watch?v=8XNUp70mDlQ
 // Si notas que tu Ratón va "lageado" o "dando saltos" en algunas ocasiones, puede ser que tengas el Polling Rate es un valor que no sea "125" (dado que CoD no tiene soporte para 500 Hz, 1000 Hz, etc)
 
 
