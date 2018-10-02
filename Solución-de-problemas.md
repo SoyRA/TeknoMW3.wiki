@@ -10,9 +10,9 @@ Ve a donde tienes el juego instalado y crea una carpeta llamada **dw** y otra ll
 
 - **Solución 2**
 
-Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu TeknoMW3_Client_Launcher.exe). También puedes probar con el [Nuevo Launcher](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4).
+Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu TeknoMW3_Client_Launcher.exe). También puedes probar con el [Nuevo TeknoMW3 Client Launcher](https://mega.nz/#!E5kVzA5a!KB408gJSyCKfFs3p0lxRRgFC_anyl1tr9WCjrJ5mVg0).
 
-- **Solución 3** (solución critica)
+- **Solución 3** (solución crítica)
 
 Renombrar **steam_api.dll** a **steam_api.dll.bak**, renombrar **TeknoMW3C.dll** a **steam_api.dll** e iniciar (a partir de ahora) el juego desde el **iw5mp.exe** (para volver todo a como era antes, deberás seguir los mismos pasos, pero a la inversa).
 
@@ -23,20 +23,20 @@ PD: Todo cambio que quieras hacer (nombre, titulo, FPS, FOV, etc) deberás edita
 Hay varias posibles soluciones a este problema:
 - **Solución 1**
 
-Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu TeknoMW3_Client_Launcher.exe). También puedes probar con el [Nuevo Launcher](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4).
+Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu TeknoMW3_Client_Launcher.exe). También puedes probar con el [Nuevo TeknoMW3 Client Launcher](https://mega.nz/#!E5kVzA5a!KB408gJSyCKfFs3p0lxRRgFC_anyl1tr9WCjrJ5mVg0).
 
 - **Solución 2**
 
 Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, luego guarda y cierra el archivo
 
 ## Cuando inicio el juego, me aparece un error diciendo que falta algún archivo .DLL en mi equipo / Couldn't load localization.txt / Couldn't load image xxx
-- Debes reparar tu juego con Steam (lee [esto](https://forum.teknogods.com/viewtopic.php?f=59&t=13492) si no sabes como hacerlo), luego debes volver a aplicar el [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) y el TeknoMW3.
+- Debes reparar tu juego con Steam (lee [How can I repair/verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=7&pid=16#pid16) si no sabes como hacerlo), luego debes volver a aplicar el [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) y el TeknoMW3.
 
 ## Cuando inicio el juego, aparece un mensaje de error "La aplicación no ha podido iniciarse correctamente" y/o el Launcher está tildado mostrando este mensaje "Patching Con_Maxfps"
 - Es probable que hayas olvidado de instalar el [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382), así que deberás de hacer la solución del problema anterior.
 
 ## Cuando entro a un servidor, soy expulsado instantáneamente por "Invalid connection." / "Try removing your hacks." / "Try using official TeknoMW3 files."
-- Verifica los archivos de tu juego con Steam (lee [esto](https://forum.teknogods.com/viewtopic.php?f=59&t=13492) si no sabes como hacerlo)
+- Verifica los archivos de tu juego con Steam (lee [How can I repair/verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=7&pid=16#pid16) si no sabes como hacerlo)
 - Vuelve a aplicar el [Parche 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) (preferiblemente, intenta buscar otro link mejor)
 - Vuelve a instalar el TeknoMW3 (asegúrate de estar usando los archivos oficiales y actualizados)
 - Elimina tu **teknogods.ini** antes de iniciar el juego
@@ -166,5 +166,5 @@ Estos son los problemas que se presenten por problemas tanto del lado del Client
 - Debes descargar e instalar el [Visual C++ 2013 Redistributable Packages (x86)](https://download.microsoft.com/download/2/E/6/2E61CFA4-993B-4DD4-91DA-3737CD5CD6E3/vcredist_x86.exe)
 
 ## No puedo encontrar el Parche 1.4.382
-- Lee esto: [Downloading the 1.4.382 patch](https://forum.teknogods.com/viewtopic.php?f=59&t=37864)
+- Lee esto: [Downloading the 1.4.382 Patch](https://forum.teknomw3.pw/showthread.php?tid=37)
 - Y si quieres verificar que estas descargando lo correcto, puedes leer esto: [Update 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382)
