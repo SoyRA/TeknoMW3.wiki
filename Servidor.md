@@ -54,6 +54,78 @@ Hay varios parámetros que puede utilizar con el servidor. Los parámetros son l
 | -no_integrity             | Saltea la verificación SHA-256 de los Mapas                     |   Desactivado  |
 | -enable_slow_motion       | Activa la cámara lenta en la cámara de muerte final             |   Desactivado  |
 
+# Comandos básicos
+```C
+// Iniciar la rotación, y, por lo tanto, el servidor.
+start_map_rotate
+
+
+// Muestra la lista de jugadores y otros datos del servidor
+status
+
+
+// Expulsar a un jugador por su Número de Cliente
+// Ejemplo sin motivo: dropclient 1
+// Ejemplo con motivo: dropclient 1 "Motivo"
+dropclient
+kickclient
+
+
+// Expulsar a un jugador por su Nombre
+// Ejemplo sin motivo: drop "Nombre"
+// Ejemplo con motivo: drop "Nombre" "Motivo"
+drop
+kick
+
+
+// Expulsar permanentemente a un jugador por su Número de Cliente
+// Ejemplo sin motivo: banclient 1
+// Ejemplo con motivo: banclient 1 "Motivo"
+banclient
+
+
+// Expulsar permanentemente a un jugador por su Nombre
+// Ejemplo sin motivo: ban "Nombre"
+// Ejemplo con motivo: ban "Nombre" "Motivo"
+ban
+
+
+// Apaga el servidor
+killserver
+
+
+// Cambiar a un mapa especifico
+// Ejemplo a Dome: map mp_dome
+map
+
+
+// Reinicia el Mapa Actual
+map_restart
+
+
+// Reiniciar el Mapa Actual, pero sin recargarlo
+fast_restart
+
+
+// Cierra el servidor
+quit
+
+
+// Muestra información detallada sobre un jugador
+// Ejemplo: dumpuser "Nombre"
+dumpuser
+
+
+// Carga un InfinityScript que se encuentre en la carpeta "scripts". Tomará efecto al cambiar de mapa!
+// Ejemplo: loadScript "MiPlugin.dll"
+loadScript
+
+
+// Descarga un InfinityScript que haya sido cargado previamente. Tomará efecto al cambiar de mapa!
+// Ejemplo: loadScript "MiPlugin.dll"
+unloadScript
+```
+
 ## Colores
 Puedes poner tu nombre, clantag, nombre del servidor, etc en uno de los 12 colores posibles que hay.
 
