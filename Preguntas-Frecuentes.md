@@ -25,8 +25,7 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - Puedes usar [TeknoMW3 2.92](https://github.com/SoyRA/TeknoMW3/wiki/TekonMW3-2.92) mientras tanto.
 
 ## ¿Cómo puedo crear mi servidor dedicado?
-- La forma simple y sin detalle: [Guía para instalar TeknoMW3 en el Servidor](https://github.com/SoyRA/TeknoMW3/wiki/Servidor)
-- La forma simple y con detalle: [Creating a TeknoMW3 Dedicated Server](https://forum.teknogods.com/viewtopic.php?f=59&p=111197) (pero no esta muy actualizado que digamos)
+- Lee esto: [Guía para instalar TeknoMW3 en el Servidor](https://github.com/SoyRA/TeknoMW3/wiki/Servidor)
 
 ## ¿Por qué mi servidor dedicado no aparece en TeknoMW3?
 - Tienes los puertos cerrados
