@@ -1,7 +1,7 @@
 # Cliente
 - Optimizar el cliente para un mejor rendimiento (tanto de FPS como de Conexión).
 - Recuerda que todos los Call of Duty se basan en el mismo Motor (**Id Tech 3** / **Quake III engine**), así que puedes buscar información sobre CoD, CoD: UO, CoD 2, CoD 4: MW, etc. y puede servirte para este CoD. :P 
-- Esta sección sigue **EN CONSTRUCCIÓN**.
+- ![](https://img.shields.io/badge/Estado-En%20Construcci%C3%B3n-red.svg?logo=github&logoColor=FFF&colorA=0e0e0e&colorB=ff3366&style=flat)
 
 ## Paso #01: Entrar al juego y configurar algunas opciones.
 - **Resolution**: Ponemos la más baja posible, en este caso **640x480** (dicha resolución tiene una Relación de Aspecto de **4:3**)
