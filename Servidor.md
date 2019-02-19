@@ -15,7 +15,7 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 * Puede ser que debas eliminar (o cambiar el nombre) a tu carpeta **admin** y utilizar todo en la carpeta **players2** (o viceversa).
 * Deberás abrir el puerto que uses con el comando **net_port** (por defecto: 27016) para permitir que los jugadores puedan conectar a tu servidor.
 * Deberás abrir el puerto que uses con el comando **net_masterServerPort** (por defecto: 27017) para permitir que tu servidor aparezca en la lista de servidores.
-* TeknoMW3 no es compatible oficialmente con **Linux**, pero puedes Hex-Editar el **iw5mp_server.exe** para que use el **TeknoMW3S.dll** en vez del **steam_api.dll** (casi siempre lo guardan con el nombre **iw5mp_server_wine.exe**, y esto es para **NO** tener que usar el **TeknoMW3_Server_Launcher.exe**). Luego de eso te tocará usar algo como **[Wine](https://www.winehq.org/)** y **[Mono](https://wiki.winehq.org/Mono)**.
+* TeknoMW3 no es compatible oficialmente con **Linux**, pero puedes Hex-Editar el **iw5mp_server.exe** para que use el **TeknoMW3S.dll** en vez del **steam_api.dll** (casi siempre lo guardan con el nombre **iw5mp_server_wine.exe**, y esto es para **NO** tener que usar el **TeknoMW3_Server_Launcher.exe**). Luego de eso te tocará usar algo como **[Wine](https://www.winehq.org/)** y **[Mono](https://wiki.winehq.org/Mono)** (puedes leer la guía [Instalar TeknoMW3 en el Servidor (Linux - Ubuntu)](../wiki/Servidor-Linux) para más detalle).
 
 ## Proceso de Instalación
 Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la v1.4.382...puedes continuar leyendo. :P 
