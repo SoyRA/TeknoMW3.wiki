@@ -7,7 +7,7 @@
 ## ¿Donde puedo descargar el Parche 1.4.382?
 - Recuerda que TeknoMW3 no apoya la piratería, esto significa que no te podremos dar los archivos del juego base, DLCs, Parche 1.4.382, etc.
 - Puedes leer esto: [Descargando el Parche 1.4.382](https://forum.teknomw3.pw/showthread.php?tid=66)
-  - Y si necesitas verificar que estas descargando lo correcto, puedes mirar esto: [Update 1.4.382](../Update-1.4.382)
+  - Y si necesitas verificar que estas descargando lo correcto, puedes mirar esto: [Update 1.4.382](../wiki/Update-1.4.382)
 
 ## ¿Por qué no puedes alojar ni compartir los archivos del Parche 1.4.382, el juego base, etc?
 - Porque podría constituir una violación de los derechos de autor y permitir que Activision nos persiga por actos delictivos (y lo más probable es que nos clausure).
