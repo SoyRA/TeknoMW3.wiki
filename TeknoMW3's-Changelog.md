@@ -265,7 +265,7 @@ For example: if (args[“name”].ToLower().Contains(“hax”)) { Utilities.Set
 HPAllowed=true
 ```
 
-## New Launcher - [Link](https://mega.nz/#!r9NDjArK!WmXpz4Dh6h7KedzDlg10nJSv12bPTHwTGVX8u43dqf4)
+## New Launcher - [Link](https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/TeknoMW3_Client_Launcher.exe)
 - Launcher can self update.
 - Launcher will keep client and server files up to date.
 - Missing or Corrupted files will be replaced with new files. (TeknoMW3 Client/Server Files only)
