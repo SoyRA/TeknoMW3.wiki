@@ -6,13 +6,14 @@
 
 # TeknoMW3 (2.9.2.0)
 - Si solamente quieres jugar al **Modo Individual (SP)**, **Operaciones Especiales (SO)** y/o en **Cooperativo** (solamente SO), puedes usar **TeknoMW3 2.92**.
-- Si quieres jugar al **Modo Multijugador (MP)**, no podrás usar esta versión de TeknoMW3. Si quieres tener esta versión y la más reciente (2.8.0.4) en simultaneo, deberás leer esto: [Hacer que TeknoMW3 2.9.2.0 y TeknoMW3 2.8.0.4 puedan coexistir](https://github.com/SoyRA/TeknoMW3/wiki/TekonMW3-2.92#hacer-que-teknomw3-2920-y-teknomw3-2804-puedan-coexistir)
+- Si quieres jugar al **Modo Multijugador (MP)**, no podrás usar esta versión de TeknoMW3. Si quieres tener esta versión y la más reciente (2.8.0.4) en simultáneo, deberás leer esto: **[Hacer que TeknoMW3 2.9.2.0 y TeknoMW3 2.8.0.4 puedan coexistir](../wiki/TekonMW3-2.92#hacer-que-teknomw3-2920-y-teknomw3-2804-puedan-coexistir)**
 
 ## Requisitos
 Tanto el Cliente (el quien se quiere unir) como el Host (el quien creará la sala y todo el tema) necesitan cumplir los mismos requisitos para poder tener TeknoMW3 y que este funcione sin problemas.
 
-- Conexión en LAN (si no están bajo la misma red (físicamente), pueden usar programas como [Hamachi](https://www.vpn.net/), [Evolve](https://www.evolvehq.com/w), etc).
-- Una copia del [Call of Duty: Modern Warfare 3](https://store.steampowered.com/app/115300/) (no es obligatorio los DLCs). Recuerda que puedes usar el [Call of Duty: Modern Warfare 3 - Dedicated Server](https://steamdb.info/app/42750/) en caso de no tener el juego comprado (pero necesitarás el **iw5sp.exe** para iniciarlo).
+- Conexión en LAN (si no están bajo la misma red (físicamente), pueden usar programas como [Radmin VPN](https://www.radmin-vpn.com/es/), [Hamachi](https://www.vpn.net/), [Evolve](https://www.evolvehq.com/), etc).
+  - No es obligatorio mientras el Host use su IPv4 Interna (192.168.1.10 - Ejemplo) y el Cliente la IPv4 Externa del Host (104.24.109.229 - Ejemplo)...y que el Host tenga el puerto abierto en TCP y UDP. :P
+- Una copia del [Call of Duty: Modern Warfare 3](https://store.steampowered.com/app/115300/) (no es obligatorio los DLCs). Recuerda que puedes usar el [Call of Duty: Modern Warfare 3 - Dedicated Server](https://forum.teknomw3.pw/showthread.php?tid=96) en caso de no tener el juego comprado (pero necesitarás el **iw5sp.exe** para iniciarlo).
 - El archivo **iw5sp.exe** de la **versión 1.9.446**.
 - Permitir **TeknoMW3.exe** e **iw5sp.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso).
 - Leer todo para no cometer errores.
@@ -24,7 +25,7 @@ Suponiendo que ya tienes el juego base, sus DLCs (opcional) y el iw5sp.exe de la
 1. Ve a donde tienes el juego base (\steamapps\common\Call of Duty Modern Warfare 3) y copia toda la carpeta. Para luego pegarla en otro lado ("C:\Juegos\CoD MW 3", por ejemplo).
 2. Copia el iw5sp.exe de la v1.9.446 y pégalo donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
 3. Descarga [TeknoMW3](https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/2.92/TeknoMW3%20(v2.92).zip) y pega todo su contenido donde has puesto tu CoD: MW 3 ("C:\Juegos\CoD MW 3", por ejemplo).
-4. Ejecuta TeknoMW3.exe y sigue con el [Proceso de Configuración](https://github.com/SoyRA/TeknoMW3/wiki/TekonMW3-2.92#proceso-de-configuraci%C3%B3n)
+4. Ejecuta TeknoMW3.exe y sigue con el [Proceso de Configuración](../wiki/TekonMW3-2.92#proceso-de-configuraci%C3%B3n)
 
 
 ## Proceso de Configuración
