@@ -18,7 +18,7 @@ Hay varias posibles soluciones a este problema:
 - Debes reparar tu juego con Steam (lee [esto](https://forum.teknomw3.pw/showthread.php?tid=46) si no sabes como hacerlo), luego debes volver a aplicar el [Parche 1.4.382](../wiki/Update-1.4.382) y el TeknoMW3.
 
 ## Cuando inicio el juego, aparece un mensaje de error "La aplicación no ha podido iniciarse correctamente" y/o el Launcher está tildado mostrando este mensaje "Patching Con_Maxfps"
-- Es probable que hayas olvidado de instalar el [Parche 1.4.382](../Update-1.4.382), así que deberás de hacer la solución del problema anterior.
+- Es probable que hayas olvidado de instalar el [Parche 1.4.382](../wiki/Update-1.4.382), así que deberás de hacer la solución del problema anterior.
 
 ## Cuando entro a un servidor, soy expulsado instantáneamente por "Invalid connection." / "Try removing your hacks." / "Try using official TeknoMW3 files."
 - Verifica los archivos de tu juego con Steam (lee [esto](https://forum.teknomw3.pw/showthread.php?tid=46) si no sabes como hacerlo)
