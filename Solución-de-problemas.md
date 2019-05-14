@@ -11,7 +11,7 @@ Hay varias posibles soluciones a este problema:
 ## Mis valores de FPS y FOV no se guardan
 
 Hay varias posibles soluciones a este problema:
-- **Solución 1:** Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu **TeknoMW3_Client_Launcher.exe**). También puedes probar con el [New TeknoMW3 Client Launcher]https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/TeknoMW3_Client_Launcher.exe).
+- **Solución 1:** Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu **TeknoMW3_Client_Launcher.exe**). También puedes probar con el [New TeknoMW3 Client Launcher](https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/TeknoMW3_Client_Launcher.exe).
 - **Solución 2:** Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, luego guarda y cierra el archivo
 
 ## Cuando inicio el juego, me aparece un error diciendo que falta algún archivo .DLL en mi equipo / Couldn't load localization.txt / Couldn't load image xxx
