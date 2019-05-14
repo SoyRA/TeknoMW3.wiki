@@ -10,7 +10,7 @@ Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para p
 ### Aviso
 - Recuerda que TeknoMW3 no apoya la piratería. Si has conseguido el juego o sus DLCs por otro medio, no podrás recibir soporte.
 - ❗ El Cliente solo necesita el **iw5mp.exe** y **localized_ui_mp.ff** de la [versión 1.4.382](../wiki/Update-1.4.382), el resto de archivos no es necesario (haz una copia de seguridad de ambos archivos).
-  - Si no vas a descargar el juego en Inglés, lee esto: [¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](../Update-1.4.382#c%C3%B3mo-puedo-jugar-por-teknomw3-en-cualquier-idioma) Si no eres capaz de hacer esto, piensatelo dos veces antes de descargar el juego en otro idioma (lo cual podrías leer esto para descargarlo en Inglés...básicamente, el "PS" del Paso 5: [[Tutorial] How to verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=46)
+  - Si no vas a descargar el juego en Inglés, lee esto: [¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](../wiki/Update-1.4.382#c%C3%B3mo-puedo-jugar-por-teknomw3-en-cualquier-idioma) Si no eres capaz de hacer esto, piensatelo dos veces antes de descargar el juego en otro idioma (lo cual podrías leer esto para descargarlo en Inglés...básicamente, el "PS" del Paso 5: [[Tutorial] How to verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=46)
 
 ## Proceso de Instalación
 Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la v1.4.382...puedes continuar leyendo. :P 
