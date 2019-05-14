@@ -11,9 +11,9 @@ TeknoMW3 introduce un montón de características a los usuarios y permite una a
 - Fácil de instalar
 
 ## Guía de instalación de TeknoMW3
-Puedes ver la guía para instalar TeknoMW3 en el Cliente [aquí](https://github.com/SoyRA/TeknoMW3/wiki/Cliente).
+Puedes ver la guía para instalar TeknoMW3 en el Cliente [aquí](../wiki/Cliente).
 
-Puedes ver la guía para instalar TeknoMW3 en el Servidor [aquí](https://github.com/SoyRA/TeknoMW3/wiki/Servidor).
+Puedes ver la guía para instalar TeknoMW3 en el Servidor [aquí](../wiki/Servidor).
 
 ## Pedir ayuda
 Puedes pedir ayuda en el [Discord](https://discord.gg/7Wxn85M) de TeknoMW3 (debes hacerlo en Inglés, salvo en el canal #espanol que puedes hacerlo en Español).
@@ -42,4 +42,4 @@ Puedes reportar un fallo en el [Discord](https://discord.gg/7Wxn85M) de TeknoMW3
 
 ## Lista de Cambios
 - Si quieres ver información de todas (o casi todas) las versiones que tuvo TeknoMW3, puedes visitar el siguiente enlace:
-- [TeknoMW3's Changelog](https://github.com/SoyRA/TeknoMW3/wiki/TeknoMW3's-Changelog)
+- [TeknoMW3's Changelog](../wiki/TeknoMW3's-Changelog)
