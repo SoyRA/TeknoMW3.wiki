@@ -1,31 +1,28 @@
-En esta sección de la Wiki, estarán algunas de las "Preguntas Frecuentes" que suelen hacer los usuarios.
-
-Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes pedirlo en [Discord](https://discord.gg/7Wxn85M).
-
 ## ¿Cuando saldrá la nueva versión de TeknoMW3?
 - Nunca, TeknoMW3 ha sido cancelado (hey...por ahora). :P
 
 ## ¿Donde puedo descargar la última versión de TeknoMW3?
-- No hay un link exacto, por ahora debes revisar el canal **#announcements** en el [Discord de TeknoMW3](https://discord.gg/7Wxn85M) o visitar su [Sitio Web](https://www.teknomw3.pw/).
+- Puedes usar el [New TeknoMW3 Client Launcher](https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/TeknoMW3_Client_Launcher.exe) para tener siempre la última versión.
 
 ## ¿Donde puedo descargar el Parche 1.4.382?
 - Recuerda que TeknoMW3 no apoya la piratería, esto significa que no te podremos dar los archivos del juego base, DLCs, Parche 1.4.382, etc.
-- Puedes leer esto: [Downloading the 1.4.382 Patch](https://forum.teknomw3.pw/showthread.php?tid=37)
-- Y si necesitas verificar que estas descargando lo correcto, puedes mirar esto: [Update 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382)
+- Puedes leer esto: [Descargando el Parche 1.4.382](https://forum.teknomw3.pw/showthread.php?tid=66)
+  - Y si necesitas verificar que estas descargando lo correcto, puedes mirar esto: [Update 1.4.382](../Update-1.4.382)
 
 ## ¿Por qué no puedes alojar ni compartir los archivos del Parche 1.4.382, el juego base, etc?
 - Porque podría constituir una violación de los derechos de autor y permitir que Activision nos persiga por actos delictivos (y lo más probable es que nos clausure).
 - Esto es exactamente lo que ocurrió con el proyecto FourDeltaOne (4D1), que ponía abiertamente los archivos del juego a disposición de todo el mundo.
 
 ## ¿Cómo puedo reparar/verificar mis archivos de juego con Steam?
-- Lee este tema: [How to verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=46)
+- Lee este tema: [[Tutorial] How to verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=46)
 
 ## ¿TeknoMW3 tendrá soporte para las Operaciones Especiales, Modo Caos, etc?
 - No, TeknoMW3 ha sido cancelado (hey...por ahora). :P 
-- Puedes usar [TeknoMW3 2.92](https://github.com/SoyRA/TeknoMW3/wiki/TekonMW3-2.92) mientras tanto.
+- Puedes usar [TeknoMW3 2.92](../wiki/TekonMW3-2.92) mientras tanto.
 
 ## ¿Cómo puedo crear mi servidor dedicado?
-- Lee esto: [Guía para instalar TeknoMW3 en el Servidor](https://github.com/SoyRA/TeknoMW3/wiki/Servidor)
+- Lee esto: [Guía para instalar TeknoMW3 en el Servidor](../wiki/Servidor)
+  - Y para Linux (Ubuntu) lee este tema: [Instalar TeknoMW3 en el Servidor (Linux - Ubuntu)](https://forum.teknomw3.pw/showthread.php?tid=98)
 
 ## ¿Por qué mi servidor dedicado no aparece en TeknoMW3?
 - Tienes los puertos cerrados
@@ -33,17 +30,18 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - Tienes algo mal configurado
 - Tienes mal los archivos del juego base/TeknoMW3
 - Sinceramente, pueden ser varios factores. :P
+  - Por ejemplo, en mi caso no tengo NAT Loopback. El mundo puede ver y conectar a mi servidor, pero yo no (ni yo ni mi red, solo podré verlo/conectar usando la IP Interna).
 
 ## Mis privilegios de administrador desaparecen ¿Tengo que añadir a alguien como admin todos los días o qué?
 - Algunos scripts te identifican por tu IP/HWID, lo que podría cambiar después de reiniciar tu Router o PC. No hay mucho que puedas hacer al respecto, lo siento (deberás contactar al creador del script y que él te ayude)
 
 ## Mi servidor deja de funcionar ¿Por qué?
-- Compruebe que tiene los archivos correctos del juego base, de la versión [1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) y del TeknoMW3.
+- Compruebe que tiene los archivos correctos del juego base, de la versión [1.4.382](../wiki/Update-1.4.382) y del TeknoMW3.
 - Si todavía está fallando, entonces un script puede ser la causa (así que tendrá que revisar uno por uno).
 
 ## No encuentro partida / No veo la lista de servidores
 - TeknoMW3 no tiene implementado el sistema de Matchmaking, así que buscar partida como haces en Steam / Consola no funcionará.
-- TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45)
+- TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [[Tutorial] How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45)
 
 ## No aparece ningún servidor en la lista de servidores!
 - Puede ser que el Servidor Maestro de TeknoMW3 se haya caído, así que deberás esperar (se informará en [Discord](https://discord.gg/7Wxn85M) cuando este vuelva y todo)
@@ -51,8 +49,27 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - Asegúrate de reiniciar los Filtros en la lista de servidores.
 - Limpia tus DNS (el gran `ipconfig /flushdns` en Windows, busca como hacerlo (por Internet) si no sabes).
 
-## He sido baneado del servidor de X ¿Cual es su sitio web?
-- No realizamos un seguimiento de los sitios web o actividades de los servidores. Si quieres obtener un unban tendrás que encontrar su sitio a partir de lo que publicaron en el servidor o utilizar Google. Muchos de los clanes usan "enjin", así que también puedes intentarlo allí.
+## He sido baneado del servidor de X ¿Cuál es su sitio web?
+- Los usuarios de TeknoMW3, especialmente el personal y los administradores, no están afiliados o son responsables de ningún servidor en el juego. Sólo el propietario del servidor o el clan que lo aloja es responsable de las acciones que se lleven a cabo en él. Para ponerse en contacto con ellos en caso de un ban o algo más, intente encontrar el sitio web o Discord específico del servidor y no pida ayuda aquí.
+
+## ¿Cómo puedo encontrar la DEMO? Me lo piden para apelar un ban!
+- Antes que nada, recuerda de tener **ACTIVADA** dicha opción. Abres el juego, vas a **Options** y en **Video** te sale **Theater Recording**...este debe estar en **Enabled** ([Imagen](https://images2.imgbox.com/4b/00/QxDpu7f0_o.png)).
+  - Una vez que tenes eso, cada vez que juegas se empieza a grabar la demo (si te sales con **Alt + F4** o cosas así, es probable que la demo no se guarde).
+1. Descarga el archivo **[Demo Info.7z](https://github.com/SoyRA/TeknoMW3/blob/master/Anti-Cheat/Demo%20Info.7z)**
+2. Ve a la carpeta de tu juego (**C:\Juegos\CoD MW 3**, por ejemplo)
+3. Ve a la carpeta **main**, y extrae aquí el **Demo-Info.7z**
+4. Entra a la carpeta **Demo Info**, y extrae el archivo **MSCOMCTL.OCX** (que está dentro del archivo **MSCOMCTL.zip**) en **C:\Windows\SysWOW64**
+5. Abre un **cmd.exe** como administrador y escribe esto:
+```batch
+CD /D "C:\Windows\SysWOW64"
+regsvr32.exe MSCOMCTL.OCX
+:: Se supone que obtengas una ventana que diga "DllRegisterServer in mscomctl.ocx succeeded" :P
+```
+6. Inicia tu **CoD: MW 3**, ve a **Options** y en **Video** pon **Display Mode** en **Windowed (No Border)**
+7. Ve a **Vault** y luego a **Theater**
+8. Ejecuta **mw3demoinfo.exe** como administrador, y haz click en **Set demo's folder** (obviamente, selecciona la carpeta **demo**)
+9. Verás que te sale el nombre de la demo (**x00ba_5c1e97f8.demo**, por ejemplo) en el mismo orden que el juego.
+10. Usa un poco la cabeza para encontrar el archivo correcto, y dárselo al quien te lo pide.
 
 ## ¿Me uno y mi amigo es expulsado del servidor?
 - Puede que tengan la misma ID.
@@ -60,7 +77,7 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 
 ## ¿Cómo puedo aumentar mi FPS?
 - Comprate una PC Gamer de 50.000 USD
-- Es broma, puedes leer esto: [Optimizar TeknoMW3](https://github.com/SoyRA/TeknoMW3/wiki/Optimizar-TeknoMW3)...y no, no esperes que de 30 FPS pases a 333 FPS . _  .
+- Es broma, puedes leer esto: [Optimizar TeknoMW3](../wiki/Optimizar-TeknoMW3)...y no, no esperes que de 30 FPS pases a 333 FPS . _  .
 
 ## ¿Cómo puedo crear un Infinity Script?
 - Por ahora, puedes usar los dos enlaces de abajo como guía...espero que te sirvan. :P
@@ -69,20 +86,16 @@ Si crees que necesita alguna modificación, agregar otra pregunta, etc. puedes p
 - **[VIEJO]** [Getting started with writing InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=76&t=11470)
 - **[VIEJO]** [Compiling InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=59&t=13184)
 
-## Mis armas están en gris / negro ¿Qué puedo hacer?
-- Tu archivo **localized_ui_mp.ff** (que se encuentra en \zone\spanish (o el idioma en que tengas el juego)) no es de la [versión 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382), así que deberás conseguirlo en dicha versión (y en tu idioma) para solucionar el problema.
-- Más información en: [Solución de problemas: Intento crear una clase, y todas las armas salen en negro / gris](https://github.com/SoyRA/TeknoMW3/wiki/Soluci%C3%B3n-de-problemas#intento-crear-una-clase-y-todas-las-armas-salen-en-negro--gris)
-
 ## ¿Cómo puedo desbloquear todo?
-- Debes usar el [Nuevo Launcher de TeknoMW3](https://mega.nz/#!E5kVzA5a!KB408gJSyCKfFs3p0lxRRgFC_anyl1tr9WCjrJ5mVg0), que incorpora la opción de Desbloquear Todo. Luego ponerlo donde tienes el juego (reemplazando el antiguo **TeknoMW3_Client_Launcher.exe**), y ejecutarlo.
+- Debes usar el [New TeknoMW3 Client Launcher](https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/TeknoMW3_Client_Launcher.exe), que incorpora la opción de Desbloquear Todo. Luego ponerlo donde tienes el juego (reemplazando el antiguo **TeknoMW3_Client_Launcher.exe**), y ejecutarlo.
 - Selecciona **Settings**, edita **Unlock all - Level** y **Unlock All - Prestige**, y finalmente dale a **Save** para guardar el Nivel y Prestigio que quieres tener dentro del juego; ahora dale a **Play**
 - Una vez dentro del juego, debes darle a **PLAY** y esperar a que termine de "conectar con los servicios en línea".
 - Minimiza el juego, y en el Launcher (que sigue abierto) deberás darle a **Unlock All**.
-- Listo, ya puedes volver al juego para editar tus clases, titulo, emblema, etc, etc.
+- Listo, ya puedes volver al juego para editar tus clases, título, emblema, etc, etc.
 
 <blockquote>
 <p><b>⚠️ Aviso</b><br>
-Por ahora esta opción esta <b>bugeada</b>, y pese a que se desbloquea todo...hay dos cosas que no se hacen instantáneamente:<br>
+Por ahora esta opción está <b>bugeada</b>, y pese a que se desbloquea todo...hay dos cosas que no se hacen instantáneamente:<br>
 <b>- Titulo / Emblema</b><br>
 <b>- Nivel del Arma</b><br>
 <br>
@@ -91,15 +104,23 @@ Por ahora esta opción esta <b>bugeada</b>, y pese a que se desbloquea todo...ha
 <b>*</b> Por ejemplo: MP7 y MP9 -> Entrar a una partida -> Seleccionar la clase de la MP7 y MP9 -> Aparecer -> Listo, ya tengo la MP7 y MP9 con su máximo nivel.</p>
 </blockquote>
 
+## ¿Cómo puedo desbloquear los camuflajes Marine y Winter?
+1. Descarga y extrae el archivo [BTF Elite Trainer.7z](https://www.mediafire.com/file/u85g05uid13zk2q/BTF_Elite_Trainer.7z/file) ([VirusTotal](https://www.virustotal.com/#/file/7993eac06368192e68d848fbf09cbd4a3997986d0a87af599371daf480ff33ec/detection))
+2. Inicia **TeknoMW3**, dale click a **PLAY** y espera a que termine de **Conectando con los servicios en línea**.
+3. Edita tus clases primero.
+4. Abre **BTF MW3 Elite Trainer.exe** (puede que debas hacerlo como administrador) y dale click a las flechas de la derecha.
+5. Selecciona el camuflaje que quieres en la clase X y dale click a **Setta Custom Camos!**
+6. Listo. :P
+
 ## ¿Cómo puedo reiniciar mis estadísticas y/o eliminar mi perfil al 100%?
 - Debes eliminar la carpeta **dw** (o dentro de esta, eliminar todos los archivos **.stat**).
 - Debes eliminar la carpeta **players2** (o dentro de esta, eliminar todos los **.iw5**).
-- [OPCIONAL] Debes eliminar el archivo **teknogods.ini** (o dentro de este, cambiar el valor de tu **ID**).
+- **[OPCIONAL]** Debes eliminar el archivo **teknogods.ini** (o dentro de este, cambiar el valor de tu **ID**).
 
-## ¿Cómo puedo seleccionar mi Titulo desde el Launcher?
+## ¿Cómo puedo seleccionar mi Título desde el Launcher?
 - Lamentablemente no hay una "Vista Previa" del número de **Clan Title** que podemos asignar desde el Launcher. Así que mi recomendación es poner el juego en **Modo Ventana** (con o sin bordes) y usar la Tabla de abajo como referencia. :P 
 - Recuerda que el **Clan Title** va desde **0 - 511**, si cuentas desde el número 1 (como esta en la tabla), tendrás que **restarle 1** al número final para que sea el correcto.
-- Por ejemplo: La **Bandera de España** esta en la **Página 23** y es el **Número 477**, pero en el **Clan Title** del Launcher debo poner **476**. :c!
+- Por ejemplo: La **Bandera de España** está en la **Página 23** y es el **Número 477**, pero en el **Clan Title** del Launcher debo poner **476**. :c!
 
 | Page 1/25 | Page 1/25 | Page 1/25 |
 | :---:     | :---:     | :---:     |
@@ -116,7 +137,7 @@ Por ahora esta opción esta <b>bugeada</b>, y pese a que se desbloquea todo...ha
 ## ¿Cómo puedo seleccionar mi Emblema desde el Launcher?
 - Lamentablemente no hay una "Vista Previa" del número de **Clan Emblem** que podemos asignar desde el Launcher. Así que mi recomendación es poner el juego en **Modo Ventana** (con o sin bordes) y usar la Tabla de abajo como referencia. :P 
 - Recuerda que el **Clan Emblem** va desde **0 - 350**, si cuentas desde el número 1 (como esta en la tabla), tendrás que **restarle 1** al número final para que sea el correcto.
-- Por ejemplo: El **Logo de CoD 4: MW** esta en la **Página 1** y es el **Número 43**, pero en el **Clan Emblem** del Launcher debo poner **42**. :c!
+- Por ejemplo: El **Logo de CoD 4: MW** está en la **Página 1** y es el **Número 43**, pero en el **Clan Emblem** del Launcher debo poner **42**. :c!
 
 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 |
 | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    |
@@ -132,7 +153,7 @@ Por ahora esta opción esta <b>bugeada</b>, y pese a que se desbloquea todo...ha
 - El **teknogods.ini** se genera una vez que abras el juego, aunque hay algunas opciones "ocultas".
 - Puede ser que necesites editar dichas opciones porque no te funciona el Launcher o algún otro motivo. :P 
 
-```INI
+```ini
 [Settings]
 Name=
 ID=
