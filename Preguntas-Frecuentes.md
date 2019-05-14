@@ -22,7 +22,7 @@
 
 ## ¿Cómo puedo crear mi servidor dedicado?
 - Lee esto: [Guía para instalar TeknoMW3 en el Servidor](../wiki/Servidor)
-  - Y para Linux (Ubuntu) lee este tema: [Instalar TeknoMW3 en el Servidor (Linux - Ubuntu)](https://forum.teknomw3.pw/showthread.php?tid=98)
+  - Y para Linux (Ubuntu) lee este tema: [Instalar TeknoMW3 en el Servidor (Linux - Ubuntu)](../wiki/Servidor-Linux)
 
 ## ¿Por qué mi servidor dedicado no aparece en TeknoMW3?
 - Tienes los puertos cerrados
