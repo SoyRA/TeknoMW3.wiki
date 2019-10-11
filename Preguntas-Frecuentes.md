@@ -93,7 +93,7 @@ regsvr32.exe MSCOMCTL.OCX
 - **Opción A** | [GIF de referencia](XXX)
   - Crear una carpeta llamada **images**
   - Mover **weapon_scar_l_col.iwi**, **weapon_scar_l_nml.iwi** y **~weapon_scar_l_spc-r47g47b47&~6f808f9a.iwi** a la carpeta **images** que acabamos de crear.
-  - Descargamos el [IWD-Generator.zip](XXX) y extraemos su contenido en la misma carpeta donde tenemos la carpeta **images**.
+  - Descargamos el [IWD-Generator.zip](https://mega.nz/#!o58j1SRD!xMmNPO9o9SY5Q_R0y3OPWVcQgZRPXJmRtrVK42_GCfI) y extraemos su contenido en la misma carpeta donde tenemos la carpeta **images**.
     - Te debería de quedar [algo así](https://i.imgur.com/sbb7bE0.png).
   - Editamos el **IWD-Generator.bat** para modificar `z_xxx.iwd XXX` por el nombre que queremos que tenga nuestro IWD, y el nombre de la carpeta a agregarle.
     - En este caso: `z_Scar-L-RHR.iwd images`
