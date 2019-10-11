@@ -79,6 +79,46 @@ regsvr32.exe MSCOMCTL.OCX
 - Comprate una PC Gamer de 50.000 USD
 - Es broma, puedes leer esto: [Optimizar TeknoMW3](../wiki/Optimizar-TeknoMW3)...y no, no esperes que de 30 FPS pases a 333 FPS . _  .
 
+## ¿Cómo puedo crear texturas / skins / camuflajes?
+- No puedes crearlas, pero sí modificar las que ya existen.
+- Para editar, puedes ver estos vídeos:
+  - [How To Make A MW3 Custom Camo](https://www.youtube.com/watch?v=3GVqZXM_QwE)
+  - [How To Make A Custom Emblem & Title](https://www.youtube.com/watch?v=694FwcB4yq0)
+  - [How To Make A Custom Map Loading Screen](https://www.youtube.com/watch?v=f_Ml_5Wej6o)
+    - No todos los archivos se editan/guardan de la misma manera...quizás podes editar todos los camuflajes sin problemas (con la misma configuración), pero luego intentas editar la textura de una pared y no te deja.
+
+## ¿Cómo puedo instalar texturas / skins / camuflajes?
+- Usaré de ejemplo la [Scar-L | Red Hex Redux](https://gamebanana.com/skins/172157), la cúal fue hecha con la Opción A (hagamos de cuenta que nos dejó 3 archivos **.iwi** y ya).
+  - Quizás sea útil que leas primero y hagas después. e,é
+- **Opción A** | [GIF de referencia](XXX)
+  - Crear una carpeta llamada **images**
+  - Mover **weapon_scar_l_col.iwi**, **weapon_scar_l_nml.iwi** y **~weapon_scar_l_spc-r47g47b47&~6f808f9a.iwi** a la carpeta **images** que acabamos de crear.
+  - Descargamos el [IWD-Generator.zip](XXX) y extraemos su contenido en la misma carpeta donde tenemos la carpeta **images**.
+    - Te debería de quedar [algo así](https://i.imgur.com/sbb7bE0.png).
+  - Editamos el **IWD-Generator.bat** para modificar `z_xxx.iwd XXX` por el nombre que queremos que tenga nuestro IWD, y el nombre de la carpeta a agregarle.
+    - En este caso: `z_Scar-L-RHR.iwd images`
+  - Iniciamos el **IWD-Generator.bat** y listo, vamos a ver que se nos ha creado un **z_Scar-L-RHR.iwd** que tendrá dentro una carpeta llamada **images** y dentro de esta los 3 **.iwi** que pusimos.
+  - Ahora debemos mover nuestro **z_Scar-L-RHR.iwd** a la carpeta **main** del CoD: MW 3 y ya estaría todo terminado.
+    - Por ejemplo: `C:\Juegos\CoD MW 3\main`
+- **Opción B** | [GIF de referencia](XXX)
+  - a la carpeta **main** del CoD: MW 3.
+    - Por ejemplo: `C:\Juegos\CoD MW 3\main`
+  - Abrimos el **iw_06.iwd** con [WinRAR](https://www.winrar.es/), [7-Zip](https://www.7-zip.org/) u otro.
+  - Abrimos la carpeta **images**, movemos nuestros **weapon_scar_l_col.iwi** y **weapon_scar_l_nml.iwi** adentro y le damos a aceptar al posible cartel sobre reemplazar los archivos / agregarlos / etc.
+  - Ahora abrimos el **iw_10.iwd**, vamos a la carpeta **images**, movemos solamente el **~weapon_scar_l_spc-r47g47b47&~6f808f9a.iwi** adentro y le damos a aceptar al posible cartel sobre reemplazar los archivos / agregarlos / etc.
+  - Y listo, ya estaría todo.
+- **Aviso**
+  - Si, los IWD son archivos **ZIP**.
+    - Pueden ser sin compresión o con compresión Deflate (y nada de poner contraseña, cifrar archivos, etc).
+  - La razón de poner **z_xxx.iwd** es para que dicho IWD sea el último en cargar.
+    - Si necesitas que sea el primero, puedes probar con **a_xxx.iwd**.
+  - Debes respetar la estructura de de los IWD, especialmente si vas a crear uno (**Opción A**).
+    - Mira [esta imágen](https://i.imgur.com/YEtcTMS.png) para entenderlo un poco mejor.
+  - En el **IWD-Generator.bat** puedes copiar varias veces la misma línea y editar solamente la carpeta/archivo a agregar, en caso de necesitar agregar algo más que una simple carpeta images.
+    - [Imagen de ejemplo](https://i.imgur.com/7xFj3KN.png)
+  - Si estás obligado a editar los **IWD** originales, es recomendable que hagas una copia de seguridad.
+    - No olvides de cambiarle la extensión (iw_00-old.iwd será capaz de cargar mientras que iw_00.iwd.bak no).
+
 ## ¿Cómo puedo crear un Infinity Script?
 - Por ahora, puedes usar los dos enlaces de abajo como guía...espero que te sirvan. :P
 - [Getting started writing plugins with InfinityScript 1.1](https://forum.teknomw3.pw/showthread.php?tid=13)
