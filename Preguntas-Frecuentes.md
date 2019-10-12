@@ -100,7 +100,7 @@ regsvr32.exe MSCOMCTL.OCX
   - Iniciamos el **IWD-Generator.bat** y listo, vamos a ver que se nos ha creado un **z_Scar-L-RHR.iwd** que tendrá dentro una carpeta llamada **images** y dentro de esta los 3 **.iwi** que pusimos.
   - Ahora debemos mover nuestro **z_Scar-L-RHR.iwd** a la carpeta **main** del CoD: MW 3 y ya estaría todo terminado.
     - Por ejemplo: `C:\Juegos\CoD MW 3\main`
-- **Opción B** | [GIF de referencia](XXX)
+- **Opción B** | [GIF de referencia](https://gfycat.com/digitallargeamazonparrot-iwd-iw5)
   - Vamos a la carpeta **main** del CoD: MW 3.
     - Por ejemplo: `C:\Juegos\CoD MW 3\main`
   - Abrimos el **iw_06.iwd** con [WinRAR](https://www.winrar.es/), [7-Zip](https://www.7-zip.org/) u otro.
