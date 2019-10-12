@@ -101,7 +101,7 @@ regsvr32.exe MSCOMCTL.OCX
   - Ahora debemos mover nuestro **z_Scar-L-RHR.iwd** a la carpeta **main** del CoD: MW 3 y ya estaría todo terminado.
     - Por ejemplo: `C:\Juegos\CoD MW 3\main`
 - **Opción B** | [GIF de referencia](XXX)
-  - a la carpeta **main** del CoD: MW 3.
+  - Vamos a la carpeta **main** del CoD: MW 3.
     - Por ejemplo: `C:\Juegos\CoD MW 3\main`
   - Abrimos el **iw_06.iwd** con [WinRAR](https://www.winrar.es/), [7-Zip](https://www.7-zip.org/) u otro.
   - Abrimos la carpeta **images**, movemos nuestros **weapon_scar_l_col.iwi** y **weapon_scar_l_nml.iwi** adentro y le damos a aceptar al posible cartel sobre reemplazar los archivos / agregarlos / etc.
