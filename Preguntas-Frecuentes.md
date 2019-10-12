@@ -112,7 +112,7 @@ regsvr32.exe MSCOMCTL.OCX
     - Pueden ser sin compresión o con compresión Deflate (y nada de poner contraseña, cifrar archivos, etc).
   - La razón de poner **z_xxx.iwd** es para que dicho IWD sea el último en cargar.
     - Si necesitas que sea el primero, puedes probar con **a_xxx.iwd**.
-  - Debes respetar la estructura de de los IWD, especialmente si vas a crear uno (**Opción A**).
+  - Debes respetar la estructura de los IWD, especialmente si vas a crear uno (**Opción A**).
     - Mira [esta imágen](https://i.imgur.com/YEtcTMS.png) para entenderlo un poco mejor.
   - En el **IWD-Generator.bat** puedes copiar varias veces la misma línea y editar solamente la carpeta/archivo a agregar, en caso de necesitar agregar algo más que una simple carpeta images.
     - [Imagen de ejemplo](https://i.imgur.com/7xFj3KN.png)
