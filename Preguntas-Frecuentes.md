@@ -90,7 +90,7 @@ regsvr32.exe MSCOMCTL.OCX
 ## ¿Cómo puedo instalar texturas / skins / camuflajes?
 - Usaré de ejemplo la [Scar-L | Red Hex Redux](https://gamebanana.com/skins/172157), la cúal fue hecha con la Opción A (hagamos de cuenta que nos dejó 3 archivos **.iwi** y ya).
   - Quizás sea útil que leas primero y hagas después. e,é
-- **Opción A** | [GIF de referencia](XXX)
+- **Opción A** | [GIF de referencia](https://gfycat.com/loathsomedishonestfreshwatereel)
   - Crear una carpeta llamada **images**
   - Mover **weapon_scar_l_col.iwi**, **weapon_scar_l_nml.iwi** y **~weapon_scar_l_spc-r47g47b47&~6f808f9a.iwi** a la carpeta **images** que acabamos de crear.
   - Descargamos el [IWD-Generator.zip](https://mega.nz/#!o58j1SRD!xMmNPO9o9SY5Q_R0y3OPWVcQgZRPXJmRtrVK42_GCfI) y extraemos su contenido en la misma carpeta donde tenemos la carpeta **images**.
