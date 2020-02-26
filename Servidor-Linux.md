@@ -11,17 +11,17 @@
 Los usuarios pueden instalar su Escritorio preferido y usar su propio protocolo de conexión, o usar el xserver virtual  para ejecutar los servidores TeknoMW3 en Ubuntu; pero a continuación se muestra una de las formas que los usuarios pueden usar por sí mismos.
 
 ### Ejecute los siguientes comandos en un Cliente SSH (PuTTY):
-- `sudo apt-get install update`
-- `sudo apt-get install upgrade`
+- `sudo apt-get update`
+- `sudo apt-get upgrade`
 - `sudo adduser teknouser`
 - `sudo passwd teknouser` // Contraseña para el usuario creado
   - No debe usar **root** para ejecutar el servidor de TeknoMW3 o cualquier otro comando, así que asegúrese de hacer un usuario sudo para el proceso posterior con el comando anterior.
 - `sudo usermod -aG sudo teknouser` // Dando poder sudo al usuario creado
 - `su teknouser` // Cambiando a teknouser que ha sido creado arriba
 - `sudo apt-get install -y ubuntu-desktop`
-- `sudo apt-get install install xrdp`
-- `sudo apt-get install install xfce4` // Instalando Xfce4 para una interfaz de escritorio más ligera que GNOME
-- `sudo apt-get install install xfce4 xfce4-goodies`
+- `sudo apt-get install xrdp`
+- `sudo apt-get install xfce4` // Instalando Xfce4 para una interfaz de escritorio más ligera que GNOME
+- `sudo apt-get install xfce4-goodies`
 - `echo xfce4-session >~/.xsession`
 
 ### **[OPCIONAL]** Puede ser necesario para copiar archivos a servidores Linux
