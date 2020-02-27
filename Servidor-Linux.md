@@ -55,13 +55,51 @@ Puedes instalar Wine siguiendo las instrucciones que tienen en su sitio web: [Ub
 Asegúrate de instalar el repositorio correspondiente a la versión de Ubuntu que tengas.
 
 
-### Instalación para Ubuntu v14.04
-- `sudo dpkg --add-architecture i386`
-- `wget -nc https://dl.winehq.org/wine-builds/winehq.key`
-- `sudo apt-key add winehq.key`
-- `sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ trusty main'`
-- `sudo apt-get update`
-- `sudo apt install --install-recommends winehq-devel`
+### Instalación para Ubuntu 14.04.6 LTS
+```sh
+# No lo he verificado, cualquier cosa maten a Musta.
+sudo dpkg --add-architecture i386
+wget -nc https://dl.winehq.org/wine-builds/winehq.key
+sudo apt-key add winehq.key
+sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ trusty main'
+sudo apt-get update
+sudo apt install --install-recommends winehq-devel
+```
+
+### Instalación para Ubuntu 18.04.4 LTS
+```sh
+# -------------------------- AVISO --------------------------
+# - Solo lo he probado en una VM, usando Ubuntu Desktop (x64)
+# - Si el iniciar el Servidor te aparece "ntlm_auth was not found or is outdated", puedes instalarlo usando: sudo apt-get install winbind
+#   * Pero no he verificado si afecta en algo, el tenerlo o no.
+# - Créditos para https://tecadmin.net/install-wine-on-ubuntu/
+# ----------------------------------------------------------
+
+# Si el sistema es x64, hay que habilitar la arquitectura x86.
+sudo dpkg --add-architecture i386
+
+# Descarga y añada la clave de repositorio
+wget -nc https://dl.winehq.org/wine-builds/winehq.key
+sudo apt-key add winehq.key
+
+# Añade el repositorio para Ubuntu 18.04 / Linux Mint 19.x
+# Añade el PPA
+sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ bionic main'
+sudo add-apt-repository ppa:cybermax-dexter/sdl2-backport
+
+# Actualiza los paquetes
+sudo apt update
+
+# Instala la Rama Estable de Wine
+sudo apt install --install-recommends winehq-stable
+
+# Si te encuentras con "unmet dependencies error" durante la instalación, usa los siguientes comandos para instalar Wine usando aptitude:
+sudo apt install aptitude
+sudo aptitude install winehq-stable
+
+# Si todo ha salido bien, podrás verificar la versión que tienes de Wine usando el siguiente comando.
+wine --version
+```
 
 
 ## Iniciando el Servidor de TeknoMW3
