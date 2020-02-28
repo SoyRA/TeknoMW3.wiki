@@ -1,31 +1,45 @@
 ## Requisitos
-- Cumplir con los requisitos y demás instrucciones de la guía **[Instalar TeknoMW3 en el Servidor](../wiki/Servidor)**
-- Hex-Editar el **iw5mp_server.exe** para que use el **TeknoMW3S.dll** en vez del **steam_api.dll** (casi siempre lo guardan con el nombre **iw5mp_server_wine.exe**)
-- Tener [Ubuntu](https://www.ubuntu.com/) (debería de funcionar en cualquier versión de Ubuntu)
-- Conocimiento general sobre Linux
-- Un cliente SSH (como [PuTTY](https://www.putty.org/))
+- Cumplir con los requisitos y demás instrucciones de la guía **[Instalar TeknoMW3 en el Servidor](../wiki/Servidor).**
+- Hex-Editar el **iw5mp_server.exe** para que use el **TeknoMW3S.dll** en vez del **steam_api.dll**
+  * Casi siempre lo guardan con el nombre **iw5mp_server_wine.exe**
+- Tener [Ubuntu](https://www.ubuntu.com/).
+  * Debería de funcionar en cualquier versión de Ubuntu.
+- Conocimiento general sobre Linux.
+- Un cliente SSH (como [PuTTY](https://www.putty.org/)).
 - Leer todo para no cometer errores.
+  * Preferiblemente, leer antes de hacer.
 
 
 ## Instalación de Escritorio y Xrdp (Basado en el usuario | Opcional si ya está hecho)
 Los usuarios pueden instalar su Escritorio preferido y usar su propio protocolo de conexión, o usar el xserver virtual  para ejecutar los servidores TeknoMW3 en Ubuntu; pero a continuación se muestra una de las formas que los usuarios pueden usar por sí mismos.
 
 ### Ejecute los siguientes comandos en un Cliente SSH (PuTTY):
-- `sudo apt-get update`
-- `sudo apt-get upgrade`
-- `sudo adduser teknouser`
-- `sudo passwd teknouser` // Contraseña para el usuario creado
-  - No debe usar **root** para ejecutar el servidor de TeknoMW3 o cualquier otro comando, así que asegúrese de hacer un usuario sudo para el proceso posterior con el comando anterior.
-- `sudo usermod -aG sudo teknouser` // Dando poder sudo al usuario creado
-- `su teknouser` // Cambiando a teknouser que ha sido creado arriba
-- `sudo apt-get install -y ubuntu-desktop`
-- `sudo apt-get install xrdp`
-- `sudo apt-get install xfce4` // Instalando Xfce4 para una interfaz de escritorio más ligera que GNOME
-- `sudo apt-get install xfce4-goodies`
-- `echo xfce4-session >~/.xsession`
+```sh
+sudo apt-get update
+sudo apt-get upgrade
+
+# Crear un usuario llamado teknouser y luego darle una contraseña al mismo.
+#   * No debe usar "root" para ejecutar el servidor de TeknoMW3 o cualquier otro comando.
+sudo adduser teknouser
+sudo passwd teknouser
+
+# Dando poder sudo al usuario
+sudo usermod -aG sudo teknouser
+
+# Cambiar al usuario teknouser
+su teknouser
+
+# Instalar Ubuntu Desktop
+sudo apt-get install -y ubuntu-desktop
+sudo apt-get install xrdp
+# Instalar Xfce4 para una interfaz de escritorio más ligera que GNOME
+sudo apt-get install xfce4
+sudo apt-get install xfce4-goodies
+echo xfce4-session >~/.xsession
+```
 
 ### **[OPCIONAL]** Puede ser necesario para copiar archivos a servidores Linux
-- `sudo apt-get install vsftpd` // Instala un Servidor FTP
+- Instala un Servidor FTP: `sudo apt-get install vsftpd`
 - Edita el archivo **vsftpd.conf** para permitir la escritura: `sudo nano /etc/vsftpd.conf`
 - Encuentra la línea sobre escribir archivos en el servidor.
 - Desmarca la línea y remueve el **#**
@@ -33,7 +47,8 @@ Los usuarios pueden instalar su Escritorio preferido y usar su propio protocolo 
 
 
 ### Editando Xrdp para usar el mismo puerto todo el tiempo:
-- Edita **xrdp.ini** escribiendo `sudo nano /etc/xrdp/xrdp.ini` - En **session1** cambia **port=-1** a **port=ask5910**
+- Edita **xrdp.ini** escribiendo `sudo nano /etc/xrdp/xrdp.ini`
+- En **session1** cambia **port=-1** a **port=ask5910**
 - Guarda el archivo **xrdp.ini**
 - Inicia este comando: `sudo service xrdp restart`
 
@@ -73,6 +88,7 @@ sudo apt install --install-recommends winehq-devel
 # - Si el iniciar el Servidor te aparece "ntlm_auth was not found or is outdated", puedes instalarlo usando: sudo apt-get install winbind
 #   * Pero no he verificado si afecta en algo, el tenerlo o no.
 # - Créditos para https://tecadmin.net/install-wine-on-ubuntu/
+#   * Sirve también para Ubuntu 19.10 y 16.04.6 LTS (no necesitarás instalar PPA en ninguno de los dos).
 # ----------------------------------------------------------
 
 # Si el sistema es x64, hay que habilitar la arquitectura x86.
