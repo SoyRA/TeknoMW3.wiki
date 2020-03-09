@@ -7,47 +7,47 @@
 ## ¿Donde puedo descargar el Parche 1.4.382?
 - Recuerda que TeknoMW3 no apoya la piratería, esto significa que no te podremos dar los archivos del juego base, DLCs, Parche 1.4.382, etc.
 - Puedes leer esto: [Descargando el Parche 1.4.382](https://forum.teknomw3.pw/showthread.php?tid=66)
-  - Y si necesitas verificar que estas descargando lo correcto, puedes mirar esto: [Update 1.4.382](../wiki/Update-1.4.382)
 
 ## ¿Por qué no puedes alojar ni compartir los archivos del Parche 1.4.382, el juego base, etc?
 - Porque podría constituir una violación de los derechos de autor y permitir que Activision nos persiga por actos delictivos (y lo más probable es que nos clausure).
-- Esto es exactamente lo que ocurrió con el proyecto FourDeltaOne (4D1), que ponía abiertamente los archivos del juego a disposición de todo el mundo.
+  - Esto es exactamente lo que ocurrió con el proyecto FourDeltaOne (4D1), que ponía abiertamente los archivos del juego a disposición de todo el mundo.
 
 ## ¿Cómo puedo reparar/verificar mis archivos de juego con Steam?
 - Lee este tema: [[Tutorial] How to verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=46)
 
 ## ¿TeknoMW3 tendrá soporte para las Operaciones Especiales, Modo Caos, etc?
 - No, TeknoMW3 ha sido cancelado (hey...por ahora). :P 
-- Puedes usar [TeknoMW3 2.92](../wiki/TekonMW3-2.92) mientras tanto.
+  - Puedes usar [TeknoMW3 2.92](../wiki/TekonMW3-2.92) mientras tanto.
 
 ## ¿Cómo puedo crear mi servidor dedicado?
 - Lee esto: [Guía para instalar TeknoMW3 en el Servidor](../wiki/Servidor)
-  - Y para Linux (Ubuntu) lee este tema: [Instalar TeknoMW3 en el Servidor (Linux - Ubuntu)](../wiki/Servidor-Linux)
+  - Y para Linux (Ubuntu) lee esto: [Instalar TeknoMW3 en el Servidor (Linux - Ubuntu)](../wiki/Servidor-Linux)
 
 ## ¿Por qué mi servidor dedicado no aparece en TeknoMW3?
 - Tienes los puertos cerrados
 - Tienes algún Firewall bloqueando la conexión
 - Tienes algo mal configurado
 - Tienes mal los archivos del juego base/TeknoMW3
-- Sinceramente, pueden ser varios factores. :P
-  - Por ejemplo, en mi caso no tengo NAT Loopback. El mundo puede ver y conectar a mi servidor, pero yo no (ni yo ni mi red, solo podré verlo/conectar usando la IP Interna).
+  - Sinceramente, pueden ser varios factores. :P
 
 ## Mis privilegios de administrador desaparecen ¿Tengo que añadir a alguien como admin todos los días o qué?
-- Algunos scripts te identifican por tu IP/HWID, lo que podría cambiar después de reiniciar tu Router o PC. No hay mucho que puedas hacer al respecto, lo siento (deberás contactar al creador del script y que él te ayude)
+- Algunos scripts te identifican por tu IP/HWID, lo que podría cambiar después de reiniciar tu Router o PC.
+  - No hay mucho que puedas hacer al respecto, lo siento (deberás contactar al creador del script y que él te ayude).
 
 ## Mi servidor deja de funcionar ¿Por qué?
 - Compruebe que tiene los archivos correctos del juego base, de la versión [1.4.382](../wiki/Update-1.4.382) y del TeknoMW3.
-- Si todavía está fallando, entonces un script puede ser la causa (así que tendrá que revisar uno por uno).
+  - Si todavía está fallando, entonces un script puede ser la causa (así que tendrá que revisar uno por uno).
 
 ## No encuentro partida / No veo la lista de servidores
 - TeknoMW3 no tiene implementado el sistema de Matchmaking, así que buscar partida como haces en Steam / Consola no funcionará.
-- TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [[Tutorial] How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45)
+  - TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [[Tutorial] How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45)
 
 ## No aparece ningún servidor en la lista de servidores!
 - Puede ser que el Servidor Maestro de TeknoMW3 se haya caído, así que deberás esperar (se informará en [Discord](https://discord.gg/7Wxn85M) cuando este vuelva y todo)
-- Asegúrate de estar en la pestaña "Internet" de la lista de servidores.
-- Asegúrate de reiniciar los Filtros en la lista de servidores.
-- Limpia tus DNS (el gran `ipconfig /flushdns` en Windows, busca como hacerlo (por Internet) si no sabes).
+  - Asegúrate de estar en la pestaña **Internet** de la lista de servidores.
+  - Asegúrate de reiniciar los **Filtros** en la lista de servidores.
+  - Limpia tus DNS (el gran `ipconfig /flushdns` en Windows, busca como hacerlo (por Internet) si no sabes).
+  - Tambien puede ser que TeknoMW3 está usando la IPv4 Interna equivocada, puedes leer esto para tratar de solucionarlo: [¿Qué significan las opciones que tiene el teknogods.ini?](../wiki/Preguntas-Frecuentes/_edit#qu%C3%A9-significan-las-opciones-que-tiene-el-teknogodsini)
 
 ## He sido baneado del servidor de X ¿Cuál es su sitio web?
 - Los usuarios de TeknoMW3, especialmente el personal y los administradores, no están afiliados o son responsables de ningún servidor en el juego. Sólo el propietario del servidor o el clan que lo aloja es responsable de las acciones que se lleven a cabo en él. Para ponerse en contacto con ellos en caso de un ban o algo más, intente encontrar el sitio web o Discord específico del servidor y no pida ayuda aquí.
@@ -73,7 +73,7 @@ regsvr32.exe MSCOMCTL.OCX
 
 ## ¿Me uno y mi amigo es expulsado del servidor?
 - Puede que tengan la misma ID.
-- Que uno de los dos vaya a su carpeta principal de TeknoMW3, busque un archivo llamado "teknogods.ini", ábralo con el Bloc de notas y cambie la línea de ID= con una letra/número diferente (o dos) para arreglarlo; guarde el archivo y luego ciérrelo.
+  - Que uno de los dos vaya a su carpeta principal de TeknoMW3, busque un archivo llamado **teknogods.ini**, ábralo con el Bloc de notas y cambie la línea de `ID=` con una letra/número diferente (o dos) para arreglarlo; guarde el archivo y luego ciérrelo.
 
 ## ¿Cómo puedo aumentar mi FPS?
 - Comprate una PC Gamer de 50.000 USD
@@ -120,7 +120,6 @@ regsvr32.exe MSCOMCTL.OCX
     - No olvides de cambiarle la extensión (iw_00-old.iwd será capaz de cargar mientras que iw_00.iwd.bak no).
 
 ## ¿Cómo puedo crear un Infinity Script?
-- Por ahora, puedes usar los dos enlaces de abajo como guía...espero que te sirvan. :P
 - [Getting started writing plugins with InfinityScript 1.1](https://forum.teknomw3.pw/showthread.php?tid=13)
 - [Getting started writing plugins with InfinityScript 1.5](https://forum.teknomw3.pw/showthread.php?tid=16)
 - **[VIEJO]** [Getting started with writing InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=76&t=11470)
@@ -160,7 +159,7 @@ Por ahora esta opción está <b>bugeada</b>, y pese a que se desbloquea todo...h
 ## ¿Cómo puedo seleccionar mi Título desde el Launcher?
 - Lamentablemente no hay una "Vista Previa" del número de **Clan Title** que podemos asignar desde el Launcher. Así que mi recomendación es poner el juego en **Modo Ventana** (con o sin bordes) y usar la Tabla de abajo como referencia. :P 
 - Recuerda que el **Clan Title** va desde **0 - 511**, si cuentas desde el número 1 (como esta en la tabla), tendrás que **restarle 1** al número final para que sea el correcto.
-- Por ejemplo: La **Bandera de España** está en la **Página 23** y es el **Número 477**, pero en el **Clan Title** del Launcher debo poner **476**. :c!
+  - Por ejemplo: La **Bandera de España** está en la **Página 23** y es el **Número 477**, pero en el **Clan Title** del Launcher debo poner **476**. :c!
 
 | Page 1/25 | Page 1/25 | Page 1/25 |
 | :---:     | :---:     | :---:     |
@@ -172,12 +171,12 @@ Por ahora esta opción está <b>bugeada</b>, y pese a que se desbloquea todo...h
 | 06        | 13        | 20        |
 | 07        | 14        | 21        |
 
-- Ah, si. Puedes mirar este enlace como referencia en caso de no querer hacer "muchas" cuentas: [Playercard/Modern Warfare 3 Titles](http://callofduty.wikia.com/wiki/Playercard/Modern_Warfare_3_Titles)
+  - Ah, si. Puedes mirar este enlace como referencia en caso de no querer hacer "muchas" cuentas: [Playercard/Modern Warfare 3 Titles](http://callofduty.wikia.com/wiki/Playercard/Modern_Warfare_3_Titles)
 
 ## ¿Cómo puedo seleccionar mi Emblema desde el Launcher?
 - Lamentablemente no hay una "Vista Previa" del número de **Clan Emblem** que podemos asignar desde el Launcher. Así que mi recomendación es poner el juego en **Modo Ventana** (con o sin bordes) y usar la Tabla de abajo como referencia. :P 
 - Recuerda que el **Clan Emblem** va desde **0 - 350**, si cuentas desde el número 1 (como esta en la tabla), tendrás que **restarle 1** al número final para que sea el correcto.
-- Por ejemplo: El **Logo de CoD 4: MW** está en la **Página 1** y es el **Número 43**, pero en el **Clan Emblem** del Launcher debo poner **42**. :c!
+  - Por ejemplo: El **Logo de CoD 4: MW** está en la **Página 1** y es el **Número 43**, pero en el **Clan Emblem** del Launcher debo poner **42**. :c!
 
 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 | Page 1/7 |
 | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    | :---:    |
@@ -187,11 +186,11 @@ Por ahora esta opción está <b>bugeada</b>, y pese a que se desbloquea todo...h
 | 04       | 09       | 14       | 19       | 24       | 29       | 34       | 39       | 44       | 49       |
 | 05       | 10       | 15       | 20       | 25       | 30       | 35       | 40       | 45       | 50       |
 
-- Ah, si. Puedes mirar este enlace como referencia en caso de no querer hacer "muchas" cuentas: [Playercard/Modern Warfare 3 Emblems](http://callofduty.wikia.com/wiki/Playercard/Modern_Warfare_3_Emblems)
+  - Ah, si. Puedes mirar este enlace como referencia en caso de no querer hacer "muchas" cuentas: [Playercard/Modern Warfare 3 Emblems](http://callofduty.wikia.com/wiki/Playercard/Modern_Warfare_3_Emblems)
 
 ## ¿Qué significan las opciones que tiene el teknogods.ini?
 - El **teknogods.ini** se genera una vez que abras el juego, aunque hay algunas opciones "ocultas".
-- Puede ser que necesites editar dichas opciones porque no te funciona el Launcher o algún otro motivo. :P 
+  - Puede ser que necesites editar dichas opciones porque no te funciona el Launcher o algún otro motivo. :P 
 
 ```ini
 [Settings]
