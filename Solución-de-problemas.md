@@ -4,15 +4,23 @@ Estos son los problemas que se presentan únicamente del lado del Cliente (el se
 ## TeknoMW3_Client_Launcher.exe ha dejado de funcionar tras pulsar Play
 
 Hay varias posibles soluciones a este problema:
-- **Solución 1:** Ve a donde tienes el juego instalado y crea una carpeta llamada **dw** y otra llamada **players2**. Luego de esto, vuelve a intentarlo.
-- **Solución 2:** Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu TeknoMW3_Client_Launcher.exe). También puedes probar con el [New TeknoMW3 Client Launcher](https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/TeknoMW3_Client_Launcher.exe).
-- **Solución 3:** - (*solución crítica*) - Utilice esta solución si las soluciones anteriores no funcionan. Renombrar **steam_api.dll** a **steam_api.dll.bak**, renombrar **TeknoMW3C.dll** a **steam_api.dll** e iniciar (a partir de ahora) el juego desde el **iw5mp.exe** (para volver todo a como era antes, deberás seguir los mismos pasos, pero a la inversa). PD: Todo cambio que quieras hacer (nombre, título, FPS, FOV, etc) deberás editar manualmente tu **teknogods.ini** (puedes leer esto para más información: [¿Qué significan las opciones que tiene el teknogods.ini?](../wiki/Preguntas-Frecuentes#qué-significan-las-opciones-que-tiene-el-teknogodsini)).
+- **Solución 1**
+  - Ve a donde tienes el juego instalado y crea una carpeta llamada **dw** y otra llamada **players2**. Luego de esto, vuelve a intentarlo.
+- **Solución 2**
+  - Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu TeknoMW3_Client_Launcher.exe).
+  - También puedes probar con el [New TeknoMW3 Client Launcher](https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/TeknoMW3_Client_Launcher.exe).
+- **Solución 3**
+  - Solución Crítica: Utilice esta solución si las soluciones anteriores no funcionan.
+    - Renombra **TeknoMW3C.dll** a **steam_api.dll** (haz una copia de seguridad de este archivo) y haz los cambios en **teknogods.ini** como quieras y ejecuta el juego desde iw5mp.exe en lugar de TeknoMW3 Launcher.
 
 ## Mis valores de FPS y FOV no se guardan
 
 Hay varias posibles soluciones a este problema:
-- **Solución 1:** Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu **TeknoMW3_Client_Launcher.exe**). También puedes probar con el [New TeknoMW3 Client Launcher](https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/TeknoMW3_Client_Launcher.exe).
-- **Solución 2:** Abre tu **teknogods.ini** y edita el valor para **FOV=XXX** y **Maxfps=XXX**, luego guarda y cierra el archivo
+- **Solución 1**
+  - Descarga este [Hotfix](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego (en reemplazo de tu **TeknoMW3_Client_Launcher.exe**).
+  - También puedes probar con el [New TeknoMW3 Client Launcher](https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/TeknoMW3_Client_Launcher.exe).
+- **Solución 2**
+  - Abre tu **teknogods.ini** y edita el valor para `FOV=XXX` y `Maxfps=XXX`, luego guarda y cierra el archivo
 
 ## Cuando inicio el juego, me aparece un error diciendo que falta algún archivo .DLL en mi equipo / Couldn't load localization.txt / Couldn't load image xxx
 - Debes reparar tu juego con Steam (lee [esto](https://forum.teknomw3.pw/showthread.php?tid=46) si no sabes como hacerlo), luego debes volver a aplicar el [Parche 1.4.382](../wiki/Update-1.4.382) y el TeknoMW3.
@@ -31,16 +39,16 @@ Hay varias posibles soluciones a este problema:
 
 ## Cuando quiero abrir el juego usando el Launcher, obtengo el error "Could not write to process memory. Error was: 487"
 - No estamos 100% seguros que causa este problema, pero puedes intentar esto:
-- Renombrar **steam_api.dll** a **steam_api.dll.bak**
-- Renombrar **TeknoMW3C.dll** a **steam_api.dll**
-- Iniciar (a partir de ahora) el **iw5mp.exe** (para volver todo a como era antes, deberás seguir los mismos pasos pero a la inversa)
-  - PD: Todo cambio que quieras hacer (nombre, título, FPS, FOV, etc) deberás editar manualmente tu **teknogods.ini** (puedes leer esto para más información: [¿Qué significan las opciones que tiene el teknogods.ini?](../wiki/Preguntas-Frecuentes#qué-significan-las-opciones-que-tiene-el-teknogodsini)).
+  - Renombrar **steam_api.dll** a **steam_api.dll.bak**
+  - Renombrar **TeknoMW3C.dll** a **steam_api.dll**
+  - Iniciar (a partir de ahora) el **iw5mp.exe** (para volver todo a como era antes, deberás seguir los mismos pasos pero a la inversa)
+    - Todo cambio que quieras hacer (nombre, título, FPS, FOV, etc) deberás editar manualmente tu **teknogods.ini** (puedes leer esto para más información: [¿Qué significan las opciones que tiene el teknogods.ini?](../wiki/Preguntas-Frecuentes#qué-significan-las-opciones-que-tiene-el-teknogodsini)).
 
 ## Wrong teknogods.ini file!
-- Abre tu **teknogods.ini** y guarda tu **ID=XXXXXXXX**
+- Abre tu **teknogods.ini** y guarda tu `ID=XXXXXXXX`
 - Elimina tu **teknogods.ini** y vuelve a iniciar el Launcher (y configurar todo) para que este regenere el archivo; luego cierralo
-- Abre tu **teknogods.ini** y pon la **ID=XXXXXXXX** que has guardado, luego guarda y cierra el archivo; y vuelvo a intentar
-- Si el problema sigue, intenta hacer todo de nuevo pero sin poner tu antigua **ID=XXXXXXXX** (todas tus estadísticas se reiniciarán)
+- Abre tu **teknogods.ini** y pon la `ID=XXXXXXXX` que has guardado, luego guarda y cierra el archivo; y vuelve a intentar
+  - Si el problema sigue, intenta hacer todo de nuevo pero sin poner tu antigua `ID=XXXXXXXX` (todas tus estadísticas se reiniciarán).
 
 ##  El juego inicia, pero yo sólo consigo una pantalla negra
 - Suponiendo que tienes bien tus archivos del juego base, del [Parche 1.4.382](../wiki/Update-1.4.382) y de TeknoMW3: Intenta actualizar los controladores de tu placa de vídeo
@@ -50,13 +58,14 @@ Hay varias posibles soluciones a este problema:
 
 ## Puedo ver el botón de los servidores, pero no veo ningún servidor"
 - Puede ser que el Servidor Maestro de TeknoMW3 se haya caído, así que deberás esperar (se informará en [Discord](https://discord.gg/7Wxn85M) cuando este vuelva y todo)
-- Asegúrate de estar en la pestaña "Internet" de la lista de servidores.
-- Asegúrate de reiniciar los Filtros en la lista de servidores.
-- Limpia tus DNS (el gran `ipconfig /flushdns` en Windows, busca como hacerlo (por Internet) si no sabes).
-- También puede ser que TeknoMW3 esté usando la IPv4 Interna incorrecta, puedes leer esto para tratar de resolverlo: [¿Qué significan las opciones que tiene el teknogods.ini?](../wiki/Preguntas-Frecuentes#qu%C3%A9-significan-las-opciones-que-tiene-el-teknogodsini)
+  - Asegúrate de estar en la pestaña **Internet** de la lista de servidores.
+  - Asegúrate de reiniciar los **Filtros** en la lista de servidores.
+  - Limpia tus DNS (el gran `ipconfig /flushdns` en Windows, busca como hacerlo (por Internet) si no sabes).
+  - También puede ser que TeknoMW3 esté usando la IPv4 Interna incorrecta, puedes leer esto para tratar de resolverlo: [¿Qué significan las opciones que tiene el teknogods.ini?](../wiki/Preguntas-Frecuentes#qu%C3%A9-significan-las-opciones-que-tiene-el-teknogodsini)
 
 ## Mi juego se crashea!
-- Por favor, asegúrese de que su clantag y título no contengan espacios (ni caracteres especiales, solo alfanuméricos). **[NO DEBERÍA PASAR MÁS, ES UN ERROR VIEJO]**
+- Por favor, asegúrese de que su clantag y título no contengan espacios (ni caracteres especiales, solo alfanuméricos).
+  - **NO DEBERÍA PASAR MÁS, ES UN ERROR VIEJO.**
 - Si el problema se produce cuando intenta conectarse a un servidor, es posible que los datos de su jugador hayan sido dañados por un servidor malintencionado. Renombra la carpeta **players2** e inténtalo de nuevo; si el problema se ha solucionado, esto significa que los datos de tu antiguo jugador han sido dañados y desafortunadamente has perdido todos los desbloqueos/XP, etc.
 
 ## Intento crear una clase, y todas las armas salen en negro / gris
@@ -73,20 +82,20 @@ Hay varias posibles soluciones a este problema:
 
 ## El Matchmaking no funciona
 - TeknoMW3 no tiene implementado el sistema de Matchmaking, así que buscar partida como haces en Steam / Consola no funcionará.
-- TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [[Tutorial] How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45)
+  - TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [[Tutorial] How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45)
 
 ## Soy expulsado del servidor por "Impure client detected. Invalid IWD files referenced! iw_xx.iwd"
 - Esto se debe a una versión incorrecta del archivo mencionado en el mensaje de error; se encuentra en su carpeta **main**. Repara tus archivos de juego con Steam y reinstala TeknoMW3. Asegúrate de que el [parche 1.4.382](../wiki/Update-1.4.382) que estás usando no contiene ese archivo.
 
 ## No puedo jugar al Modo Campaña (SP) / Operaciones Especiales (SO)
 - TeknoMW3 no tiene soporte para ninguno de los dos...al menos, por ahora. :P 
-- Puedes usar [TeknoMW3 2.92](../wiki/TekonMW3-2.92) mientras tanto.
+  - Puedes usar [TeknoMW3 2.92](../wiki/TekonMW3-2.92) mientras tanto.
 
 ## Obtengo un error diciendo "Sus datos están corruptos o no se descargaron correctamente"
 - Esto se debe a que se han corrompido tus archivos que almacenan tus estadísticas y demás datos de tu perfil. Lamentablemente deberás borrarlos y empezar de cero.
-- Dentro de la carpeta **dw**, elimina todo (excepto los dos **.dat** que son para mantener tu Historial y Favoritos en la lista de servidores).
-- Dentro de la carpeta **players2**, elimina todos los **.stat** (en caso de tener) y todos los **.iw5**
-- Ahora vuelve a iniciar el juego y debería de funcionar todo correctamente. Si quieres desbloquear todo, puedes leer esto: [¿Cómo puedo desbloquear todo?](../wiki/Preguntas-Frecuentes#c%C3%B3mo-puedo-desbloquear-todo)
+  - Dentro de la carpeta **dw**, elimina todo (excepto los dos **.dat** que son para mantener tu Historial y Favoritos en la lista de servidores).
+  - Dentro de la carpeta **players2**, elimina todos los **.stat** (en caso de tener) y todos los **.iw5**
+  - Ahora vuelve a iniciar el juego y debería de funcionar todo correctamente. Si quieres desbloquear todo, puedes leer esto: [¿Cómo puedo desbloquear todo?](../wiki/Preguntas-Frecuentes#c%C3%B3mo-puedo-desbloquear-todo)
 
 ## Mi ratón tiene retraso y a veces da saltos
 Hay muchas cosas que pueden ayudar. Pruebe todas las correcciones antes de revertir algo, algunas personas cambian todo y aún así tienen el error, otras prueban sólo unas pocas correcciones y funciona.
@@ -125,20 +134,20 @@ Estos son los problemas que se presentan únicamente del lado del Servidor (el c
 
 ## Cuando inicio mi servidor, dice "Discovering external IP address..." y luego se muestra la dirección 127.0.0.1
 - Asegúrate de usar la última versión de TeknoMW3.
-- Si la opción anterior no ha funcionado, y no hay nada que bloquee TeknoMW3...lea esto: [¿Qué significan las opciones que tiene el teknogods.ini?](../wiki/Preguntas-Frecuentes#qué-significan-las-opciones-que-tiene-el-teknogodsini)
+  - Si la opción anterior no ha funcionado, y no hay nada que bloquee TeknoMW3...lea esto: [¿Qué significan las opciones que tiene el teknogods.ini?](../wiki/Preguntas-Frecuentes#qué-significan-las-opciones-que-tiene-el-teknogodsini)
 
 ## Al intentar conectar a mi servidor, recibo este mensaje: Unable to connect to host
 - Asegúrate de que tu servidor sea visible en la lista de servidores ([Mi servidor no aparece en la lista de servidores](../wiki/Soluci%C3%B3n-de-problemas/#mi-servidor-no-aparece-en-la-lista-de-servidores)), solucionando eso es la forma más conocida de solucionar este error
 - Si el problema sigue, cambie el **net_port** y **net_masterServerPort** (deberá abrir dichos puertos en su Router, permitir en el Firewall, etc)
 - Si aún así, sigue el problema...intenta desactivar todos los scripts, quizás alguno esta causando el fallo
-- Y si aún sigue todo, te recomiendo ir al [Discord](https://discord.gg/7Wxn85M) y pedir soporte...y explicando que ya has intentado todos los pasos
+  - Y si aún sigue todo, te recomiendo ir al [Discord](https://discord.gg/7Wxn85M) y pedir soporte...y explicando que ya has intentado todos los pasos
 
 ## Cuando alguien muere en mi servidor, el mismo se apaga y todos los jugadores son expulsados con este mensaje: Error getting persistent data. See console.
 - Esto se debe a que tu **patch_mp.ff** (que se encuentra en **\zone\spanish**; o el idioma en que tengas el juego) no es de la [versión 1.4.382](../wiki/Update-1.4.382); así que deberás conseguir dicho archivo (o buscar un link mejor)
 
 ## Algunos jugadores son expulsado cuando alguien más se une al juego con este mensaje: Server Disconnected
 - Esto sucede cuando comparten el mismo **ID**
-- Uno de ellos deberá ir a su carpeta principal de TeknoMW3, buscar un archivo llamado **teknogods.ini**, abrirlo con el Bloc de notas y cambiar la línea de **ID=** con una letra/número diferente (o dos) para arreglarlo
+  - Uno de ellos deberá ir a su carpeta principal de TeknoMW3, buscar un archivo llamado **teknogods.ini**, abrirlo con el Bloc de notas y cambiar la línea de `ID=` con una letra/número diferente (o dos) para arreglarlo
 
 ## Cuando pongo los mapas mp_moab (Gulch) / mp_boardwalk (Boardwalk), me aparece este error: animation xx not defined in anim tree yy
 ```
@@ -157,7 +166,7 @@ Estos son los problemas que se presentan únicamente del lado del Servidor (el c
 
 ## Cuando inicio mi servidor, me aparece: failed to create ban database 'bans.db'
 - Es un error causado por la versión actual de TeknoMW3
-- Debes crear una carpeta vacía con el nombre **TeknoBanManager** donde tienes tu servidor dedicado
+  - Debes crear una carpeta vacía con el nombre **TeknoBanManager** donde tienes tu servidor dedicado
 
 ***
 
@@ -166,11 +175,10 @@ Estos son los problemas que se presenten por problemas tanto del lado del Client
 
 ## Aún sigo esperando por la nueva versión de TeknoMW3! -.-"
 - Pues sigue esperando como todos.
-- Recuerda que este proyecto está siendo desarrollado por muy pocos, sumado a que usan su tiempo libre (que puede ser poco) y que hay que probar que todo funcione...y si algo falla, buscar que falla, corregirlo, blablabla...creo que no hace falta explicar. e,é
+  - Recuerda que este proyecto está siendo desarrollado por muy pocos, sumado a que usan su tiempo libre (que puede ser poco) y que hay que probar que todo funcione...y si algo falla, buscar que falla, corregirlo, blablabla...creo que no hace falta explicar. e,é
 
 ## Cuando inicio el juego, recibo un error diciendo que "MSVCRT.dll" o "MSVCP120.dll" falta en mi equipo
 - Debes descargar e instalar el [Visual C++ 2013 Redistributable Packages (x86)](https://download.microsoft.com/download/2/E/6/2E61CFA4-993B-4DD4-91DA-3737CD5CD6E3/vcredist_x86.exe)
 
 ## No puedo encontrar el Parche 1.4.382
 - Lee esto: [Descargando el Parche 1.4.382](https://forum.teknomw3.pw/showthread.php?tid=66)
-  - Y si quieres verificar que estas descargando lo correcto, puedes leer esto: [Update 1.4.382](../wiki/Update-1.4.382)
