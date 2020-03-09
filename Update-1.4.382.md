@@ -18,7 +18,7 @@ La **última versión** de Call of Duty: Modern Warfare 3 es **1.9.388110**, y e
 ❗ El **Cliente** solo necesita del `iw5mp.exe` y `localized_ui_mp.ff` de la versión 1.4.382, el resto de archivos no es necesario (haz una copia de seguridad de ambos archivos).\
 ❗ El **Servidor** solo necesita del `iw5mp_server.exe` de la versión 1.4.382, el resto de archivos no es necesario (haz una copia de seguridad de dicho archivo).\
 &nbsp;&nbsp;❗ Si quieres verificar que estás descargando lo correcto, puedes leer esto: [Parche 1.4.382](../wiki/Update-1.4.382#parche-14382)\
-&nbsp;&nbsp;❗ Si no vas a descargar el juego en Inglés, lee esto: [¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](../wiki/Update-1.4.382/_edit#c%C3%B3mo-puedo-jugar-por-teknomw3-en-cualquier-idioma) Si no eres capaz de entenderlo, piensatelo dos veces antes de descargar el juego en otro idioma (lo cual podrías leer esto como referencia, básicamente el paso 5: [How to verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=46) ([Mirror](https://web.archive.org/web/20190103072319/https://forum.teknomw3.pw/showthread.php?tid=46))).
+&nbsp;&nbsp;❗ Si no vas a descargar el juego en Inglés, lee esto: [¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](../wiki/Update-1.4.382/#c%C3%B3mo-puedo-jugar-por-teknomw3-en-cualquier-idioma) Si no eres capaz de entenderlo, piensatelo dos veces antes de descargar el juego en otro idioma (lo cual podrías leer esto como referencia, básicamente el paso 5: [How to verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=46) ([Mirror](https://web.archive.org/web/20190103072319/https://forum.teknomw3.pw/showthread.php?tid=46))).
 
 ## Parche 1.4.382
 - TeknoMW3 no proporciona ningún tipo de archivos del CoD: MW 3 a las personas (juego base, actualizaciones, DLC, etc), dado que no apoya a la piratería.
@@ -151,18 +151,20 @@ localization.txt
 ## ¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?
 - Como se dice siempre, necesitas de la [Update 1.4.382](https://github.com/SoyRA/TeknoMW3/wiki/Update-1.4.382) para jugar. Pese a que solo necesitas 2 archivos (en el caso del cliente), uno de ellos cambia según el idioma (localized_ui_mp.ff)
 - Todo porque el único fallo es que "[Intento crear una clase, y todas las armas salen en negro / gris](https://github.com/SoyRA/TeknoMW3/wiki/Soluci%C3%B3n-de-problemas#intento-crear-una-clase-y-todas-las-armas-salen-en-negro--gris)". Y solo hemos encontrado dicho archivo para el juego en Inglés, Alemán e Italiano.
+- ⚠️ Todo lo que vas a leer, está basado en: **CoD: MW 3 - Dedicated Server** y usando solo el **iw5mp.exe**, **iw5mp_server.exe** y **\zone\english\localized_ui_mp.ff** de la 1.4.382.
 
 ### Pero no todo esta perdido!
 - El único fallo que se presenta al usar el **localized_ui_mp.ff** (del juego en Inglés) en otro idioma, es el error **Couldn't load image 'specialty_new'**
 - Por lo tanto, se podría "burlar" dicho error haciendo algunas pequeñas modificaciones
 
+#### 🛠️ Modo Manual
 ### Paso 1
 - Renombrar tu **\zone\spanish\localized_ui_mp.ff** a **localized_ui_mp.ff.bak** (si tienes el juego en "Ruso", será "\zone\russian\localized_ui_mp.ff"...y así)
-- Descargar el [\zone\english\localized_ui_mp.ff](https://mega.nz/#!VsNTlarI!roruXMr0zDpH409M6W8jXzZrB4vQempy9M66G26bkCw), pero copiar solamente el **localized_ui_mp.ff** y pegarlo en tu **\zone\spanish**
+- Descargar el **Parche 1.4.382**, y copiar su **\zone\english\localized_ui_mp.ff** y pegarlo en tu **\zone\spanish**
 
 ### Paso 2
 - Crear una copia de seguridad de tu **\main\localized_spanish_iw00.iwd**, dado que editarás el original (si tienes el juego en "Ruso", será "\main\localized_russian_iw00.iwd"...y así)
-- Abrir dicho archivo con [WinRAR](https://www.winrar.es/descargas) u otro
+- Abrir dicho archivo con [7-Zip](https://www.7-zip.org/) u otro
 - Entrar a la carpeta **images** y extraer el archivo **specialty_new_nonenglish.iwi** (ojo, extraer...el archivo debe seguir ahí, pero tendrás una copia en tu escritorio o donde sea)
 - Renombrar el **specialty_new_nonenglish.iwi** que has extraído, a **specialty_new.iwi**
 - Añadir dicho archivo a tu **\main\localized_spanish_iw00.iwd** (dentro de la carpeta **images**)
@@ -170,13 +172,26 @@ localization.txt
 ### Paso 3
 - Listo, ya esta...ahora se supone que todo funciona a la perfección.
 
+
+#### 🤖 Modo Semi-Automatico
+### Paso 1
+- Renombrar tu **\zone\spanish\localized_ui_mp.ff** a **localized_ui_mp.ff.bak** (si tienes el juego en "Ruso", será "\zone\russian\localized_ui_mp.ff"...y así)
+- Descargar el **Parche 1.4.382**, y copiar su **\zone\english\localized_ui_mp.ff** y pegarlo en tu **\zone\spanish**
+
+### Paso 2
+- Descarga y extrae el [TeknoMW3-MultiLang-Generator.7z](../blob/master/Resources/Tools/TeknoMW3-MultiLang-Generator.7z)
+- Mueve el **7za.exe** y**MultiLang-Generator.bat** a la carpeta **main** del CoD: MW 3
+- Inicia el **MultiLang-Generator.bat** (con o sin administrador, no importa)
+Si todo está OK, verás que ambos archivos fueron borrados y que ahora tienes un **a_MultiLang.iwd** (y dentro de este, una carpeta **imágenes** que tendrá el **specialty_new.iwi**).
+
+
 <blockquote>
 <p><b>⚠️ Aviso</b><br>
 <b>-</b> Se ha verificado que este metodo funciona con <b>Francés</b> y <b>Español</b> ✅<br>
 <br>
 <b>-</b> No se ha podido verificar con <b>Japonés</b>, <b>Polaco</b> y <b>Ruso</b> ❗<br>
-<b>*</b> Esto no significa que no funcione, tan solo no puedo asegurar que debas editar el "\main\localized_XXXXXX_iw00.iwd"<br>
+&nbsp;&nbsp;<b>*</b> Esto no significa que no funcione, tan solo no puedo asegurar que debas editar el "\main\localized_XXXXXX_iw00.iwd"<br>
 <br>
 <b>-</b> No debes seguir esta guía si tienes <b>Inglés</b>, <b>Alemán</b> o <b>Italiano</b> ❌<br>
-<b>*</b> Dado que dispones del "localized_ui_mp.ff" correspondiente en el enlace de más arriba.</p>
+&nbsp;&nbsp;<b>*</b> Dado que dispones del "localized_ui_mp.ff" correspondiente en el enlace de más arriba.</p>
 </blockquote>
