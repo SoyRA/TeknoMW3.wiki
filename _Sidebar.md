@@ -14,7 +14,6 @@
   - [Aviso](../wiki/Servidor#aviso)
   - [Proceso de Instalación](../wiki/Servidor#proceso-de-instalaci%C3%B3n)
   - [Configuración del Servidor Dedicado](../wiki/Servidor#configuraci%C3%B3n-del-servidor-dedicado)
-  - [Configurar un DSR desde el juego](../wiki/Servidor#configurar-un-dsr-desde-el-juego)
   - [Opciones de Lanzamiento](../wiki/Servidor#opciones-de-lanzamiento)
   - [Comandos básicos](../wiki/Servidor#comandos-básicos)
   - [Colores](../wiki/Servidor#colores)
