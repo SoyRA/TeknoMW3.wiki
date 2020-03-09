@@ -2,13 +2,33 @@
 <p><b>⚠️ Aviso</b><br>
 <b>- Cliente:</b> Solo necesita de los archivos <b>iw5mp.exe</b> y <b>localized_ui_mp.ff</b> de la <b>1.4.382</b><br>
 <b>- Servidor:</b> Solo necesita del archivo <b>iw5mp_server.exe</b> de la <b>1.4.382</b><br>
-<b>*</b> El resto de archivos deben ser de la última versión del juego.<br>
+&nbsp;&nbsp;<b>*</b> El resto de archivos deben ser de la última versión del juego.<br>
 </blockquote>
 
-# Parche 1.4.382
+## Descargando el Parche 1.4.382
+La **última versión** de Call of Duty: Modern Warfare 3 es **1.9.388110**, y eso es lo que obtienes cuando lo descargas desde Steam. **Nuestro mod ha sido desarrollado para una versión anterior (1.4.382)**, y por lo tanto, después de instalar el juego, necesitarás bajar de versión. Desafortunadamente, el desarrollador no pone a disposición versiones anteriores del juego, y no podemos alojar los archivos aquí porque esto constituye a una violación de los derechos de autor. Por lo tanto, debemos recurrir a Google.
+
+1. Abrir [www.google.com](https://www.google.com)
+2. Buscar esto: **teknomw3 1.4.382 patch**
+3. Elija una descarga de aspecto fiable
+4. Después de descargarlo, te recomiendo que lo revises con [VirusTotal](https://www.virustotal.com/); si hay más de una o dos detecciones, busque otro enlace.
+5. La mayoría de estas descargas están empaquetadas en un archivo RAR o ZIP. Para extraerlos, necesitará un programa de almacenamiento; yo personalmente recomiendo [7-Zip](https://www.7-zip.org/). Después de descargarlo e instalarlo, descomprimir el archivo es muy sencillo; sólo tienes que hacer click con el botón derecho del ratón sobre él, luego ir al submenú 7-Zip y hacer clic en "Extraer para...".
+6. Ahora simplemente extraiga el archivo al directorio ROOT de su carpeta CoD: MW 3 sobrescribiendo todos los archivos (si se lo pide).
+
+❗ El **Cliente** solo necesita del `iw5mp.exe` y `localized_ui_mp.ff` de la versión 1.4.382, el resto de archivos no es necesario (haz una copia de seguridad de ambos archivos).\
+❗ El **Servidor** solo necesita del `iw5mp_server.exe` de la versión 1.4.382, el resto de archivos no es necesario (haz una copia de seguridad de dicho archivo).\
+&nbsp;&nbsp;❗ Si quieres verificar que estás descargando lo correcto, puedes leer esto: [Parche 1.4.382](../wiki/Update-1.4.382#parche-14382)\
+&nbsp;&nbsp;❗ Si no vas a descargar el juego en Inglés, lee esto: [¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](../wiki/Update-1.4.382/_edit#c%C3%B3mo-puedo-jugar-por-teknomw3-en-cualquier-idioma) Si no eres capaz de entenderlo, piensatelo dos veces antes de descargar el juego en otro idioma (lo cual podrías leer esto como referencia, básicamente el paso 5: [How to verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=46) ([Mirror](https://web.archive.org/web/20190103072319/https://forum.teknomw3.pw/showthread.php?tid=46))).
+
+## Parche 1.4.382
 - TeknoMW3 no proporciona ningún tipo de archivos del CoD: MW 3 a las personas (juego base, actualizaciones, DLC, etc), dado que no apoya a la piratería.
 - Pero eso no significa que no podamos decirte todos los archivos necesarios (y su Checksum) para verificar que tienes todo lo necesario.
 - Para verificar el Checksum, puedes usar [HashCheck](https://github.com/gurnec/HashCheck) (deberás descargar uno los Checksums, moverlo a donde tienes el Parche 1.4.382 y abrir dicho archivo para que empiece a verificar todo).
+
+## Checksums
+- [MD5](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.md5)
+- [SHA-1](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.sha1)
+- [SHA-256](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.sha256)
 
 ## Lista de archivos correspondientes a la v1.4.382
 ```
@@ -82,11 +102,6 @@ tier0_s.dll
 UpdateDLLWrapper.dll
 vstdlib_s.dll
 ```
-
-## Checksums
-- [MD5](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.md5)
-- [SHA-1](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.sha1)
-- [SHA-256](https://github.com/SoyRA/TeknoMW3/blob/master/Update%201.4.382/Checksums.sha256)
 
 ## Archivos afectados por el idioma
 - Como se dice a lo largo de la Wiki, si tienes el juego en Español (Spanish) deberás de conseguir los archivos de la 1.4.382 para el juego en Español. Así que aquí están los archivos que cambian según el idioma.
