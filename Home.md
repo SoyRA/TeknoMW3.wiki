@@ -11,7 +11,7 @@ TeknoMW3 introduce un montón de características a los usuarios y permite una a
 ## Guía de instalación de TeknoMW3
 - [Como instalar TeknoMW3 en el Cliente (Windows)](../wiki/Cliente)
 - [Como instalar TeknoMW3 en el Servidor (Windows)](../wiki/Servidor)
-- [Como instalar TeknoMW3 en el Servidor (Ubuntu)](../wiki/Servidor-Linux)
+- [Como instalar TeknoMW3 en el Servidor (Ubuntu)](../wiki/Servidor-Ubuntu)
 
 ## Pedir ayuda
 - Puedes pedir ayuda en el [Discord de TeknoMW3](../blob/master/README.md#enlaces-de-teknomw3).
