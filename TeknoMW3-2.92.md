@@ -8,7 +8,7 @@
 # TeknoMW3 2.92 (2.9.2.0)
 - Si solamente quieres jugar al **Modo Individual (SP)**, **Operaciones Especiales (SO)** y/o en **Cooperativo** (solamente SO), puedes usar **TeknoMW3 2.92**.
 - Si quieres jugar al **Modo Multijugador (MP)**, deberás usar [TeknoMW3 2.8.0.4](../wiki/Cliente).
-  - No puedes tener las dos al mismo tiempo, pero puedes probar esto: [Hacer que TeknoMW3 2.92 y TeknoMW3 2.8.0.4 puedan coexistir](../wiki/TekonMW3-2.92#hacer-que-teknomw3-292-y-teknomw3-2804-puedan-coexistir).
+  - No puedes tener las dos al mismo tiempo, pero puedes probar esto: [Hacer que TeknoMW3 2.92 y TeknoMW3 2.8.0.4 puedan coexistir](../wiki/TeknoMW3 2.92#hacer-que-teknomw3-292-y-teknomw3-2804-puedan-coexistir).
 
 ## Requisitos
 - **Lee antes de hacer, así no cometerás errores.**
@@ -61,7 +61,7 @@
 5. Cada vez que quieras iniciar uno u otro, deberás de copiar su respectivo `TeknoMW3.dll` y pegarlo en la carpeta del juego.
 
 #### 🤖 Forma Semi-Automática
-- Tienes que hacer lo mismo de arriba ([Forma Manual](../wiki/TekonMW3-2.92#%EF%B8%8F-forma-manual)), pero el último paso lo reemplazaremos con un **Batch** :P 
+- Tienes que hacer lo mismo de arriba ([Forma Manual](../wiki/TeknoMW3 2.92#%EF%B8%8F-forma-manual)), pero el último paso lo reemplazaremos con un **Batch** :P 
 - Abre el **Bloc de Notas** u otro editor de texto.
 - Copia y edita (la parte de `:: Rutas` solamente, se supone) este código:
 ```batch
