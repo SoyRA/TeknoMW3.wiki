@@ -14,7 +14,7 @@
 
 ## Proceso de Instalación
 1. Descargar e instalar el **[Juego Base](../wiki/Juego-Base---DLC)**.
-    - Quizás debas instalar manualmente el **[Visual C++ 2008 Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=29)** (`vcredist_x86.exe`) y **[DirectX](https://www.microsoft.com/en-US/download/details.aspx?id=35)** (`DXSETUP.exe`) desde la carpeta `Redist`.
+    - Quizás debas instalar manualmente el **[Visual C++ 2008 Redistributable](https://www.microsoft.com/es-ES/download/details.aspx?id=29)** (`vcredist_x86.exe`) y **[DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35)** (`DXSETUP.exe`) desde la carpeta `Redist`.
 2. Ve a donde tienes el juego base (`\steamapps\common\Call of Duty Modern Warfare 3`) y copiá toda la carpeta. Luego pégala en otro lugar.
     - Una ruta simple, como: `C:\Juegos\CoD MW 3` Aquí es donde instalarás todo (paso 3 en adelante).
 3. Copia los archivos `iw5mp.exe` y `zone\tu-idioma\localized_ui_mp.ff` de la **[Actualización 1.4.382](../wiki/Actualización-1.4.382))**, y pégalos en la carpeta del juego.
