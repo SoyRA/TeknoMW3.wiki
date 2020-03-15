@@ -27,15 +27,15 @@
 ## Colores
 Puedes poner tu nombre, insignia del clan, nombre del servidor, etc en uno de los 12 colores posibles que hay.
 
-- ^1 - Rojo
-- ^2 - Verde
-- ^3 - Amarillo
-- ^4 - Azul
-- ^5 - Cyan
-- ^6 - Rosa
-- ^7 - Blanco (por defecto)
-- ^8 - Color predeterminado del mapa
-- ^9 - Color dependiente del mapa
-- ^0 - Negro
-- ^; - Azul Yale
-- ^: - Naranja
+- `^1` - Rojo
+- `^2` - Verde
+- `^3` - Amarillo
+- `^4` - Azul
+- `^5` - Cyan
+- `^6` - Rosa
+- `^7` - Blanco (por defecto)
+- `^8` - Color predeterminado del mapa
+- `^9` - Color dependiente del mapa
+- `^0` - Negro
+- `^;` - Azul Yale
+- `^:` - Naranja
