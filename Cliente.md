@@ -1,28 +1,28 @@
 ## Requisitos
-- Tanto el Cliente como el Servidor necesitan cumplir los mismos requisitos para poder tener TeknoMW3 y que este funcione sin problemas.
-- Conexión a Internet (no es necesario para jugar en LAN fisicamente).
-- Una copia del [Call of Duty: Modern Warfare 3](https://store.steampowered.com/app/115300/).
-  - No es obligatorio los DLCs para tener TeknoMW3 (pero si los tienes, mejor).
-  - Recuerda que puedes usar el [Call of Duty: Modern Warfare 3 - Dedicated Server](https://forum.teknomw3.pw/showthread.php?tid=96) en caso de no tener el juego comprado (tanto para el Cliente como para el Servidor).
-- Los archivos de la **[versión 1.4.382](../wiki/Update-1.4.382)** del juego base (si consigues estos archivos en Español, deberás tener tu juego base en Español. Si los consigues en Inglés, en Inglés...y así).
-- Permitir **TeknoMW3_Client_Launcher.exe** e **iw5mp.exe** en el Firewall de Windows (y en cualquier otro Firewall que tengas en uso)
-- Leer todo para no cometer errores.
+- **Lee antes de hacer, así no cometerás errores.**
+- Conexión a Internet (no se requiere para una LAN física).
+- Una copia del **[Call of Duty: Modern Warfare 3](../wiki/Juego-Base---DLC)**.
+  - Los DLCs no son obligatorios, a menos que quieras jugar algo de un DLC.
+- Los archivos `iw5mp.exe` y `zone\tu-idioma\localized_ui_mp.ff` de la **[Actualización 1.4.382](../wiki/Actualización-1.4.382)**.
+  - Si no vas a descargar el juego en inglés, lee esto: **[¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](../wiki/Actualización-1.4.382#cómo-puedo-jugar-por-teknomw3-en-cualquier-idioma)** Si no puedes hacerlo, piénsalo dos veces antes de descargar el juego en otro idioma.
+- Permitir `TeknoMW3_Client_Launcher.exe` e `iw5mp.exe` en el **Firewall de Windows** (y en cualquier otro Firewall que tengas en uso).
 
 ### Aviso
-- Recuerda que TeknoMW3 no apoya la piratería. Si has conseguido el juego o sus DLCs por otro medio, no podrás recibir soporte.
-- ❗ El Cliente solo necesita el **iw5mp.exe** y **localized_ui_mp.ff** de la [versión 1.4.382](../wiki/Update-1.4.382), el resto de archivos no es necesario (haz una copia de seguridad de ambos archivos).
-  - Si no vas a descargar el juego en Inglés, lee esto: [¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](../wiki/Update-1.4.382#c%C3%B3mo-puedo-jugar-por-teknomw3-en-cualquier-idioma) Si no eres capaz de hacer esto, piensatelo dos veces antes de descargar el juego en otro idioma (lo cual podrías leer esto para descargarlo en Inglés...básicamente, el "PS" del Paso 5: [[Tutorial] How to verify my game files with Steam?](https://forum.teknomw3.pw/showthread.php?tid=46)
+- **TeknoMW3** no apoya la **piratería**, esto significa:
+  - No podemos darte los archivos del juego (como la [Actualización 1.4.382](../wiki/Actualización-1.4.382)).
+  - No te ayudaremos si has usado una copia pirata (el juego está [gratis en Steam](../wiki/Juego-Base---DLC) ¿Por qué necesitas usar _[Lowlife repackers profiting of other peoples work].ru_?).
 
 ## Proceso de Instalación
-Suponiendo que ya tienes el juego base, sus DLCs (opcional) y los archivos de la v1.4.382...puedes continuar leyendo. :P 
-
-
-1. Ve a donde tienes el juego base (`\steamapps\common\Call of Duty Modern Warfare 3`) y copia toda la carpeta. Para luego pegarla en otro lado (`C:\Juegos\CoD MW 3`, por ejemplo).
-2. Copia los archivos de la v1.4.382 y pégalos donde has puesto tu CoD: MW 3 (`C:\Juegos\CoD MW 3`, por ejemplo).
-3. Descarga el [Nuevo TeknoMW3 Client Launcher](https://github.com/SoyRA/TeknoMW3/blob/master/TeknoMW3/TeknoMW3_Client_Launcher.exe) y pégalo donde has puesto tu CoD: MW 3 (`C:\Juegos\CoD MW 3`, por ejemplo).
-4. Ejecuta **TeknoMW3_Client_Launcher.exe**, espera a que termine de descargar todo y luego puedes configurar todo a tu gusto.
-5. Dale click a **Play** y disfruta del juego.
-    - Si no ves un botón que dice **SERVER LIST**, lee esto: [How to enable the server list?](https://forum.teknomw3.pw/showthread.php?tid=45)
+1. Descargar e instalar el **[Juego Base](../wiki/Juego-Base---DLC)**.
+    - Quizás debas instalar manualmente el **[Visual C++ 2008 Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=29)** (`vcredist_x86.exe`) y **[DirectX](https://www.microsoft.com/en-US/download/details.aspx?id=35)** (`DXSETUP.exe`) desde la carpeta `Redist`.
+2. Ve a donde tienes el juego base (`\steamapps\common\Call of Duty Modern Warfare 3`) y copiá toda la carpeta. Luego pégala en otro lugar.
+    - Una ruta simple, como: `C:\Juegos\CoD MW 3` Aquí es donde instalarás todo (paso 3 en adelante).
+3. Copia los archivos `iw5mp.exe` y `zone\tu-idioma\localized_ui_mp.ff` de la **[Actualización 1.4.382](../wiki/Actualización-1.4.382))**, y pégalos en la carpeta del juego.
+    - Te recomiendo que hagas una copia de seguridad de los archivos originales que vas a editar/reemplazar.
+4. Descarga el **[TeknoMW3 Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3)** y pégalo en la carpeta del juego.
+5. Inicia **TeknoMW3_Client_Launcher.exe**, espera hasta que termine de descargar todo, luego configura todo como quieras.
+6. Click **Play** y disfrutar del juego!
+    - Si no ves un botón que diga **SERVER LIST**, lee esto: [¿Cómo se activa la lista de servidores?](../wiki/¿Cómo-se-activa-la-lista-de-servidores%3F)
 
 ## Colores
 Puedes poner tu nombre, insignia del clan, nombre del servidor, etc en uno de los 12 colores posibles que hay.
