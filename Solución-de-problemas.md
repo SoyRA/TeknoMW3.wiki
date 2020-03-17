@@ -57,7 +57,7 @@
   - Asegúrate de estar en la pestaña **Internet** de la lista de servidores.
   - Asegúrate de reiniciar los **Filtros** en la lista de servidores.
   - Limpia tus DNS (el gran `ipconfig /flushdns` en Windows, busca como hacerlo si no sabes).
-  - Tambien puede ser que TeknoMW3 está usando la IPv4 Interna equivocada, puedes leer esto para tratar de solucionarlo: [¿Qué significan las opciones que tiene el teknogods.ini?](../wiki/Preguntas-Frecuentes/_edit#qu%C3%A9-significan-las-opciones-que-tiene-el-teknogodsini)
+  - Tambien puede ser que TeknoMW3 está usando la IPv4 Interna equivocada, puedes leer esto para tratar de solucionarlo: [¿Qué significan las opciones que tiene el teknogods.ini?](../wiki/Preguntas-Frecuentes#qué-significan-las-opciones-que-tiene-el-teknogodsini)
 
 ## Me uno y mi amigo es expulsado del servidor
 - Puede que tengan la misma ID.
