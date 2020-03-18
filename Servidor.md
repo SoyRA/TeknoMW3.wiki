@@ -24,7 +24,7 @@
 3. Copia el archivo `iw5mp_server.exe` de la **[Actualización 1.4.382](../wiki/Actualización-1.4.382)**, y pégalo en la carpeta del juego.
     - Te recomiendo que hagas una copia de seguridad del archivo original que vas a editar/reemplazar.
 4. Descarga el **[TeknoMW3 (v2.8.0.5b)](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3)** y pégalo en la carpeta del juego.
-5. Elimina tu carpeta `admin` y `players2`, luego descarga y extrae el [TeknoMW3-Servidor-Dedicado-CFG.zip](#) en la carpeta del juego.
+5. Elimina tu carpeta `admin` y `players2`, luego descarga y extrae el [TeknoMW3-Servidor-Dedicado-CFG.zip](../blob/master/TeknoMW3/TeknoMW3-Servidor-Dedicado-CFG.zip) en la carpeta del juego.
 6. Configura todo como quieras, inicia el `Iniciar-Servidor-Dedicado.bat` y disfruta del servidor!
 
 ## Opciones de Lanzamiento
@@ -32,17 +32,18 @@ Hay varios parámetros que puede utilizar con el servidor. Los parámetros son l
 
 |         Parámetro         |                           Descripción                           | Predeterminado |
 |---------------------------|-----------------------------------------------------------------|:--------------:|
-| +set sv_config            | Nombre de la configuración que se utilizará                     |   server.cfg   |
-| +set net_queryPort        | Puerto de consulta del servidor                                 |      27015     |
-| +set net_authPort         | Puerto de autenticación del servidor (usado también por B3)     |      8766      |
-| +set net_masterServerPort | Puerto del Servidor Maestro                                     |      27017     |
-| +set net_port             | Puerto de juego de servidor                                     |      27016     |
-| +set dedicated            | Determinar la visibilidad del servidor (1 = LAN - 2 = Internet) |        1       |
 | -enable_b3                | Activa B3                                                       |   Desactivado  |
 | -secure_b3                | Añade seguridad al B3                                           |   Desactivado  |
 | -enable_rcon              | Activa el Server Rcon (requerido para el B3)                    |   Desactivado  |
 | -no_integrity             | Saltea la verificación SHA-256 de los Mapas                     |   Desactivado  |
 | -enable_slow_motion       | Activa la cámara lenta en la cámara de muerte final             |   Desactivado  |
+| +set dedicated            | Determinar la visibilidad del servidor (1 = LAN - 2 = Internet) |        1       |
+| +set net_ip               | IPv4 Interna que usará el Servidor                              |    localhost   |
+| +set net_port             | Puerto de juego de servidor                                     |      27016     |
+| +set net_masterServerPort | Puerto del Servidor Maestro                                     |      27017     |
+| +set net_queryPort        | Puerto de consulta del servidor                                 |      27015     |
+| +set net_authPort         | Puerto de autenticación del servidor (usado también por B3)     |      8766      |
+| +set sv_config            | Nombre de la configuración que se utilizará                     |   server.cfg   |
 
 ## Comandos básicos
 ```c
@@ -78,6 +79,11 @@ banclient
 // Ejemplo sin motivo: ban "Nombre"
 // Ejemplo con motivo: ban "Nombre" "Motivo"
 ban
+
+
+// Remover la expulsión temporal / permanente a un jugador
+// Tip: escribe unban en la consola del servidor para saber como usar este comando
+unban
 
 
 // Apaga el servidor
