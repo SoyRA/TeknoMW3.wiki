@@ -25,7 +25,7 @@
 
 ## Proceso de Instalación
 1. Descarga e instala el **[Juego Base](../wiki/Juego-Base---DLC)**.
-    - Quizás tengas que instalar manualmente el **[Visual C++ 2008 Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=29)** (`vcredist_x86.exe`) y **[DirectX](https://www.microsoft.com/en-US/download/details.aspx?id=35)** (`DXSETUP.exe`) de la carpeta `Redist`.
+    - Quizás tengas que instalar manualmente el **[Visual C++ 2008 Redistributable](https://www.microsoft.com/es-ES/download/details.aspx?id=29)** (`vcredist_x86.exe`) y **[DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35)** (`DXSETUP.exe`) de la carpeta `Redist`.
 2. Ve a donde tienes el juego base (`\steamapps\common\Call of Duty Modern Warfare 3`) y copia toda la carpeta. Luego pégala en otro lugar.
     - Una ruta simple, como: `C:\Juegos\CoD MW 3` Aquí es donde instalarás todo (paso 3 en adelante).
 3. Copia el `iw5sp.exe` de **Actualización 1.9.446**, y pégalo en la carpeta del juego.
@@ -136,5 +136,5 @@ EXIT
 <blockquote>
 <p>⚠️<b>AVISO</b><br>
 <b>-</b> El <b>Batch</b> para el <b>SP / SO</b> hace que, cuando <b>TeknoMW3.exe</b> es cerrado (al 100%, no debe ni aparecer en la lista de procesos), copiará el <b>TeknoMW3.dll</b> de la 2.8.0.4</b>.<br>
-<b>*</b> Lo hago así por si solamente quieres usar este .bat únicamente para jugar SP / SO, mientras que para el MP seguirás ejecutando tu TeknoMW3_Client_Launcher.exe.</p>
+&nbsp;&nbsp;<b>*</b> Lo hago así por si solamente quieres usar este .bat únicamente para jugar SP / SO, mientras que para el MP seguirás ejecutando tu TeknoMW3_Client_Launcher.exe.</p>
 </blockquote>
