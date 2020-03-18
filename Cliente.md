@@ -17,7 +17,7 @@
     - Quizás debas instalar manualmente el **[Visual C++ 2008 Redistributable](https://www.microsoft.com/es-ES/download/details.aspx?id=29)** (`vcredist_x86.exe`) y **[DirectX](https://www.microsoft.com/es-ES/download/details.aspx?id=35)** (`DXSETUP.exe`) desde la carpeta `Redist`.
 2. Ve a donde tienes el juego base (`\steamapps\common\Call of Duty Modern Warfare 3`) y copiá toda la carpeta. Luego pégala en otro lugar.
     - Una ruta simple, como: `C:\Juegos\CoD MW 3` Aquí es donde instalarás todo (paso 3 en adelante).
-3. Copia los archivos `iw5mp.exe` y `zone\tu-idioma\localized_ui_mp.ff` de la **[Actualización 1.4.382](../wiki/Actualización-1.4.382))**, y pégalos en la carpeta del juego.
+3. Copia los archivos `iw5mp.exe` y `zone\tu-idioma\localized_ui_mp.ff` de la **[Actualización 1.4.382](../wiki/Actualización-1.4.382)**, y pégalos en la carpeta del juego.
     - Te recomiendo que hagas una copia de seguridad de los archivos originales que vas a editar/reemplazar.
 4. Descarga el **[TeknoMW3 Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3)** y pégalo en la carpeta del juego.
 5. Inicia **TeknoMW3_Client_Launcher.exe**, espera hasta que termine de descargar todo, luego configura todo como quieras.
