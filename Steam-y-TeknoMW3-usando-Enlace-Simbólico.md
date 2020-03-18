@@ -1,9 +1,8 @@
 <blockquote>
 <p><b>⚠️ Aviso</b><br>
-<b>-</b> Esto no ha sido probado al 100%<br>
-&nbsp;&nbsp;<b>*</b> Debería de funcionar todo sin problemas.<br>
-<b>-</b> La idea es que puedas tener tu copia del juego en Steam y TeknoMW3 sin problemas.<br>
-&nbsp;&nbsp;<b>*</b> Nada de tener 2 copias del juego base (una por Steam y otra por TeknoMW3).</p>
+<b>-</b> Esto funciona, pero quizás sea para usuarios algo avanzados.<br>
+<b>-</b> La idea de esto, es que puedas tener una única copia del juego para Steam, TeknoMW3, etc. sin problemas.<br>
+&nbsp;&nbsp;<b>*</b> Nada de tener una copia para Steam, otra para TeknoMW3, etc.</p>
 </blockquote>
 
 ## Requisitos
@@ -31,7 +30,7 @@
 6. Ahora crea una carpeta `main`, otra `zone` y dentro de esta `spanish` (o el idioma en que tengas el juego base).
 7. Dentro de la carpeta `main` del juego base, seleccionas todo excepto:
     - demo
-    - localized_spanish_iw00.iwd (en caso de que hagas el **Modo Manual** de la guía [¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](../wiki/Update-1.4.382#cómo-puedo-jugar-por-teknomw3-en-cualquier-idioma) Porque deberías de copiarlo, pegarlo en `\TeknoMW3\main` y editarlo ahí).
+    - localized_spanish_iw00.iwd (en caso de que hagas el **Modo Manual** de la guía [¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](../wiki/Update-1.4.382#cómo-puedo-jugar-por-teknomw3-en-cualquier-idioma) Porque deberías de copiarlo, pegarlo en `TeknoMW3\main` y editarlo ahí).
       - Y algún otro archivo/carpeta que no debería ser leído/modificado por TeknoMW3 (creo que no hay).
 8. Haces click derecho y seleccionas **Seleccionar el origen del Vínculo**.
 9. Dentro de la carpeta `main` de `TeknoMW3`, haces click derecho, seleccionas **Soltar como...** y finalmente **Vínculo Simbólico**.
