@@ -1,31 +1,25 @@
-# Cliente
+<h1 align="center"><br>Cliente<br></h1>
+
 - Optimizar el cliente para un mejor rendimiento (tanto de FPS como de Conexión).
 - Recuerda que todos los Call of Duty se basan en el mismo Motor (**Id Tech 3** / **Quake III engine**), así que puedes buscar información sobre CoD, CoD: UO, CoD 2, CoD 4: MW, etc. y puede servirte para este CoD. :P 
 - ![](https://img.shields.io/badge/Estado-En%20Construcci%C3%B3n-red.svg?logo=github&logoColor=FFF&colorA=0e0e0e&colorB=ff3366&style=flat)
 
 ## Paso #01: Entrar al juego y configurar algunas opciones.
-- **Resolution**: Ponemos la más baja posible, en este caso **640x480** (dicha resolución tiene una Relación de Aspecto de **4:3**)
+- **Resolution**: Ponemos la más baja posible, en este caso **640x480** (dicha resolución tiene una Relación de Aspecto de **4:3**).
 - **Display mode**: Ponemos **Pantalla Completa** / **Fullscreen**, dado que en Modo Ventana / Pantalla Completa (Sin Bordes) puede haber problemas de Input Lag.
 - **Color Blind Assist** y **Theater Recording**: No afectan en el rendimiento (se supone).
 ![IMG-01.png](https://images2.imgbox.com/4b/00/QxDpu7f0_o.png)
-
-
-- **Aspect Ratio**: Ponemos el acorde a la Resolución de Pantalla que elegimos anteriormente, en este caso corresponde usar **Standard 4:3**
-- **Screen Refresh Rate**: Depende de cada Monitor, en mi caso el máximo es **60 Hz** y usaré este (cuanto más alto, mejor...siempre y cuando tus FPS puedan igualar y/o superar el valor de Hz)
+- **Aspect Ratio**: Ponemos el acorde a la Resolución de Pantalla que elegimos anteriormente, en este caso corresponde usar **Standard 4:3**.
+- **Screen Refresh Rate**: Depende de cada Monitor, en mi caso el máximo es **60 Hz** y usaré este (cuanto más alto, mejor...siempre y cuando tus FPS puedan igualar y/o superar el valor de Hz).
 ![IMG-02.png](https://images2.imgbox.com/19/5b/4QsgxBnH_o.png)
-
-
-- **Speaker Config**: Depende lo que soporten tus Auriculares / Parlantes, y no hay mejora/perdida de rendimiento según lo que elijas aquí...salvo que tu PC sea exageradamente mala, más aya de la imaginación.
+- **Speaker Config**: Depende lo que soporten tus Auriculares / Parlantes, y no hay mejora/perdida de rendimiento según lo que elijas aquí...salvo que tu PC sea exageradamente mala, más allá de la imaginación.
 ![IMG-03.png](https://images2.imgbox.com/a9/13/svpmJ0Tj_o.png)
-
 - Ahora puedes volver para atrás, darle a confirmar / guardar cambios y el juego se reinicia; luego de esto debes cerrarlo.
 
-
 ## Paso #02: Configurar la CFG del juego.
-- Debes ir a la carpeta donde tienes el juego, abrir la carpeta **players2** y editar **config_mp.cfg**. Te recomiendo usar un editor de texto más "avanzado" que el **Bloc de notas** o **WordPad**, algo como [Notepad++](https://notepad-plus-plus.org/)
-- Si no has descargado ninguna CFG de Internet, y la que tienes ahora se te ha generado con el propio juego...deberías de tener casi 320 lineas o menos
-- Te toca buscar cada comando que diré abajo, y editar su valor...en caso de que no exista en tu CFG, deberás agregarlo
-
+- Debes ir a la carpeta donde tienes el juego, abrir la carpeta `players2` y editar `config_mp.cfg`. Te recomiendo usar un editor de texto más "avanzado" que el **Bloc de notas** o **WordPad**, algo como [Notepad++](https://notepad-plus-plus.org/)
+- Si no has descargado ninguna CFG de Internet, y la que tienes ahora se te ha generado con el propio juego...deberías de tener casi 320 lineas o menos.
+- Te toca buscar cada comando que diré abajo, y editar su valor...en caso de que no exista en tu CFG, deberás agregarlo.
 ```C
 /////////////////////////////////////
 ////        Mejora de FPS        ////
@@ -249,7 +243,7 @@ seta snd_errorOnMissing "0"
 seta snd_khz "44"
 
 // Debes tener en cuenta la "Velocidad de Muestra" y "Profundidad de Bits" de tu Placa de Sonido, Auriculares, Sistema Operativo (porque puedes seleccionar cual usar), etc. No usarás snd_khz "44" si tienes "8 bit, 8000 Hz".
-// Si tu Placa de Sonido tiene para configurar ajustes de sonido (más de lo que te permite tu Sistema Operativo), puedes sacar algo de ventaja con algunas de sus opciones (ojo, que todo esto puede causar Delay...pero como dije, tendrías que tener una PC que sea exageradamente mala, más aya de la imaginación.), como es el caso del Ecualizador / EQ (normalmente este se edita para intentar escuchar mejor los pasos enemigos).
+// Si tu Placa de Sonido tiene para configurar ajustes de sonido (más de lo que te permite tu Sistema Operativo), puedes sacar algo de ventaja con algunas de sus opciones (ojo, que todo esto puede causar Delay...pero como dije, tendrías que tener una PC que sea exageradamente mala, más allá de la imaginación.), como es el caso del Ecualizador / EQ (normalmente este se edita para intentar escuchar mejor los pasos enemigos).
 
 
 ///////////////////////////////////////
@@ -354,13 +348,13 @@ seta cl_packetdup "0"
 
 
 // Puedes usar el Lagometer (seta drawLagometer "1") para determinar la calidad de conexión entre tu y el servidor.
-// Si TeknoMW3 llega a implementar el Lagometer, aquí puedes tener una pequeña idea de lo que significa cada cosa: https://pastebin.com/raw/fu45TCbS
+// Si TeknoMW3 llega a implementar el Lagometer, aquí puedes tener una pequeña idea de lo que significa cada cosa: https://gist.github.com/SoyRA/385e18cd8b2cda9e9a1b931d9b750f6d
 // Si todo va bien para Cliente y Servidor, pero tienes "999 ms" según el Lagometer (lo verde); deberás bajar el valor de tu cl_maxpackets.
 ```
 
 ## Paso #03: Configurar las opciones de la GPU (NVIDIA / AMD / INTEL)
-- En mi caso tengo **NVIDIA**, así que para AMD / INTEL deberás buscar como acceder a su **Panel de Control** y configurar cada opción (aunque esto sea para NVIDIA, te puede servir como referencia)
-- Dentro del **Panel de control de NVIDIA**, debemos ir a **Configuración 3D** - **Ajustar la configuración de la imagen con vista previa** y marcar la opción **Utilizar la configuración avanzada de imagen 3D**
+- En mi caso tengo **NVIDIA**, así que para AMD / INTEL deberás buscar como acceder a su **Panel de Control** y configurar cada opción (aunque esto sea para NVIDIA, te puede servir como referencia).
+- Dentro del **Panel de control de NVIDIA**, debemos ir a **Configuración 3D** - **Ajustar la configuración de la imagen con vista previa** y marcar la opción **Utilizar la configuración avanzada de imagen 3D**.
 - Ahora hay que ir (dentro de Configuración 3D) a **Controlar la configuración 3D** y entrar a la pestaña **Configuración de programa**, y en esta buscar **Call of Duty: Modern Warfare 3** /  **Call of Duty: Modern Warfare 3 (iw5mp.exe)** para luego ir configurando más o menos así:
 
 | Función                                                         | Configuración                                                                          |
@@ -386,30 +380,24 @@ seta cl_packetdup "0"
 | Suavizado de líneas - Transparencia                             | Desactivado                                                                            |
 | Suavizado de líneas con muestreo en múltiples fotogramas (MFAA) | Desactivado                                                                            |
 | Suavizado de líneas: FXAA                                       | Desactivado                                                                            |
-
-- Si hay opciones que no encuentras, o quieres configurar de manera más "avanzada", puedes usar **NVIDIA Inspector** / **NVIDIA Profile Inspector** u otros (dado que puede que tu GPU no sea soportada)...pero seamos sinceros, si estas leyendo este paso (Paso #03: Configurar las opciones de la GPU (NVIDIA / AMD / INTEL)) es muy probable que no tengas muchos conocimientos...así que tocar con ese programa puede ser una mala idea (MUY MALA).
-- **PD #01**: No gente, tener el LOD BIAS en 1000 desde la GPU no te mejora los FPS.
-- **PD #02**: IW5 usa DirectX 9, así que puedes buscar información sobre todas las opciones de tu GPU e intentar sacar el mejor valor para ti.
-
-***
+- Si hay opciones que no encuentras, o quieres configurar de manera más "avanzada", puedes usar **[NVIDIA Profile Inspector](https://github.com/Orbmu2k/nvidiaProfileInspector)** u otros.
+  - Dado que puede que tu GPU no sea soportada...pero seamos sinceros, si estas leyendo este paso, es muy probable que no tengas muchos conocimientos...así que tocar con ese programa puede ser una mala idea (MUY MALA).
+- **PD 1**: No gente, tener el LOD BIAS en 1000 desde la GPU no te mejora los FPS.
+- **PD 2**: IW5 usa DirectX 9, así que puedes buscar información sobre todas las opciones de tu GPU e intentar sacar el mejor valor para ti.
 
 
-# Servidor
-- Optimizar el servidor para un mejor rendimiento (especialmente mejoras de Conexión).
+<h1 align="center"><br>Servidor<br></h1>
+
+- Optimizar el servidor para un mejor rendimiento (mejores tiempos de carga, mayor estabilidad, etc.).
 - Recuerda que todos los Call of Duty se basan en el mismo Motor (**Id Tech 3** / **Quake III engine**), así que puedes buscar información sobre CoD, CoD: UO, CoD 2, CoD 4: MW, etc. y puede servirte para este CoD. :P 
-- Esta sección sigue **EN CONSTRUCCIÓN**.
+- ![](https://img.shields.io/badge/Estado-En%20Construcci%C3%B3n-red.svg?logo=github&logoColor=FFF&colorA=0e0e0e&colorB=ff3366&style=flat)
 
 ## Paso #01: Eliminar archivos innecesarios
-Realmente no es para que haya una mejora de rendimiento y/o estabilidad, es simplemente para que tu Servidor Dedicado ocupe menos espacio.
-
-<blockquote>
-<p>⚠️ Aviso<br>
-Si no estas muy seguro de lo que haces, puedes tranquilamente eliminar solamente la carpeta <b>main</b> (y si quieres un poco más, los archivos de la carpeta <b>zone</b> que se especifican más abajo).</p>
-</blockquote>
-
+- El servidor ocupará menos espacio (~2 GB), tendrá mejores tiempos de carga y mayor estabilidad.
 - Deberás eliminar todos los archivos / carpetas, excepto:
 ```
 - iw5mp_server.exe
+- iw5mp_server_wine.exe (Si usas este, deberás eliminar los otros 2 .exe).
 - TeknoMW3_Server_Launcher.exe
 - logo.bmp
 - splash.bmp
@@ -526,51 +514,32 @@ Si no estas muy seguro de lo que haces, puedes tranquilamente eliminar solamente
 - teknogods.ini
 ```
 
-## Paso #02: Agregar / Editar algunos comandos en el .INI, .BAT y .CFG
-- Te recomiendo usar un editor de texto más "avanzado" que el **Bloc de notas** o **WordPad**, algo como [Notepad++](https://notepad-plus-plus.org/).
-- Los archivos que vas a editar, son: **teknogods.ini**, **[Servidor.cfg](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/admin/Servidor.cfg)** (en caso de no estar usando este, será el **server.cfg** que se encuentra en la carpeta **admin**) y [TeknoMW3-Servidor.bat](https://github.com/SoyRA/TeknoMW3/blob/master/Servidor/TeknoMW3-Servidor.bat) (o el acceso directo que hayas creado del **TeknoMW3_Server_Launcher.exe**)
+## Paso #02: Agregar / Editar algunos comandos en el BAT / SH, INI y CFG
+- Te recomiendo usar un editor de texto más "avanzado" que el **Bloc de notas** o **WordPad**, algo como [Notepad++](https://notepad-plus-plus.org/)
+- Los archivos que vas a editar, son: `Iniciar-Servidor-Dedicado.bat` / `Iniciar-Servidor-Dedicado.sh`, `teknogods.ini` y `Servidor.cfg`.
+  - Suponiendo que estás usando el [TeknoMW3-Servidor-Dedicado-CFG.zip](../blob/master/TeknoMW3/TeknoMW3-Servidor-Dedicado-CFG.zip).
 
 <blockquote>
 <p>⚠️ Aviso<br>
-Algunas opciones puede que ya no existan y/o funcionen, y que la información pueda no ser compatible con IW5 (o estar en lo correcto), te recomiendo probar tu servidor antes de seguir modificando.</p>
+<b>-</b> Algunas opciones puede que ya no existan y/o funcionen.<br>
+&nbsp;&nbsp;<b>*</b> Y que la información pueda no ser compatible con IW5 (o estar en lo correcto).<br>
+<b>-</b> Te recomiendo probar tu servidor antes de seguir modificando.</p>
 </blockquote>
 
 ### teknogods.ini
-```ini
-[Network]
-NetworkInterface=255
-NetworkInterfaceList=[0 = 192.168.1.100; 1 = 5.245.99.104; 255 (default) = ANY IP]
-GlobalBans=false
-OnlineMode=true
-#ExternalIP=203.279.200.211
-#MasterServer=mw3master.teknogods.com:27017
-
-# El NÚMERAL / HASHTAG / "#" indica que dicha línea es un comentario y no será leída (por lo tanto, si no eliminas dicho símbolo al inicio de "ExternalIP", no tomará la IP que le pongas).
-# NetworkInterface .......: Usará la IPv4 Interna definida en "NetworkInterfaceList".
-# NetworkInterfaceList ...: Todas las IPv4 Interna que ha detectado en tu Equipo (en MI caso: "0" corresponde a Ethernet - "1" corresponde a Hamachi - "255" tomará cualquier IP, muy probablemente la que tenga menor Métrica).
-# GlobalBans .............: "false" desactiva la Lista de Baneos Global - "true" activa la Lista de Baneos Global.
-# OnlineMode .............: "false" tu servidor no aparecerá en el Servidor Maestro - "true" tu servidor aparecerá en el Servidor Maestro.
-# ExternalIP .............: Si modificando los dos comandos anteriores no resuelve que tu servidor no este tomando bien su IP Externa, puedes definirla aquí.
-# MasterServer ...........: IP:Puerto del Servidor Maestro (no tocar, no descomentar, NADA) . _  .
-```
+- No hay nada que afecte el rendimiento del servidor, pero puedes abrirlo y leer todas las cosas que puedes editar.
 
 ### Servidor.cfg
 ```c
-// Suponiendo que estas usando el Servidor.cfg, puedes agregar estos otros comandos.
-// PD: Y si no lo estas usando, revisa dicho archivo y copia los comandos que no tienes en tu .cfg actual.
-
-
-
-
 // Desactivar IPX
-// Deberás agregarlo a tu .BAT o tu Acceso Directo: +set net_noipx 1
+// Deberás agregarlo a tu BAT / SH como: +set net_noipx "1"
 // "0" - No
 // "1" - Sí
 seta net_noipx "1"
 
 
 // Desactivar UDP
-// Deberás agregarlo a tu .BAT o tu Acceso Directo: +set net_noudp 0
+// Deberás agregarlo a tu BAT / SH como: +set net_noudp "0"
 // "0" - No
 // "1" - Sí
 seta net_noudp "0"
@@ -584,12 +553,6 @@ seta g_no_script_spam "1"
 // "0" - No
 // "1" - Sí
 seta sv_allowClientConsole "0"
-
-
-// Permitir el uso de Cheats en el Servidor
-// "0" - No
-// "1" - Sí
-seta sv_cheats "0"
 
 
 // Verificar los Archivos del Cliente
@@ -699,17 +662,7 @@ seta sv_timeout "20"
 seta sv_zombietime "2"
 ```
 
-### TeknoMW3-Servidor.bat
-```bat
-:: Suponiendo que estas usando el TeknoMW3-Servidor.bat, puedes agregar estos otros comandos.
-:: PD: Y si no lo estas usando, revisa dicho archivo y copia los comandos que no tienes en tu .bat actual (o acceso directo)
-START /wait TeknoMW3_Server_Launcher.exe +set dedicated 2 +set sv_config Servidor.cfg +set net_ip 192.168.1.100 +set net_noipx 1 +set net_port 17850 +set net_masterServerPort 17851 +start_map_rotate -enable_slow_motion -no_integrity
-
-:: +set net_ip 192.168.1.100 .........: Reemplaza  con la IPv4 Interna que tienes definida en tu teknogods.ini (revisa la parte de teknogods.ini para saber cual es).
-:: +set net_noipx 1 ..................: Desactivar el Protocolo IPX.
-:: +set net_noudp 0 ..................: Activar el Protocolo UDP.
-:: +set net_port 17850 ...............: Puerto de juego del servidor (permite conectar). Puedes cambiar el puerto por otro (27016 por defecto).
-:: +set net_masterServerPort 17851 ...: Puerto del Servidor Maestro (permite que tu servidor aparezca en la lista de servidores). Puedes cambiar el puerto por otro (27017 por defecto).
-:: -enable_slow_motion ...............: Activa la cámara lenta en la cámara de muerte final, si notas que la misma no se muestra correctamente, te recomiendo eliminar este parámetro.
-:: -no_integrity .....................: Saltea la verificación SHA-256 de los Mapas.
-```
+### Iniciar-Servidor-Dedicado.bat / Iniciar-Servidor-Dedicado.sh
+- No hay mucho que editar, como mucho:
+  - Deberás agregar `-no_integrity` en las **Opciones de Lanzamiento**.
+  - Deberás agregar `+set net_noipx "1" +set net_noudp "0"` antes del `+set sv_config "%CFGServidor%"` / `+set sv_config "$CFGServidor"`.
