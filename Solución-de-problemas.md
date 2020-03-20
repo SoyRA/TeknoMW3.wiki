@@ -5,7 +5,7 @@
   - Ve a donde tienes el juego y crea una carpeta llamada `dw` y otra llamada `players2`. Luego de esto, vuelve a intentarlo.
 - **Solución 2**
   - Descarga este [Hotfix Launcher for TeknoMW3](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego.
-  - También puedes probar con el [New TeknoMW3 Client Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3).
+    - Aunque la mejor opción (y recomendada) es que uses el [New TeknoMW3 Client Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3).
 - **Solución 3**
   - Solución Crítica: Utilice esta solución si las soluciones anteriores no funcionan.
     - Renombra `TeknoMW3C.dll` a `steam_api.dll` (haz una copia de seguridad de este archivo) y haz los cambios en `teknogods.ini` como quieras y ejecuta el juego desde `iw5mp.exe` en lugar de TeknoMW3 Launcher.
@@ -13,7 +13,7 @@
 ## Mis valores de FPS y FOV no se guardan
 - **Solución 1**
   - Descarga este [Hotfix Launcher for TeknoMW3](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego.
-  - También puedes probar con el [New TeknoMW3 Client Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3).
+    - Aunque la mejor opción (y recomendada) es que uses el [New TeknoMW3 Client Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3).
 - **Solución 2**
   - Abre tu `teknogods.ini` y edita el valor para `FOV=XXX` y `Maxfps=XXX`, luego guarda y cierra el archivo.
 
