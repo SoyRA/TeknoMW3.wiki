@@ -40,7 +40,7 @@ Desafortunadamente, el desarrollador no pone a disposición versiones anteriores
 - Descarga la **Actualización 1.4.382**, copia su `zone\english\localized_ui_mp.ff` y pegalo en tu `zone\spanish`.
 
 ### Paso 2
-- Descarga y extrae el **[TeknoMW3-MultiLang-Generator.zip](../blob/master/Resources/Tools/TeknoMW3-MultiLang-Generator.zip)**.
+- Descarga y extrae el **[TeknoMW3-MultiLang-Generator.zip](../blob/master/Recursos/Herramientas/TeknoMW3-MultiLang-Generator.zip)**.
   - Quizás necesites [7-Zip](https://www.7-zip.org/), [WinRAR](https://www.winrar.es/) u otro para extraer los archivos.
 - Mueve el `7za.exe` y `MultiLang-Generator.bat` a la carpeta `main`.
 - Inicia `MultiLang-Generator.bat`.
