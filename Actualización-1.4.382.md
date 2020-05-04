@@ -21,7 +21,7 @@ Desafortunadamente, el desarrollador no pone a disposición versiones anteriores
 ## Checksums
 - Para verificar el Checksum, puedes usar **[HashCheck](https://github.com/gurnec/HashCheck)**.
   - Tendrás que mover el archivo **.md5** a donde tienes los archivos de la **Actualización 1.4.382**, y abrirlo para empezar a verificarlos.
-- [Partial-Checksums.md5](../blob/master/IW5/Update%201.4.382/Partial-Checksums.md5)
+- [Partial-Checksums.md5](../blob/master/IW5/Actualizacion%201.4.382/Partial-Checksums.md5)
   - Los 3 archivos necesarios en Inglés, Alemán e Italiano.
 
 ## ¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?
