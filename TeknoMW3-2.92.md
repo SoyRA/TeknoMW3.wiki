@@ -47,6 +47,7 @@
 ## Hacer que TeknoMW3 2.92 y TeknoMW3 2.8.0.4 puedan coexistir
 <blockquote>
 <p>⚠️<b>Aviso</b><br>
+<b>-</b> La mejor opción es que aprendas a tener <a href="../wiki/Steam-y-TeknoMW3-usando-Enlace-Simb%C3%B3lico">Steam y TeknoMW3 usando Enlace Simbólico</a>.<br>
 <b>-</b> Puede ser que debas guardar tu <b>teknogods.ini</b>, <b>players2\settings_c.zip.iw5</b> y <b>players2\settings_s.zip.iw5</b>.<br>
 &nbsp;&nbsp;<b>*</b> Porque ambas versiones usan el mismo archivo.<br>
 <b>-</b> Si tienes dos copias separadas (una para 2.92 y otra para 2.8.0.4), no debes hacer nada.<br>
@@ -106,7 +107,7 @@ ECHO ////                    AVISO                    ////
 ECHO /////////////////////////////////////////////////////
 ECHO.
 ECHO Iniciando el Modo Individual / Operaciones Especiales
-ECHO Puedes cerrar esta ventana tras iniciarse el Launcher
+ECHO No debes cerrar esta ventana
 ECHO.
 ECHO.
 CD /D "%IW5%"
