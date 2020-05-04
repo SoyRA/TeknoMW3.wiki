@@ -16,7 +16,7 @@
 
 ## Proceso de Instalación / Configuración
 1. Ve a donde tienes el juego base (`\steamapps\common\Call of Duty Modern Warfare 3`) y crea una carpeta llamada `TeknoMW3`.
-2. Dentro de la carpeta `TeknoMW3`, tendrás que instalar el [New TeknoMW3 Client Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3) al igual que la [Actualización 1.4.382](../wiki/Update-1.4.382).
+2. Dentro de la carpeta `TeknoMW3`, tendrás que instalar el [New TeknoMW3 Client Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3) al igual que la [Actualización 1.4.382](../wiki/Actualización-1.4.382).
 3. En la carpeta del juego base, seleccionas todo excepto:
     - iw5mp.exe
     - iw5mp_server.exe
@@ -30,7 +30,7 @@
 6. Ahora crea una carpeta `main`, otra `zone` y dentro de esta `spanish` (o el idioma en que tengas el juego base).
 7. Dentro de la carpeta `main` del juego base, seleccionas todo excepto:
     - demo
-    - localized_spanish_iw00.iwd (en caso de que hagas el **Modo Manual** de la guía [¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](../wiki/Update-1.4.382#cómo-puedo-jugar-por-teknomw3-en-cualquier-idioma) Porque deberías de copiarlo, pegarlo en `TeknoMW3\main` y editarlo ahí).
+    - localized_spanish_iw00.iwd (en caso de que hagas el **Modo Manual** de la guía [¿Cómo puedo jugar por TeknoMW3 en cualquier idioma?](../wiki/Actualización-1.4.382#cómo-puedo-jugar-por-teknomw3-en-cualquier-idioma) Porque deberías de copiarlo, pegarlo en `TeknoMW3\main` y editarlo ahí).
       - Y algún otro archivo/carpeta que no debería ser leído/modificado por TeknoMW3 (creo que no hay).
 8. Haces click derecho y seleccionas **Seleccionar el origen del Vínculo**.
 9. Dentro de la carpeta `main` de `TeknoMW3`, haces click derecho, seleccionas **Soltar como...** y finalmente **Vínculo Simbólico**.
