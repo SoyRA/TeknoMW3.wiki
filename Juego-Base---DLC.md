@@ -24,7 +24,7 @@
       - Pero sólo afecta al SP/SO, para el MP no importa.
 
 ## Descargando la Actualización 1.4.382
-- Lee esto: [Descargando la Actualización 1.4.382](../wiki/Update-1.4.382).
+- Lee esto: [Descargando la Actualización 1.4.382](../wiki/Actualización-1.4.382).
   - Requerido para el **MP**.
 
 ## Descargando la Actualización 1.9.446
