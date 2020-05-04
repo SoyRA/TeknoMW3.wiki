@@ -8,14 +8,14 @@
     - Aunque la mejor opción (y recomendada) es que uses el [New TeknoMW3 Client Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3).
 - **Solución 3**
   - Solución Crítica: Utilice esta solución si las soluciones anteriores no funcionan.
-    - Renombra `TeknoMW3C.dll` a `steam_api.dll` (haz una copia de seguridad de este archivo) y haz los cambios en `teknogods.ini` como quieras y ejecuta el juego desde `iw5mp.exe` en lugar de TeknoMW3 Launcher.
+    - Renombra `TeknoMW3C.dll` a `steam_api.dll` (haz una copia de seguridad de este archivo) y haz los cambios en [teknogods.ini](../wiki/Preguntas-Frecuentes#qué-significan-las-opciones-que-tiene-el-teknogodsini) como quieras y ejecuta el juego desde `iw5mp.exe` en lugar de TeknoMW3 Launcher.
 
 ## Mis valores de FPS y FOV no se guardan
 - **Solución 1**
   - Descarga este [Hotfix Launcher for TeknoMW3](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) y ponlo donde tienes el juego.
     - Aunque la mejor opción (y recomendada) es que uses el [New TeknoMW3 Client Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3).
 - **Solución 2**
-  - Abre tu `teknogods.ini` y edita el valor para `FOV=XXX` y `Maxfps=XXX`, luego guarda y cierra el archivo.
+  - Abre tu [teknogods.ini](../wiki/Preguntas-Frecuentes#qué-significan-las-opciones-que-tiene-el-teknogodsini) y edita el valor para `FOV=XXX` y `Maxfps=XXX`, luego guarda y cierra el archivo.
 
 ## Cuando inicio el juego, me aparece un error diciendo que falta algún archivo .DLL en mi equipo / Couldn't load localization.txt / Couldn't load image xxx
 - Debes reparar tu juego con Steam (lee [esto](../wiki/¿Cómo-verificar-mis-archivos-de-juego-con-Steam%3F) si no sabes como hacerlo), luego debes volver a aplicar la [Actualización 1.4.382](../wiki/Actualización-1.4.382) y el TeknoMW3.
