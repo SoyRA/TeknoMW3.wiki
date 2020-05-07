@@ -5,7 +5,7 @@
 ## ¿Donde puedo descargar la última versión de TeknoMW3?
 - Puedes usar el [New TeknoMW3 Client Launcher](http://updates.teknogods.com/client/TeknoMW3_Client_Launcher.exe)   ([Mirror](../blob/master/TeknoMW3/New-TeknoMW3-Client-Launcher.zip)) para obtener siempre la última versión.
   - Descargará todos los archivos de TeknoMW3 (cliente y servidor).
-- Puedes usar el [TeknoMW3 - 2.8.0.4b - Farewell Release](https://mega.nz/#!YokxVCrB!0nHxk43vgvdeoRMVmgRTkpWE5Y11glK8gB5C0MrIpgQ).
+- Puedes usar el [TeknoMW3 - 2.8.0.4b - Farewell Release](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3-2804b-FR.zip).
   - Todos los archivos de TeknoMW3, en caso de que el Lanzador no pueda descargar los archivos por problemas con el servidor.
     - Puedes añadir el [TeknoMW3 - 2.8.0.5b](../blob/master/TeknoMW3/TeknoMW3-2805b.zip) (solo para Servidores).
 
