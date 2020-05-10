@@ -28,6 +28,26 @@
   - No estoy seguro si al modificar/reemplazar los archivos, Steam te permita iniciar el juego y esto pueda causar problemas.
     - Esta es la razón por la cual se te dice (en la guía de instalación) de copiar el juego a otro lado, o de intentar esto: [Steam y TeknoMW3 usando Enlace Simbólico](../wiki/Steam-y-TeknoMW3-usando-Enlace-Simbólico).
 
+## ¿Qué es todo eso del RCE? ¿Mi PC corre peligro al jugar en TeknoMW3?
+- **¿Qué es RCE?**
+  - **R**emote **C**ode **E**xecution permite que el código arbitrario de un atacante se ejecute en un cliente remoto.
+    - Esto sólo es posible gracias a un código mal diseñado.
+- **¿Debería preocuparme por los exploits de RCE en TeknoMW3?**
+  - En resumen, la respuesta es **no**.
+    - Hasta la fecha, todas los exploits de RCE conocidos en CoD: MW 3 han sido parcheados en TeknoMW3.
+- **¿Qué pasa si se descubre un nuevo exploit de RCE?**
+  - Si se descubre un nuevo exploit, el equipo de desarrollo tomará medidas lo antes posible.
+    - Si alguna vez estás en peligro, el personal de TeknoMW3 aconsejará a la comunidad sobre las medidas apropiadas a tomar hasta que se publique un parche.
+- **¿Algo más que necesite saber?**
+  - Como **Cliente**, lo único malo que te puede pasar es:
+    - Estás jugando y un gracioso crashea tu juego.
+    - Entrás a un servidor y este modifica tu CFG (FOV, FilmTweaks, etc.).
+  - Como **Servidor**, lo único malo que te puede pasar es:
+    - Un gracioso crashea tu servidor.
+- **¿Algo más?**
+  - Haz caso al mensaje de **LASTEST NEWS**: Espera a que aparezca [este mensaje](https://i.imgur.com/bVYEcXu.png) antes de hacer algo.
+  - Tienes algunas opciones sobre seguridad / evitar ciertas modificaciones: [sv_protectedDvars](../wiki/TeknoMW3's-Changelog#2800---link) (servidor), [sec_sv_blocked_dvars, sec_cfg_blocked_dvars](../wiki/TeknoMW3's-Changelog#2804---link) (cliente) y [HPAllowed](../wiki/TeknoMW3's-Changelog#2804b---farewell-release---link) (cliente).
+
 ## ¿Cómo puedo reparar/verificar mis archivos de juego con Steam?
 - Lee esto: [¿Cómo verificar mis archivos de juego con Steam?](../wiki/¿Cómo-verificar-mis-archivos-de-juego-con-Steam%3F)
 
