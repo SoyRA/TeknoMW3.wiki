@@ -25,6 +25,7 @@
     - Te recomiendo que hagas una copia de seguridad del archivo original que vas a editar/reemplazar.
 4. Descarga el **[TeknoMW3 (v2.8.0.5b)](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3)** y pégalo en la carpeta del juego.
 5. Elimina tu carpeta `admin` y `players2`, luego descarga y extrae el [TeknoMW3-Servidor-Dedicado-CFG.zip](../blob/master/TeknoMW3/TeknoMW3-Servidor-Dedicado-CFG.zip) en la carpeta del juego.
+    - Recuerda que puedes crear tu propio `.dsr` dentro del juego: [Configurar un DSR desde el juego](https://gfycat.com/obviousraredrake)
 6. Configura todo como quieras, inicia el `Iniciar-Servidor-Dedicado.bat` y disfruta del servidor!
 
 ## Opciones de Lanzamiento
