@@ -5,7 +5,7 @@
 ## ¿Donde puedo descargar la última versión de TeknoMW3?
 - Puedes usar el [New TeknoMW3 Client Launcher](http://updates.teknogods.com/client/TeknoMW3_Client_Launcher.exe)   ([Mirror](../blob/master/TeknoMW3/New-TeknoMW3-Client-Launcher.zip)) para obtener siempre la última versión.
   - Descargará todos los archivos de TeknoMW3 (cliente y servidor).
-- Puedes usar el [TeknoMW3 - 2.8.0.4b - Farewell Release](https://github.com/Musta1337/TeknoMW3/raw/master/TeknoMW3/TeknoMW3-2804b-FR.zip).
+- Puedes usar el [TeknoMW3 - 2.8.0.4b - Farewell Release](../blob/master/TeknoMW3/TeknoMW3-2804b-FR.zip).
   - Todos los archivos de TeknoMW3, en caso de que el Lanzador no pueda descargar los archivos por problemas con el servidor.
     - Puedes añadir el [TeknoMW3 - 2.8.0.5b](../blob/master/TeknoMW3/TeknoMW3-2805b.zip) (solo para Servidores).
 
@@ -49,7 +49,7 @@
   - Tienes algunas opciones sobre seguridad / evitar ciertas modificaciones: [sv_protectedDvars](../wiki/TeknoMW3's-Changelog#2800---link) (servidor), [sec_sv_blocked_dvars, sec_cfg_blocked_dvars](../wiki/TeknoMW3's-Changelog#2804---link) (cliente) y [HPAllowed](../wiki/TeknoMW3's-Changelog#2804b---farewell-release---link) (cliente).
 
 ## ¿Cómo puedo reparar/verificar mis archivos de juego con Steam?
-- Lee esto: [¿Cómo verificar mis archivos de juego con Steam?](../wiki/¿Cómo-verificar-mis-archivos-de-juego-con-Steam%3F)
+- Lee esto: [¿Cómo verificar mis archivos de juego con Steam?](../wiki/Cómo-verificar-mis-archivos-de-juego-con-Steam)
 
 ## ¿TeknoMW3 tendrá soporte para las Operaciones Especiales, Modo Caos, etc?
 - Nunca, TeknoMW3 ha sido cancelado.

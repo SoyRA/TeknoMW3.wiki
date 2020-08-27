@@ -22,7 +22,7 @@
 4. Descarga el **[TeknoMW3 Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3)** y pégalo en la carpeta del juego.
 5. Inicia **TeknoMW3_Client_Launcher.exe**, espera hasta que termine de descargar todo, luego configura todo como quieras.
 6. Click **Play** y disfrutar del juego!
-    - Si no ves un botón que diga **SERVER LIST**, lee esto: [¿Cómo se activa la lista de servidores?](../wiki/¿Cómo-se-activa-la-lista-de-servidores%3F)
+    - Si no ves un botón que diga **SERVER LIST**, lee esto: [¿Cómo se activa la lista de servidores?](../wiki/Cómo-se-activa-la-lista-de-servidores)
 
 ## Colores
 Puedes poner tu nombre, insignia del clan, nombre del servidor, etc en uno de los 12 colores posibles que hay.

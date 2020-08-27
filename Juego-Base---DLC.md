@@ -11,6 +11,7 @@
 2. Abre Steam y ve a la pestaña **BIBLIOTECA**.
 3. Haz click en la lupa (🔍 Buscar por nombre) y escribe **Call of Duty: Modern Warfare 3 - Dedicated Server**.
     - Si compraste el juego, puedes usar tu _Call of Duty: Modern Warfare 3 - Multiplayer_.
+      - Si no te aparece, prueba en pulsar las teclas <kbd>Windows</kbd> + <kbd>R</kbd> y escribir `steam://install/42750`
 4. Verás que tienes **HERRAMIENTAS** -> **Call of Duty: Modern Warfare 3 - Dedicated Server**. Haz click derecho y luego haz click en **Propiedades...**.
 5. Ve a la pestaña **IDIOMA** y elige el idioma que quieras tener, luego haz click en **CERRAR**.
     - Tal vez no todos los idiomas puedan ser descargados.

@@ -18,13 +18,13 @@
   - Abre tu [teknogods.ini](../wiki/Preguntas-Frecuentes#qué-significan-las-opciones-que-tiene-el-teknogodsini) y edita el valor para `FOV=XXX` y `Maxfps=XXX`, luego guarda y cierra el archivo.
 
 ## Cuando inicio el juego, me aparece un error diciendo que falta algún archivo .DLL en mi equipo / Couldn't load localization.txt / Couldn't load image xxx
-- Debes reparar tu juego con Steam (lee [esto](../wiki/¿Cómo-verificar-mis-archivos-de-juego-con-Steam%3F) si no sabes como hacerlo), luego debes volver a aplicar la [Actualización 1.4.382](../wiki/Actualización-1.4.382) y el TeknoMW3.
+- Debes reparar tu juego con Steam (lee [esto](../wiki/Cómo-verificar-mis-archivos-de-juego-con-Steam) si no sabes como hacerlo), luego debes volver a aplicar la [Actualización 1.4.382](../wiki/Actualización-1.4.382) y el TeknoMW3.
 
 ## Cuando inicio el juego, aparece un mensaje de error "La aplicación no ha podido iniciarse correctamente" y/o el Launcher está tildado mostrando este mensaje "Patching Con_Maxfps"
 - Es probable que hayas olvidado de instalar la [Actualización 1.4.382](../wiki/Actualización-1.4.382), así que deberás de hacer la solución del problema anterior.
 
 ## Cuando entro a un servidor, soy expulsado instantáneamente por "Invalid connection." / "Try removing your hacks." / "Try using official TeknoMW3 files."
-- Verifica los archivos de tu juego con Steam (lee [esto](../wiki/¿Cómo-verificar-mis-archivos-de-juego-con-Steam%3F) si no sabes como hacerlo).
+- Verifica los archivos de tu juego con Steam (lee [esto](../wiki/Cómo-verificar-mis-archivos-de-juego-con-Steam) si no sabes como hacerlo).
 - Vuelve a aplicar la [Actualización 1.4.382](../wiki/Actualización-1.4.382) (preferiblemente, intenta buscar otro link mejor).
 - Vuelve a instalar el [TeknoMW3](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3) (asegúrate de estar usando los archivos oficiales y actualizados).
 - Elimina tu `teknogods.ini` antes de iniciar el juego.
@@ -46,11 +46,11 @@
   - Si el problema sigue, intenta hacer todo de nuevo pero sin poner tu antigua `ID=XXXXXXXX` (todas tus estadísticas se reiniciarán).
 
 ##  El juego inicia, pero yo sólo consigo una pantalla negra
-- Suponiendo que tienes bien tus archivos del [juego base](../wiki/¿Cómo-verificar-mis-archivos-de-juego-con-Steam%3F), de la [Actualización 1.4.382](../wiki/Actualización-1.4.382) y de [TeknoMW3](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3): Intenta actualizar los controladores de tu placa de vídeo.
+- Suponiendo que tienes bien tus archivos del [juego base](../wiki/Cómo-verificar-mis-archivos-de-juego-con-Steam), de la [Actualización 1.4.382](../wiki/Actualización-1.4.382) y de [TeknoMW3](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3): Intenta actualizar los controladores de tu placa de vídeo.
 
 ## No encuentro partida / No veo la lista de servidores
 - TeknoMW3 no tiene implementado el sistema de Matchmaking, así que buscar partida como haces en Steam / Consola no funcionará.
-  - TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [¿Cómo se activa la lista de servidores?](../wiki/¿Cómo-se-activa-la-lista-de-servidores%3F)
+  - TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [¿Cómo se activa la lista de servidores?](../wiki/Cómo-se-activa-la-lista-de-servidores)
 
 ## No aparece ningún servidor en la lista de servidores!
 - Puede ser que el Servidor Maestro de TeknoMW3 se haya caído, así que deberás esperar (se informará en [Discord](../blob/master/README.md#enlaces-de-teknomw3) cuando este vuelva y todo)
@@ -78,10 +78,10 @@
 
 ## El Matchmaking no funciona
 - TeknoMW3 no tiene implementado el sistema de Matchmaking, así que buscar partida como haces en Steam / Consola no funcionará.
-  - TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [¿Cómo se activa la lista de servidores?](../wiki/¿Cómo-se-activa-la-lista-de-servidores%3F)
+  - TeknoMW3 solamente usa servidores dedicados y la lista de servidores. Para activar esta, deberás leer esto: [¿Cómo se activa la lista de servidores?](../wiki/Cómo-se-activa-la-lista-de-servidores)
 
 ## Soy expulsado del servidor por "Impure client detected. Invalid IWD files referenced! iw_xx.iwd"
-- Esto se debe a una versión incorrecta del archivo mencionado en el mensaje de error; se encuentra en su carpeta `main`. Repara tus archivos de juego con [Steam](../wiki/¿Cómo-verificar-mis-archivos-de-juego-con-Steam%3F) y reinstala [TeknoMW3](../wiki/Cliente). Asegúrate de que la [Actualización 1.4.382](../wiki/Actualización-1.4.382) que estás usando no contiene ese archivo.
+- Esto se debe a una versión incorrecta del archivo mencionado en el mensaje de error; se encuentra en su carpeta `main`. Repara tus archivos de juego con [Steam](../wiki/Cómo-verificar-mis-archivos-de-juego-con-Steam) y reinstala [TeknoMW3](../wiki/Cliente). Asegúrate de que la [Actualización 1.4.382](../wiki/Actualización-1.4.382) que estás usando no contiene ese archivo.
 
 ## No puedo jugar al Modo Campaña (SP) / Operaciones Especiales (SO)
 - TeknoMW3 no tiene soporte para ninguno de los dos...al menos, por ahora. :P 
@@ -119,7 +119,7 @@ seta m_yaw "0.022"
 <h1 align="center"><br>Server-Side<br></h1>
 
 ## Mi servidor deja de funcionar
-- Compruebe que tiene los archivos correctos del [juego base](../wiki/¿Cómo-verificar-mis-archivos-de-juego-con-Steam%3F), de la [Actualización 1.4.382](../wiki/Actualización-1.4.382) y del [TeknoMW3](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3).
+- Compruebe que tiene los archivos correctos del [juego base](../wiki/Cómo-verificar-mis-archivos-de-juego-con-Steam), de la [Actualización 1.4.382](../wiki/Actualización-1.4.382) y del [TeknoMW3](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3).
   - Si todavía está fallando, entonces un Script puede ser la causa (así que tendrá que revisar uno por uno).
 
 ## Mi servidor no aparece en la lista de servidores
