@@ -129,6 +129,6 @@ Por defecto, el Servidor de TeknoMW3 se ejecutará en el primer núcleo. Puedes 
 El **Número del Núcleo** se establece de la siguiente manera:
 - Por defecto, el proceso se ejecutará en el **Núcleo Número 0** (primer núcleo).
   - Los números de núcleo empiezan desde 0 (si tiene un servidor de 4 núcleos, tendrás los núcleos 0, 1, 2 y 3).
-Estableciendo 1 Núcleo para el Proceso: Escribe cualquier número específico del núcleo, como 3 (si escribe 3, se usará el Núcleo 4).
+- Estableciendo 1 Núcleo para el Proceso: Escribe cualquier número específico del núcleo, como 3 (si escribe 3, se usará el Núcleo 4).
 - Estableciendo 2 o más Núcleos para el Proceso: Escribe dos o más números específicos del núcleo, como 0,3 (si escribe 0,3, se usará el Núcleo 1 y 4).
 - Estableciendo Todos los Núcleos para el Proceso: Escribe el número del primer y último núcleo, como 0-3 (si escribe 0-3, se usará el Núcleo 1, 2, 3 y 4).
