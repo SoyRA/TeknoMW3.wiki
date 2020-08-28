@@ -96,8 +96,10 @@ ECHO [ 2 ] Iniciar el Modo Multijugador
 ECHO.
 ECHO.
 SET /P VER="Que desea hacer? "
-IF %VER%==1 goto SPSO
-IF %VER%==2 goto MP
+IF NOT %VER%=="" SET VER=%VER:~0,1%
+IF %VER%==1 GOTO SPSO
+IF %VER%==2 GOTO MP
+GOTO Menu
 :: ----------------- Opción 1 ------------------
 :SPSO
 CLS
@@ -134,6 +136,7 @@ EXIT
 ```
 - Guárdalo donde tienes donde tienes el juego (y TeknoMW3 2.8.0.4) instalado con el nombre `TeknoMW3-Client.bat` (por ejemplo).
 - Inicia el `TeknoMW3-Client.bat`, escribe el número del TeknoMW3 que quieras iniciar (`1` para **2.92** y `2` para **2.8.0.4**) y pulsa <kbd>Entrar</kbd>.
+
 <blockquote>
 <p>⚠️<b>AVISO</b><br>
 <b>-</b> El <b>Batch</b> para el <b>SP / SO</b> hace que, cuando <b>TeknoMW3.exe</b> es cerrado (al 100%, no debe ni aparecer en la lista de procesos), copiará el <b>TeknoMW3.dll</b> de la 2.8.0.4</b>.<br>

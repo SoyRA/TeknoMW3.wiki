@@ -45,6 +45,7 @@ Hay varios parámetros que puede utilizar con el servidor. Los parámetros son l
 | +set net_queryPort        | Puerto de consulta del servidor                                 |      27015     |
 | +set net_authPort         | Puerto de autenticación del servidor (usado también por B3)     |      8766      |
 | +set sv_config            | Nombre de la configuración que se utilizará                     |   server.cfg   |
+| +start_map_rotate         | Iniciar la rotación, y, por lo tanto, el servidor.              |   Desactivado  |
 
 ## Comandos básicos
 ```c

@@ -139,7 +139,7 @@ regsvr32.exe MSCOMCTL.OCX
 - **[VIEJO]** [Compiling InfinityScript plugins](https://forum.teknogods.com/viewtopic.php?f=59&t=13184)
 
 ## ¿Cómo puedo desbloquear todo?
-- Debes usar el [New TeknoMW3 Client Launcher](../blob/master/TeknoMW3/New-TeknoMW3-Client-Launcher.zip), que incorpora la opción de Desbloquear Todo. Luego ponerlo donde tienes el juego (reemplazando el antiguo `TeknoMW3_Client_Launcher.exe`), y ejecutarlo.
+- Debes usar el [New TeknoMW3 Client Launcher](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3), que incorpora la opción de Desbloquear Todo. Luego ponerlo donde tienes el juego (reemplazando el antiguo `TeknoMW3_Client_Launcher.exe`), y ejecutarlo.
 - Selecciona **Settings**, edita **Unlock all - Level** y **Unlock All - Prestige**, y finalmente dale a **Save** para guardar el Nivel y Prestigio que quieres tener dentro del juego; ahora dale a **Play**
 - Una vez dentro del juego, debes darle a **JUGAR** y esperar a que termine de "conectar con los servicios en línea".
 - Minimiza el juego, y en el Launcher (que sigue abierto) deberás darle a **Unlock All**.
