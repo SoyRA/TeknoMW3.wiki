@@ -1,5 +1,19 @@
 <h1 align="center"><br>Client-Side<br></h1>
 
+## Update servers are currently unavailable / No puedo pulsar Play / Error when updating / Etc.
+- **Aviso**
+  - Esto sucede cuando no se puede conectar al servidor que utiliza el Launcher para verificar y descargar los archivos de TeknoMW3.
+    - Esto no significa que necesariamente no funcionará la lista de servidores dentro del juego y esas cosas.
+- **Solución 1**
+  - Descarga [TeknoMW3 - 2.8.0.4b - Farewell Release](../wiki/Preguntas-Frecuentes#donde-puedo-descargar-la-última-versión-de-teknomw3) en caso de que no lo hayas hecho antes.
+    - Es la actualización completa, para casos como este donde el Launcher no puede verificar y descargar los archivos.
+  - Se paciente y espera ([GIF](https://gfycat.com/healthyinferiorarabianhorse)).
+- **Solución 2**
+  - Lo mismo que la _Solución 1_, pero luego descarga y usa el [Viejo Launcher](https://teknogods.com/wp-content/TeknoMW3_Client_Launcher_for_2.8.0.4b.7z) ([Mirror](../blob/master/TeknoMW3/Old-TeknoMW3-Client-Launcher-2804b-Hotfix.zip)).
+- **Solución 3**
+  - Solución Crítica: Utilice esta solución si las soluciones anteriores no funcionan.
+    - Renombra `TeknoMW3C.dll` a `steam_api.dll` (haz una copia de seguridad de este archivo) y haz los cambios en [teknogods.ini](../wiki/Preguntas-Frecuentes#qué-significan-las-opciones-que-tiene-el-teknogodsini) como quieras y ejecuta el juego desde `iw5mp.exe` en lugar de TeknoMW3 Launcher.
+
 ## TeknoMW3_Client_Launcher.exe ha dejado de funcionar tras pulsar Play
 - **Solución 1**
   - Ve a donde tienes el juego y crea una carpeta llamada `dw` y otra llamada `players2`. Luego de esto, vuelve a intentarlo.
